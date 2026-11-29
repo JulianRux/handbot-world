@@ -4,11 +4,51 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 28 Nov 2026 18:19:34 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 03:56:46 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 28 Nov 2026 18:19:34 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 03:56:46 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Im Video: Rhein-Neckar Löwen halten Druck stand]]></title>
+            <description><![CDATA[Sieben Spiele ohne Sieg seit dem Trainerwechsel ließen den Druck auf die Rhein-Neckar Löwen wachsen, zumal mit der SG BBM Bietigheim das Schlusslicht zu Gast war. Dies hielt lange dagegen, doch die Löwen fanden immer wieder Antworten und feierten am Ende ein befreiendes 30:26.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-rhein-neckar-loewen-halten-druck-stand-1276023</link>
+            <guid isPermaLink="false">1276023</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 22:35:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[3. Liga: Ergebnisse und Tabellen]]></title>
+            <description><![CDATA[Die Saison in der 3. Handball-Liga ist gestartet. In vier Staffeln kämpfen insgesamt 64 Mannschaften um die Platzierungen. Gesucht werden Aufsteiger in die 2. Bundesliga, Absteiger in die Regionalligen und auch Teilnehmer am DHB-Pokal. Die Spiele und Ergebnisse der Woche auf einen Blick.]]></description>
+            <link>https://www.handball-world.news/artikel/3-liga-ergebnisse-und-tabellen-1047810</link>
+            <guid isPermaLink="false">1047810</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 22:27:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2. HBL: Elbflorenz gewinnt Topspiel, Leipzig legt nach]]></title>
+            <description><![CDATA[Zum Auftakt des 13. Spieltags der 2. Handball-Bundesliga hat der HC Elbflorenz das Topspiel für sich entschieden. Der VfL Lübeck-Schwartau kassierte unterdessen eine Klatsche - ebenso wie der TuS Ferndorf. Im einzigen Spiel am Samstag feierte Leipzig nach einem 15:7 zur Pause einen klaren Sieg in Coburg und zog an Punkten in der Tabelle gleich. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/2-hbl-elbflorenz-gewinnt-topspiel-leipzig-legt-nach-1275716</link>
+            <guid isPermaLink="false">1275716</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 20:53:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Norwegen und Dänemark unterstreichen EM-Ambitionen]]></title>
+            <description><![CDATA[Mit Dänemark und Norwegen testeten im Vorfeld der Handball-EM der Frauen zwei Medaillenkandidaten - gingen sich dabei aber aus dem Weg. Beide fuhren deutliche Siege gegen Färöer und die Niederlande ein. Dänemark startet am Donnerstag gegen Spanien in die EM, Norwegen einen Tag später gegen Rumänien. Auch die Niederlande und Färöer reisen zur EM.]]></description>
+            <link>https://www.handball-world.news/artikel/norwegen-und-daenemark-unterstreichen-em-ambitionen-1276002</link>
+            <guid isPermaLink="false">1276002</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 20:10:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im achten Spiel: Erster Sieg für Löwen-Trainer Abt]]></title>
+            <description><![CDATA[Die Rhein-Neckar Löwen haben im Duell mit der SG BBM Bietigheim dem Druck standgehalten und den ersten Sieg unter Michel Abt eingefahren. In einem umkämpften Spiel setzte sich der Gastgeber mit 30:26 durch und beendete damit nach sieben sieglosen Spielen in der Handball-Bundesliga seine Negativserie. Die Löwen haben nun 10:18 Punkte, Bietigheim bleibt mit 5:23 Punkten auf dem letzten Rang.]]></description>
+            <link>https://www.handball-world.news/spiel/r-n-loewen-gegen-bietigheim-2026-handball-bundesliga-5213867/bericht</link>
+            <guid isPermaLink="false">1275954</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 20:36:34 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA["Das war unfassbar wichtig": DHB-Frauen nehmen Kampfgeist mit zur EM]]></title>
             <description><![CDATA[Nach einer turbulenten EM-Generalprobe gegen Frankreich überwog im deutschen Lager die Zuversicht: Trotz früher Roter Karte gegen Kapitänin Antje Döll und mehrfacher Unterzahl bewiesen die DHB-Frauen Kampfgeist und sicherten sich ein 34:34. Die Stimmen nach dem Spiel zeigen, warum das Remis Mut für die anstehende Europameisterschaft macht.]]></description>
@@ -39,7 +79,7 @@
             <link>https://www.handball-world.news/spiel/deutschland-gegen-frankreich-2026-handball-nationalteams-frauen-freundschaftsspiele-5268069/bericht</link>
             <guid isPermaLink="false">1275874</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 17:52:11 GMT</pubDate>
+            <pubDate>Sat, 28 Nov 2026 20:23:40 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ergebnisse und Tabelle der Afrikameisterschaft der Frauen]]></title>
@@ -63,7 +103,7 @@
             <link>https://www.handball-world.news/artikel/kretzschmar-ueberzeugt-bhc-zu-stark-fuer-den-abstieg-1275835</link>
             <guid isPermaLink="false">1275835</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 13:36:03 GMT</pubDate>
+            <pubDate>Sat, 28 Nov 2026 21:51:36 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Neue ZDF-Expertin: Wo läuft die Handball-EM der Frauen im Fernsehen?]]></title>
@@ -234,20 +274,12 @@
             <pubDate>Sat, 28 Nov 2026 11:03:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[2. HBL: Elbflorenz gewinnt Topspiel, Klatschen für Lübeck und Ferndorf]]></title>
-            <description><![CDATA[Zum Auftakt des 13. Spieltags der 2. Handball-Bundesliga hat der HC Elbflorenz das Topspiel für sich entschieden. Der VfL Lübeck-Schwartau kassierte unterdessen eine Klatsche - ebenso wie der TuS Ferndorf. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/2-hbl-elbflorenz-gewinnt-topspiel-klatschen-fuer-luebeck-und-ferndorf-1275716</link>
-            <guid isPermaLink="false">1275716</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 21:27:10 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[HBL: Wetzlar jubelt, THW und VfL mit Erfolgen]]></title>
-            <description><![CDATA[Am 14. Spieltag der Handball-Bundesliga hat die HSG Wetzlar ihren ersten Heimsieg gefeiert. Außerdem setzten sich der THW Kiel und der VfL Gummersbach durch. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/hbl-wetzlar-jubelt-thw-und-vfl-mit-erfolgen-1275711</link>
+            <title><![CDATA[HBL: Wetzlar und die Löwen jubeln, THW und VfL mit Erfolgen]]></title>
+            <description><![CDATA[Am 14. Spieltag der Handball-Bundesliga hat die HSG Wetzlar ihren ersten Heimsieg gefeiert. Auch die Rhein-Neckar Löwen schafften ihren Befreiungsschlag nach sieben Spielen ohne Erfolg. Außerdem setzten sich der THW Kiel und der VfL Gummersbach durch. Die Spiele, Ergebnisse und Torschützen sowie die Video-Highlights der einzelnen Partien in der Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/hbl-wetzlar-und-die-loewen-jubeln-thw-und-vfl-mit-erfolgen-1275711</link>
             <guid isPermaLink="false">1275711</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 21:09:19 GMT</pubDate>
+            <pubDate>Sat, 28 Nov 2026 22:39:01 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Wieder Överby-Rot, Newel verletzt: Wetzlar beendet Heim-Durststrecke]]></title>
@@ -1176,38 +1208,6 @@
             <guid isPermaLink="false">1274527</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 25 Nov 2026 07:22:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Sostaric über seine Spielphilosophie: "Dafür bin ich geboren"]]></title>
-            <description><![CDATA[Der kroatische Handball-Nationalspieler Mario Sostaric gehört zu den besten Spielern auf seiner Position. Wer sind seine Vorbilder? Was hat es mit seinem Spitznamen auf sich? Und: Wie schaut auf er den Handball?]]></description>
-            <link>https://www.handball-world.news/artikel/sostaric-ueber-seine-spielphilosophie-dafuer-bin-ich-geboren-1274505</link>
-            <guid isPermaLink="false">1274505</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 10:05:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Wolff klettert: Die Top-Torhüter der HBL]]></title>
-            <description><![CDATA[Wer sind in der Handball-Bundesliga 2026/27 die Top-Torhüter? Die Übersicht.]]></description>
-            <link>https://www.handball-world.news/artikel/wolff-klettert-die-top-torhueter-der-hbl-1268506</link>
-            <guid isPermaLink="false">1268506</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 09:38:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[6:0-Lauf: Dormagen bestraft Dessau-Fehlstart]]></title>
-            <description><![CDATA[Der TSV Bayer Dormagen hat sich am Montagabend mit einem 39:33 (20:14) Heimsieg gegen den Dessau-Roßlauer HV 06 zurück in die Erfolgsspur gespielt. Für die Dessau-Roßlauer bleibt das Warten auf die ersten Auswärtspunkte der Saison bestehen.]]></description>
-            <link>https://www.handball-world.news/spiel/dormagen-gegen-dessau-rosslau-2026-handball-bundesliga-5214159/bericht</link>
-            <guid isPermaLink="false">1274491</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 09:43:10 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Titelverteidiger vorne: Die besten Vorlagengeber der Bundesliga]]></title>
-            <description><![CDATA[13 Spieltage wurden bislang in der Opel Handball-Bundesliga 2026/27 absolviert. Wer hat bisher die meisten Assists geliefert? Ein Blick auf die besten Vorlagengeber der Liga:]]></description>
-            <link>https://www.handball-world.news/artikel/titelverteidiger-vorne-die-besten-vorlagengeber-der-bundesliga-1248485</link>
-            <guid isPermaLink="false">1248485</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 08:47:01 GMT</pubDate>
         </item>
     </channel>
 </rss>
