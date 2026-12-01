@@ -4,11 +4,419 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 12:19:18 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 19:54:55 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 30 Nov 2026 12:19:18 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 19:54:55 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[SG-Torfeuerwerk und Minne auf Linksaußen: Flensburg deklassiert Granollers]]></title>
+            <description><![CDATA[Die SG Flensburg-Handewitt bleibt in der European League weiterhin ohne Punktverlust. Im Duell um den Gruppensieg ließ der Bundesligist dem spanischen Vertreter BM Granollers keine Chance. Auf eine 21:14-Halbzeitführung folgte ein wahres Torfeuerwerk im zweiten Durchgang, an dessen Ende ein deutlicher 45:30-Erfolg stand.]]></description>
+            <link>https://www.handball-world.news/spiel/granollers-gegen-flensburg-2026-ehf-pokal-5260788/bericht</link>
+            <guid isPermaLink="false">1276933</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 19:50:35 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Offensive um Schluroff nicht zu stoppen: Gummersbach zieht in die Playoffs ein]]></title>
+            <description><![CDATA[Trotz verlorenem Hinspiel können die Gummersbacher im letzten Spiel der Gruppenphase überzeugen und ziehen mit einem 29:37 Sieg in die Play Offs der European League ein.]]></description>
+            <link>https://www.handball-world.news/spiel/wybrzeze-danzig-gegen-gummersbach-2026-ehf-pokal-5260780/bericht</link>
+            <guid isPermaLink="false">1276931</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 19:44:23 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Österreich mit viel Schwung und Optimismus vor EM]]></title>
+            <description><![CDATA[Mit viel Optimismus gehen Österreichs Handballfrauen in die am Freitag startende EM. Erstmals in der Ära von Teamchefin Monique Tijsterman stehen fast alle Spielerinnen zur Verfügung, der Aufstieg aus der Vorrundengruppe in Brünn ist durchaus realistisch.]]></description>
+            <link>https://www.handball-world.news/artikel/oesterreich-mit-viel-schwung-und-optimismus-vor-em-1276896</link>
+            <guid isPermaLink="false">1276896</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 17:26:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Liveticker: BHC im Kampf um die Play-offs]]></title>
+            <description><![CDATA[Die European League geht heute in den letzten Spieltag der Gruppenphase. Nachdem sowohl die SG Flensburg-Handewitt als auch der VfL Gummersbach am frühen Abend als Gruppensieger in die nächste Runde eingezogen sind, will der Bergische HC ihnen folgen. Die Partien im Ticker:]]></description>
+            <link>https://www.handball-world.news/matchkalender</link>
+            <guid isPermaLink="false">1224043</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 19:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Die Schiedsrichter-Ansetzungen der Frauen-EM]]></title>
+            <description><![CDATA[Vom 3. bis zum 20. Dezember wird die Handball-EM der Frauen in Polen, Slowakei, Tschechien, Rumänien und der Türkei ausgetragen. Die Schiedsrichter-Ansetzungen des Großturniers auf einen Blick.]]></description>
+            <link>https://www.handball-world.news/artikel/die-schiedsrichter-ansetzungen-der-frauen-em-1276871</link>
+            <guid isPermaLink="false">1276871</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 16:43:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Von Hangstein bis Schluroff: Die Top-Torschützen der 18 Bundesligisten]]></title>
+            <description><![CDATA[Mathias Gidsel ist derzeit der beste Torschütze der Handball-Bundesliga. Doch wer sind die besten Torschützen der einzelnen Teams? Der Blick auf die 18 Bundesligisten.]]></description>
+            <link>https://www.handball-world.news/slideshow/von-hangstein-bis-schluroff-die-top-torschuetzen-der-18-bundesligisten-1249755</link>
+            <guid isPermaLink="false">1249755</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 16:27:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vom Scrollen zum Mitfiebern]]></title>
+            <description><![CDATA[Für Handball-Fans ist die Frauen-EM 2026 Pflicht, meint Dyn-Moderatorin Lea Rostek. Die DHB-Frauen träumen als Vize-Weltmeisterinnen von der nächsten Medaille. Lea Rostek fragt sich in ihrer Kolumne: "Doch wie erreichen wir eigentlich diejenigen, für die Frauenhandball bisher noch kein fester Bestandteil des Sportprogramms ist?"]]></description>
+            <link>https://www.handball-world.news/artikel/vom-scrollen-zum-mitfiebern-1276852</link>
+            <guid isPermaLink="false">1276852</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 16:15:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Köster, Lichtlein und Co.: Diese Spieler bangen um WM 2027]]></title>
+            <description><![CDATA[Am 13. Januar 2027 startet die Handball-Weltmeisterschaft in Deutschland. Neben den deutschen Nationalspielern Nils Lichtlein und Julian Köster drohen auch zahlreiche internationale Topspieler das Turnier verletzungsbedingt zu verpassen. Eine Übersicht:]]></description>
+            <link>https://www.handball-world.news/slideshow/koester-lichtlein-und-co-diese-spieler-bangen-um-wm-2027-1276576</link>
+            <guid isPermaLink="false">1276576</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 16:00:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Handball im Fernsehen: EM-Start, Entscheidung in der European League]]></title>
+            <description><![CDATA[Auch in dieser Woche steht wieder einiges auf dem Programm: In der European League der Männer fällt am Dienstag die Entscheidung darüber, welche Teams den Sprung in die Hauptrunde schaffen. Auch in der Champions League und der Bundesliga warten spannende Duelle. Zudem beginnt in dieser Woche die Europameisterschaft der Frauen. Die TV-Termine der Woche:]]></description>
+            <link>https://www.handball-world.news/artikel/handball-im-fernsehen-em-start-entscheidung-in-der-european-league-1100485</link>
+            <guid isPermaLink="false">1100485</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 15:35:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Die Bundesliga-Transfers für den Sommer 2027 im Überblick]]></title>
+            <description><![CDATA[Bundesliga-Transfers 2027 - Aktuelle Wechsel-Übersicht der Handball-Teams für den Sommer 2027 - Hier weiter lesen]]></description>
+            <link>https://www.handball-world.news/artikel/die-bundesliga-transfers-fuer-den-sommer-2027-im-ueberblick-1243791</link>
+            <guid isPermaLink="false">1243791</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 15:19:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wolff an der Spitze: Die Top-Torhüter der HBL]]></title>
+            <description><![CDATA[Wer sind in der Handball-Bundesliga 2026/27 die Top-Torhüter? Die Übersicht.]]></description>
+            <link>https://www.handball-world.news/artikel/wolff-an-der-spitze-die-top-torhueter-der-hbl-1268506</link>
+            <guid isPermaLink="false">1268506</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 14:52:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Internationaler Handball trauert vor EM-Start um Nationalspielerin]]></title>
+            <description><![CDATA[Der internationale Handball trauert vor dem Start der Handball-EM der Frauen um Yllka Shatri. Die Kreisläuferin der Nationalmannschaft vom Kosovo ist auf dem Rückweg von der Women's IHF Nations Trophy in Bulgarien verstorben.]]></description>
+            <link>https://www.handball-world.news/artikel/internationaler-handball-trauert-vor-em-start-um-nationalspielerin-1276812</link>
+            <guid isPermaLink="false">1276812</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 14:27:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Macht Wolff mit seinem Wechsel den Golla-Fehler?]]></title>
+            <description><![CDATA[Andreas Wolff wechselt 2028 zum VfL Gummersbach - und hat seine Zukunft damit bis 2032 verplant. Ein kluger Schachzug für alle Beteiligten? Oder zeigt der Fall Johannes Golla, wie trügerisch frühzeitige Planungssicherheit im Handball sein kann?]]></description>
+            <link>https://www.handball-world.news/artikel/macht-wolff-mit-seinem-wechsel-den-golla-fehler-1276844</link>
+            <guid isPermaLink="false">1276844</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 14:00:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA["Bock auf Handball: Next Gen" - 24 außergewöhnliche Geschichten zur Heim-WM]]></title>
+            <description><![CDATA[Hendrik Pekeler, der die Abfahrt zu seinem ersten Champions-League-Spiel verschläft. Katharina Filter, die vor einem Auswärtsspiel auf einer Flughafenbank übernachtet. Miro Schluroff, der ausgerechnet während einer Familienfeier einen Anruf vom Bundestrainer bekommt: In ihrem neuen Buch entlocken die Autoren Sascha Klahn und Ruwen Möller den Stars der Handballszene die intimsten, lustigsten, bewegendsten Storys zwischen Kabine, Mannschaftsbus und Anpfiff.]]></description>
+            <link>https://www.handball-world.news/artikel/bock-auf-handball-next-gen-24-aussergewoehnliche-geschichten-zur-heim-wm-1276549</link>
+            <guid isPermaLink="false">1276549</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 14:25:14 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Palicka: Dann wollte er eigentlich schon aufhören]]></title>
+            <description><![CDATA[Am Donnerstag empfangen die Füchse Berlin in der Champions League Paris Saint-Germain. Für Keeper Andreas Palicka ein besonderes Duell. Der Schwede verrät, wann er seine Handball-Karriere eigentlich schon beenden wollte.]]></description>
+            <link>https://www.handball-world.news/artikel/palicka-dann-wollte-er-eigentlich-schon-aufhoeren-1276781</link>
+            <guid isPermaLink="false">1276781</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 13:34:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bundesliga: Diese Verträge laufen im Sommer 2027 aus]]></title>
+            <description><![CDATA[Domagoj Duvnjak, Fabian Wiede oder Silvio Heinevetter: Bei einigen prominenten Namen ist in der Handball-Bundesliga (zumindest offiziell) noch nicht klar, wie es nach der laufenden Saison für sie weitergeht. Welche Verträge im Sommer 2027 auslaufen. Die Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/bundesliga-diese-vertraege-laufen-im-sommer-2027-aus-1252684</link>
+            <guid isPermaLink="false">1252684</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 13:07:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA["So noch nicht gehabt": Wiegert über SCM-Programm bis Jahresende]]></title>
+            <description><![CDATA[Für den SC Magdeburg geht es im letzten Heimspiel des Jahres gegen Dinamo Bukarest. Danach wartet noch ein straffes Programm - und eine Besonderheit, die sogar für Trainer Bennet Wiegert neu ist.]]></description>
+            <link>https://www.handball-world.news/artikel/so-noch-nicht-gehabt-wiegert-ueber-scm-programm-bis-jahresende-1276832</link>
+            <guid isPermaLink="false">1276832</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Zwei Isländer ganz vorne: Die besten Vorlagengeber der Bundesliga]]></title>
+            <description><![CDATA[14 Spieltage wurden bislang in der Opel Handball-Bundesliga 2026/27 absolviert. Wer hat bisher die meisten Assists geliefert? Ein Blick auf die besten Vorlagengeber der Liga:]]></description>
+            <link>https://www.handball-world.news/artikel/zwei-islaender-ganz-vorne-die-besten-vorlagengeber-der-bundesliga-1248485</link>
+            <guid isPermaLink="false">1248485</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:18:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mit 14 Deutschland-Profis: Niederlande fordert drei WM-Teilnehmer]]></title>
+            <description><![CDATA[Die Handball-WM in Deutschland haben die Niederlande verpasst. Nationaltrainer Mark Bult will allerdings den Neuaufbau nutzen und wird im Januar gegen drei WM-Teilnehmer testen.]]></description>
+            <link>https://www.handball-world.news/artikel/mit-14-deutschland-profis-niederlande-fordert-drei-wm-teilnehmer-1276818</link>
+            <guid isPermaLink="false">1276818</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 12:29:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Finale Verkaufsphase: Letzte Chance auf deutsche WM-Tickets]]></title>
+            <description><![CDATA[Für Handball-Fans bietet sich jetzt die letzte Chance, Tickets für ein deutsches WM-Spiel zu ergattern.]]></description>
+            <link>https://www.handball-world.news/artikel/finale-verkaufsphase-letzte-chance-auf-deutsche-wm-tickets-1275604</link>
+            <guid isPermaLink="false">1275604</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 11:01:35 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Rückkehr in die Heimat: Leimeter verlässt Balingen]]></title>
+            <description><![CDATA[Csaba Leimeter hat sich dazu entschieden, den HBW Balingen-Weilstetten zu verlassen. Den Rückraumspieler zieht es zurück in seine ungarische Heimat.]]></description>
+            <link>https://www.handball-world.news/artikel/rueckkehr-in-die-heimat-leimeter-verlaesst-balingen-1276800</link>
+            <guid isPermaLink="false">1276800</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 10:44:50 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Balingen wird "ein bisschen Fan von Lemgo": Strobel wechselt zum TBV]]></title>
+            <description><![CDATA[Einst spielte der spätere Handball-Europameister Martin Strobel für den TBV Lemgo. Bald wird wieder ein Strobel für die Ostwestfalen auflaufen. Es geht um den Neffen von Martin Strobel: Bennet.]]></description>
+            <link>https://www.handball-world.news/artikel/balingen-wird-ein-bisschen-fan-von-lemgo-strobel-wechselt-zum-tbv-1276794</link>
+            <guid isPermaLink="false">1276794</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 10:52:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Taktik-Freak Gaugisch heiß auf EM-Mission: "Druck ist total geil"]]></title>
+            <description><![CDATA[Handball-Bundestrainer Markus Gaugisch brennt für die EM - und hat mit den DHB-Frauen noch viel vor. Auch abseits des Spielfelds.]]></description>
+            <link>https://www.handball-world.news/artikel/taktik-freak-gaugisch-heiss-auf-em-mission-druck-ist-total-geil-1276741</link>
+            <guid isPermaLink="false">1276741</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 10:29:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Comeback verschiebt sich: Aspenbäck fehlt Löwen länger als gedacht]]></title>
+            <description><![CDATA[Schlechte Nachricht für die Rhein-Neckar Löwen: Der Handball-Bundesligist muss länger als ursprünglich angenommen auf Rückraumspieler Edwin Aspenbäck verzichten.]]></description>
+            <link>https://www.handball-world.news/artikel/comeback-verschiebt-sich-aspenbaeck-fehlt-loewen-laenger-als-gedacht-1276764</link>
+            <guid isPermaLink="false">1276764</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 09:27:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Frauen-EM 2026: Das ist der Modus]]></title>
+            <description><![CDATA[24 Nationen, fünf Gastgeberländer und drei Wochen voller Handball: Bei der Frauen-Europameisterschaft 2026 kämpfen die besten Teams Europas um den kontinentalen Titel. Doch wie funktioniert der Turniermodus und welchen Weg muss die deutsche Mannschaft bis ins Finale zurücklegen?]]></description>
+            <link>https://www.handball-world.news/artikel/frauen-em-2026-das-ist-der-modus-1274827</link>
+            <guid isPermaLink="false">1274827</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 09:28:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gidsel pro Spiel zweistellig: Die Top-Torschützen der HBL]]></title>
+            <description><![CDATA[Die Saison 2026/27 der Opel Handball-Bundesliga ist 14 Spieltage alt. Wer hat die meisten Treffer erzielt? Ein Blick auf die Top-Torschützen der Liga:]]></description>
+            <link>https://www.handball-world.news/artikel/gidsel-pro-spiel-zweistellig-die-top-torschuetzen-der-hbl-1248389</link>
+            <guid isPermaLink="false">1248389</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 09:30:50 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Handball am Dienstag: Wo die European League übertragen wird]]></title>
+            <description><![CDATA[Heute steht der 6. Spieltag der EHF European League an. Drei deutsche Handball-Teams sind gefordert. Wo die Partien übertragen werden:]]></description>
+            <link>https://www.handball-world.news/artikel/handball-am-dienstag-wo-die-european-league-uebertragen-wird-1276728</link>
+            <guid isPermaLink="false">1276728</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 08:33:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA["Katastrophal": Essen verspielt Sieben-Tore-Führung gegen Dessau]]></title>
+            <description><![CDATA[Am 13. Spieltag der 2. Handball-Bundesliga erlebt der TUSEM Essen einen bitteren Abend in Dessau: Trotz einer zwischenzeitlichen Sieben-Tore-Führung verliert die Mannschaft mit 28:30 und steht am Ende mit leeren Händen da. Ausschlaggebend ist ein Leistungseinbruch nach der Pause.]]></description>
+            <link>https://www.handball-world.news/spiel/dessau-rosslau-gegen-essen-2026-handball-bundesliga-5214167/bericht</link>
+            <guid isPermaLink="false">1276721</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 07:57:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wiede kommt in Fahrt: Mehr Sicherheit und Verantwortung im Angriff]]></title>
+            <description><![CDATA[Mit 35:27 gegen die TSV Hannover-Burgdorf haben die Füchse Berlin ihre nächsten Punkte eingefahren. Neben dem überragenden Mathias Gidsel rückte auch Fabian Wiede in den Fokus, der offensiv zunehmend zu alter Sicherheit findet. Trainer Nicolej Krickau sieht Fortschritte, während auch Bundestrainer Alfred Gislason das Spiel von der Tribüne aus verfolgte.]]></description>
+            <link>https://www.handball-world.news/artikel/wiede-kommt-in-fahrt-mehr-sicherheit-und-verantwortung-im-angriff-1276719</link>
+            <guid isPermaLink="false">1276719</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 07:23:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[TV für alle, aber leere Halle? DHB-Frauen starten EM-Abenteuer]]></title>
+            <description><![CDATA[Die EM-Auftritte von Deutschlands Handballerinnen werden allesamt im öffentlich-rechtlichen Fernsehen zu sehen sein. In den Arenen vor Ort zeichnet sich ein anderes Bild ab.]]></description>
+            <link>https://www.handball-world.news/artikel/tv-fuer-alle-aber-leere-halle-dhb-frauen-starten-em-abenteuer-1276525</link>
+            <guid isPermaLink="false">1276525</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 07:00:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Döll: "Geil, jetzt geht es irgendwie richtig los"]]></title>
+            <description><![CDATA[WM-Silber im eigenen Land, die Auszeichnung als beste Linksaußen-Spielerin des Turniers und ein Erfolg, auf den sie lange warten musste: Antje Döll hat mit der deutschen Handball-Nationalmannschaft einen Traum verwirklicht. Doch die 38-jährige Kapitänin denkt nicht ans Aufhören. Im Gegenteil: Die Silbermedaille hat ihren Hunger auf mehr erst richtig geweckt.]]></description>
+            <link>https://www.handball-world.news/artikel/doell-geil-jetzt-geht-es-irgendwie-richtig-los-1276553</link>
+            <guid isPermaLink="false">1276553</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 07:46:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: Füchse souverän, Recken bangen um Fischer]]></title>
+            <description><![CDATA[Die Füchse Berlin feierten einen souveränen Sieg gegen die TSV Hannover-Burgdorf, die nur phasenweise Druck auf die Gastgeber machen konnten. Neben 14 Gidsel-Treffern setzte Max Darj 3 Tore und bleibt ohne Fehlwurf in dieser Saison. Die Recken - und Alfred Gislason, der in der Halle war - bangen unterdessen um Justus Fischer, der an der Schulter behandelt wurde.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-fuechse-souveraen-recken-bangen-um-fischer-1276683</link>
+            <guid isPermaLink="false">1276683</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 22:46:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2. HBL: Elbflorenz gewinnt Topspiel, Dessau am Montag]]></title>
+            <description><![CDATA[Zum Auftakt des 13. Spieltags der 2. Handball-Bundesliga hat der HC Elbflorenz das Topspiel für sich entschieden. Der VfL Lübeck-Schwartau kassierte unterdessen eine Klatsche - ebenso wie der TuS Ferndorf. Im einzigen Spiel am Samstag feierte Leipzig nach einem 15:7 zur Pause einen klaren Sieg in Coburg und zog an Punkten in der Tabelle gleich. Am Sonntag jubelten Emsdetten und Minden, am Montag Dessau. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/2-hbl-elbflorenz-gewinnt-topspiel-dessau-am-montag-1275716</link>
+            <guid isPermaLink="false">1275716</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 20:23:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[14 Gidsel-Treffer: Füchse mit Heimsieg gegen Hannover]]></title>
+            <description><![CDATA[Angeführt von einem mit vierzehn Treffern einmal mehr glänzend aufgelegten Mathias Gidsel setzten sich die Füchse Berlin gegen die TSV Hannover-Burgdorf durch, die die Gastgeber nur phasenweise unter Druck setzen konnte. Durch das 35:27 (17:13) halt das Krickau-Team den Anschluss an das Spitzentrio der Handball-Bundesliga.]]></description>
+            <link>https://www.handball-world.news/spiel/berlin-gegen-hannover-2026-handball-bundesliga-5213865/bericht</link>
+            <guid isPermaLink="false">1276655</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 21:13:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Die Top-Torschützinnen der 3. Liga Frauen 2026/27]]></title>
+            <description><![CDATA[Die Saison in den drei Staffeln der 3. Handball-Liga ist gestartet, mit 36 Klubs ist jede Menge Action im höchsten Amateurbereich. Aber wer prägt die Liga aktuell? Ein Blick auf die Top-Torschützinnen der Liga:]]></description>
+            <link>https://www.handball-world.news/artikel/die-top-torschuetzinnen-der-3-liga-frauen-2026-27-1255920</link>
+            <guid isPermaLink="false">1255920</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 16:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Start am Donnerstag: Der Spielplan der Frauen-EM 2026]]></title>
+            <description><![CDATA[In dieser Woche geht's los: Die Handball-Europameisterschaft der Frauen 2026 findet vom 3. bis 20. Dezember in Polen, Rumänien, Tschechien, der Slowakei und der Türkei statt. Ein Blick auf den Spielplan:]]></description>
+            <link>https://www.handball-world.news/artikel/start-am-donnerstag-der-spielplan-der-frauen-em-2026-1211213</link>
+            <guid isPermaLink="false">1211213</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 16:23:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vor 25 Jahren: Warum dieser Zusammenprall die Handball-Welt veränderte]]></title>
+            <description><![CDATA[Am 30. November 2001 stockte den Handball-Fans der Atem. Beim Spiel zwischen dem VfL Gummersbach und dem THW Kiel prallten die beiden Schweden Jan Stankiewicz und Johan Petersson zusammen. Die Bilder aus der Kölner Lanxess-Arena schockten damals die Handball-Welt und haben letztlich auch die Sportart nachhaltig verändert.]]></description>
+            <link>https://www.handball-world.news/artikel/vor-25-jahren-warum-dieser-zusammenprall-die-handball-welt-veraenderte-1275339</link>
+            <guid isPermaLink="false">1275339</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 19:59:31 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Blau gegen Nahi: Kielce verliert Holy War gegen Plock]]></title>
+            <description><![CDATA[In Polens Superliga ist es die Meisterfrage immer wieder ein Zweikampf zwischen den Topteams Orlen Wisla Plock und Industria Kielce. Auch ein überragender Artsem Karalek reichte dem Titelverteidiger im ersten Ligaduell nicht, Plock siegte 36:30 (17:15).]]></description>
+            <link>https://www.handball-world.news/artikel/blau-gegen-nahi-kielce-verliert-holy-war-gegen-plock-1276554</link>
+            <guid isPermaLink="false">1276554</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 15:33:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Matchball: So kommen Gummersbach und BHC in die EL-Playoffs]]></title>
+            <description><![CDATA[In der EHF European League steht der letzte Spieltag der Gruppenphase an. Nachdem sich die SG Flensburg-Handewitt schon frühzeitig das Weiterkommen sicherte, könnten nun auch der VfL Gummersbach und der Bergische HC folgen. Eine Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/matchball-so-kommen-gummersbach-und-bhc-in-die-el-playoffs-1274329</link>
+            <guid isPermaLink="false">1274329</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 08:40:40 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bittere Nachricht: Göppingen muss auf Spielmacher Newel verzichten]]></title>
+            <description><![CDATA[Handball-Bundesligist Frisch Auf Göppingen muss einen Rückschlag verkraften. Spielmacher Elias Newel hat sich beim Auswärtsspiel in Wetzlar eine schwere Verletzung zugezogen. Nach weiteren Untersuchungen steht nun die Diagnose fest.]]></description>
+            <link>https://www.handball-world.news/artikel/bittere-nachricht-goeppingen-muss-auf-spielmacher-newel-verzichten-1276602</link>
+            <guid isPermaLink="false">1276602</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 14:48:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gerüst steht: Der Kader des SC Magdeburg 2027/28]]></title>
+            <description><![CDATA[Ein Blick auf den Kader des SC Magdeburgs für die Saison 2028/29:]]></description>
+            <link>https://www.handball-world.news/artikel/geruest-steht-der-kader-des-sc-magdeburg-2027-28-1276542</link>
+            <guid isPermaLink="false">1276542</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 14:41:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hanning: Über Wolff-Transfer und Köster-Verletzung]]></title>
+            <description><![CDATA[Andi Wolff und der Wechsel zum VfL Gummersbach waren das Top-Thema der letzten Woche. "Es ist fünf Jahre her, da hat der VfL Gummersbach vom Aufstieg in die 1. Bundesliga geträumt. Jetzt verpflichten sie Andi Wolff und reden von der Deutschen Meisterschaft", so Bob Hanning in seiner kicker-Kolumne. Auch die Verletzung von Julian Köster ist ein Thema, weil der Kieler "der kompletteste Spieler in Abwehr und Angriff" ist.]]></description>
+            <link>https://www.handball-world.news/videos/hanning-ueber-wolff-transfer-und-koester-verletzung-1276552</link>
+            <guid isPermaLink="false">1276552</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 14:49:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Füchse müssen Rückschlag verkraften: Prantners WM-Teilnahme fraglich]]></title>
+            <description><![CDATA[Die Füchse Berlin müssen einen weiteren Ausfall verkraften: Rechtsaußen Leo Prantner fällt erstmal aus. Auch seine WM-Teilnahme für die italienische Nationalmannschaft ist in Gefahr.]]></description>
+            <link>https://www.handball-world.news/artikel/fuechse-muessen-rueckschlag-verkraften-prantners-wm-teilnahme-fraglich-1276590</link>
+            <guid isPermaLink="false">1276590</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 14:29:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eine Rückkehrerin als entscheidendes Puzzlestück? DHB-Frauen starten die Medaillenjagd]]></title>
+            <description><![CDATA[Am Freitag starten die deutschen Frauen in die Handball-EM. Eine Akteurin steht sportlich wie gesellschaftlich im Mittelpunkt.]]></description>
+            <link>https://www.handball-world.news/artikel/eine-rueckkehrerin-als-entscheidendes-puzzlestueck-dhb-frauen-starten-die-medaillenjagd-1276473</link>
+            <guid isPermaLink="false">1276473</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 14:17:10 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Deutschlands Handballer fordern Joko und Klaas im Free-TV]]></title>
+            <description><![CDATA[Deutschlands Handballnationalmannschaft der Männer kämpfen im Januar bei der Heim-WM. Am Neujahrstag gibt es eine Sondersendung "Die deutsche Handball-Nationalmannschaft gegen Joko & Klaas". Wer dabei ist:]]></description>
+            <link>https://www.handball-world.news/artikel/deutschlands-handballer-fordern-joko-und-klaas-im-free-tv-1276490</link>
+            <guid isPermaLink="false">1276490</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 14:15:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dramatischer Punktgewinn in letzter Sekunde: Potsdam bleibt zu Hause ungeschlagen]]></title>
+            <description><![CDATA[Der 1. VfL Potsdam hat sich am Sonntagabend am 13. Spieltag der 2. Handball-Bundesliga mit einem verwandelten Siebenmeter in letzter Sekunde ein 28:28 (15:14) gegen den TuS N-Lübbecke gesichert. Damit bleiben die Adler auch im siebten Heimspiel der laufenden Saison ungeschlagen.]]></description>
+            <link>https://www.handball-world.news/spiel/potsdam-gegen-n-luebbecke-2026-handball-bundesliga-5214161/bericht</link>
+            <guid isPermaLink="false">1276520</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 13:51:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gidsel staunt über Wolff-Transfer: "Unfassbar, dass er nach Gummersbach geht"]]></title>
+            <description><![CDATA[Der Wechsel von Andreas Wolff zum VfL Gummersbach ist schon jetzt einer der spektakulärsten Transfers mit Blick auf die Saison 2028/29. Auch Welthandballer Mathias Gidsel zeigt sich beeindruckt und sieht in Wolffs Verpflichtung ein klares Signal, wie er im Gespräch mit handball-world erklärt.]]></description>
+            <link>https://www.handball-world.news/artikel/gidsel-staunt-ueber-wolff-transfer-unfassbar-dass-er-nach-gummersbach-geht-1276491</link>
+            <guid isPermaLink="false">1276491</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 14:58:57 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Die Top-Torschützen der 3. Liga]]></title>
+            <description><![CDATA[Vier Staffeln gibt es in der 3. Handball-Liga. Mit 64 Klubs herrscht jede Menge Action im höchsten Amateurbereich. Wer prägt die Liga aktuell? Ein Blick auf die Top-Torschützen der Liga:]]></description>
+            <link>https://www.handball-world.news/artikel/die-top-torschuetzen-der-3-liga-1253916</link>
+            <guid isPermaLink="false">1253916</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 12:53:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Verlosung: Tickets für Lemgo-Bergischer HC zu gewinnen]]></title>
+            <description><![CDATA[Mit freundlicher Unterstützung von Lidl, Frische-Partner des DHB und Namenssponsor des Final4 des DHB-Pokal der Handball Bundesliga, verlosen wir auf Instagram 4x2 Karten für das bevorstehende HBL-Spiel zwischen dem TBV Lemgo Lippe und dem Bergischen HC am 06. Dezember, 17:00 Uhr.]]></description>
+            <link>https://www.handball-world.newshttps://www.instagram.com/p/DgXX6S8tFsW/</link>
+            <guid isPermaLink="false">1162566</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 12:44:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Nach vierter Liga-Niederlage: Aalborg entlässt Cheftrainer Dahl]]></title>
+            <description><![CDATA[Als erstes Team konnte Aalborg Veszprem vergangene Woche in der Handball Champions League einen Punkt abknöpfen. In der dänischen Betoro Herreligaen ist der Abo-Meister allerdings noch nicht in Fahrt gekommen. Nachdem man am Sonntag auf Platz drei abrutschte, reagierten die Nordjütländer am Montagmittag: Simon Dahl ist nicht länger Cheftrainer.]]></description>
+            <link>https://www.handball-world.news/artikel/nach-vierter-liga-niederlage-aalborg-entlaesst-cheftrainer-dahl-1276566</link>
+            <guid isPermaLink="false">1276566</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 12:43:42 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Der EM-Kader von Deutschlands Handballerinnen im Portrait]]></title>
+            <description><![CDATA[Bundestrainer Markus Gaugisch hat seinen Kader für die Handball-EM der Frauen noch einmal mit Xenia Smits aufgestockt. Wie schon im Vorjahr beim Gewinn von WM-Silber im eigenen Land, geht man auch diesmal mit 17 Spielerinnen in die Endrunde. Der Kader im Portrait:]]></description>
+            <link>https://www.handball-world.news/slideshow/der-em-kader-von-deutschlands-handballerinnen-im-portrait-1274518</link>
+            <guid isPermaLink="false">1274518</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 12:29:44 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Morgen letzte Chance: Resttickets für Handball-WM verfügbar]]></title>
             <description><![CDATA[Eigentlich waren die Spiele der deutschen Handballer bei der Heim-WM im Januar schon ausverkauft. Jetzt kommen doch noch einige Restkarten auf den Markt.]]></description>
@@ -23,7 +431,7 @@
             <link>https://www.handball-world.news/artikel/auf-einen-blick-die-spiele-der-woche-1140721</link>
             <guid isPermaLink="false">1140721</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 11:51:04 GMT</pubDate>
+            <pubDate>Mon, 30 Nov 2026 16:16:20 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Gegen Vater und Ex-Trainer: Grgic erlebte besonderen Nachmittag]]></title>
@@ -114,14 +522,6 @@
             <pubDate>Mon, 30 Nov 2026 07:44:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Bundesliga: Diese Verträge laufen im Sommer 2027 aus]]></title>
-            <description><![CDATA[Domagoj Duvnjak, Fabian Wiede oder Silvio Heinevetter: Bei einigen prominenten Namen ist in der Handball-Bundesliga (zumindest offiziell) noch nicht klar, wie es nach der laufenden Saison für sie weitergeht. Welche Verträge im Sommer 2027 auslaufen. Die Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/bundesliga-diese-vertraege-laufen-im-sommer-2027-aus-1252684</link>
-            <guid isPermaLink="false">1252684</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 07:25:20 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Handball am Montag: Mit erster- und zweiter HBL]]></title>
             <description><![CDATA[Nach einem vollen Wochenende sind heute vier deutsche Teams gefordert. Insgesamt stehen jeweils eine Partie in der ersten- und zweiten Handballbundesliga auf dem Programm. Wo die Partien Übertragen werden:]]></description>
             <link>https://www.handball-world.news/artikel/handball-am-montag-mit-erster-und-zweiter-hbl-1276424</link>
@@ -147,11 +547,11 @@
         </item>
         <item>
             <title><![CDATA[HBL: Wetzlar und Löwen jubeln, Top-Teams unbeschadet]]></title>
-            <description><![CDATA[Am 14. Spieltag der Handball-Bundesliga hat die HSG Wetzlar ihren ersten Heimsieg gefeiert. Auch die Rhein-Neckar Löwen schafften ihren Befreiungsschlag nach sieben Spielen ohne Erfolg. Die Top-Teams blieben unbeschadet und auch die MT Melsungen fand gegen Hamburg zurück in die Erfolgsspur. Die Spiele, Ergebnisse und Torschützen sowie die Video-Highlights der einzelnen Partien in der Übersicht:]]></description>
+            <description><![CDATA[Am 14. Spieltag der Handball-Bundesliga hat die HSG Wetzlar ihren ersten Heimsieg gefeiert. Auch die Rhein-Neckar Löwen schafften ihren Befreiungsschlag nach sieben Spielen ohne Erfolg. Die Top-Teams blieben unbeschadet, auch die Füchse am Montag. Zudem fand die MT Melsungen gegen Hamburg zurück in die Erfolgsspur. Die Spiele, Ergebnisse und Torschützen sowie die Video-Highlights der einzelnen Partien in der Übersicht:]]></description>
             <link>https://www.handball-world.news/artikel/hbl-wetzlar-und-loewen-jubeln-top-teams-unbeschadet-1275711</link>
             <guid isPermaLink="false">1275711</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 22:33:07 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 09:07:15 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Im Video: SC Magdeburg schüttelt Eisenach am Ende ab]]></title>
@@ -272,6 +672,14 @@
             <guid isPermaLink="false">1276189</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sun, 29 Nov 2026 18:57:23 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[17 Spielerinnen nominiert: Das ist Deutschlands Kader für die Handball-EM]]></title>
+            <description><![CDATA[Am Freitag (04. Dezember) startet Deutschland in Bratislava in die Handball-EM der Frauen. Bundestrainer Markus Gaugisch hat 17 Spielerinnen für das Großturnier nominiert und setzt dabei auf 15 Vize-Weltmeisterinnen. Das ist der Kader der DHB-Auswahl:]]></description>
+            <link>https://www.handball-world.news/artikel/17-spielerinnen-nominiert-das-ist-deutschlands-kader-fuer-die-handball-em-1266750</link>
+            <guid isPermaLink="false">1266750</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 12:59:31 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Derby zwischen dem SCM und Eisenach: "Da liegen 60 harte Minuten vor uns"]]></title>
@@ -400,14 +808,6 @@
             <guid isPermaLink="false">1276023</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sat, 28 Nov 2026 22:35:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[2. HBL: Elbflorenz gewinnt Topspiel, Emsdetten verlässt Tabellenkeller]]></title>
-            <description><![CDATA[Zum Auftakt des 13. Spieltags der 2. Handball-Bundesliga hat der HC Elbflorenz das Topspiel für sich entschieden. Der VfL Lübeck-Schwartau kassierte unterdessen eine Klatsche - ebenso wie der TuS Ferndorf. Im einzigen Spiel am Samstag feierte Leipzig nach einem 15:7 zur Pause einen klaren Sieg in Coburg und zog an Punkten in der Tabelle gleich. Am Sonntag jubelten Emsdetten und Minden. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/2-hbl-elbflorenz-gewinnt-topspiel-emsdetten-verlaesst-tabellenkeller-1275716</link>
-            <guid isPermaLink="false">1275716</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 19:26:42 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Norwegen und Dänemark unterstreichen EM-Ambitionen]]></title>
@@ -570,20 +970,12 @@
             <pubDate>Sat, 28 Nov 2026 08:59:52 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Handball am Samstag: EM-Generalprobe und Sportstudio für DHB-Frauen]]></title>
-            <description><![CDATA[Heute richtet sich der Blick am Samstag nach Baden-Württemberg. Um 15.30 Uhr wollen Deutschlands Handballerinnen im zweiten Test gegen den WM-Dritten Frankreich Schwung mitnehmen für die EM. In der Handball-Bundesliga absolvieren Rhein-Neckar Löwen ein Krisenduell. Auch in 2. und 3. Liga wird gespielt. Ein Klick auf den Zwischenstand führt direkt zum Liveticker, einer auf das Team zu weiteren Infos wie Kader, News und Vereinsspielplan.]]></description>
-            <link>https://www.handball-world.news/artikel/handball-am-samstag-em-generalprobe-und-sportstudio-fuer-dhb-frauen-1262208</link>
+            <title><![CDATA[Handball am Samstag: HBL mit Kiel, Flensburg und Füchsen]]></title>
+            <description><![CDATA[Am Samstagabend sind gleich mehrere Topteams der Handball-Bundesliga im Einsatz, zudem gibt es auch bei der Handball-EM der Frauen weiter. Auch in 2. und 3. Liga wird gespielt. Ein Klick auf den Zwischenstand führt direkt zum Liveticker, einer auf das Team zu weiteren Infos wie Kader, News und Vereinsspielplan.]]></description>
+            <link>https://www.handball-world.news/artikel/handball-am-samstag-hbl-mit-kiel-flensburg-und-fuechsen-1262208</link>
             <guid isPermaLink="false">1262208</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 08:26:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Handball-EM 2026: So funktioniert das Turnier]]></title>
-            <description><![CDATA[24 Nationen, fünf Gastgeberländer und drei Wochen voller Handball: Bei der Frauen-Europameisterschaft 2026 kämpfen die besten Teams Europas um den kontinentalen Titel. Doch wie funktioniert der Turniermodus und welchen Weg muss die deutsche Mannschaft bis ins Finale zurücklegen?]]></description>
-            <link>https://www.handball-world.news/artikel/handball-em-2026-so-funktioniert-das-turnier-1274827</link>
-            <guid isPermaLink="false">1274827</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 08:00:03 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 15:36:44 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Marius Steinhauser: Zurück in die Zukunft]]></title>
@@ -722,14 +1114,6 @@
             <pubDate>Sat, 28 Nov 2026 07:06:49 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Finale Verkaufsphase: Letzte Chance auf deutsche WM-Tickets]]></title>
-            <description><![CDATA[Für Handball-Fans bietet sich in der kommenden Woche die letzte Chance, Tickets für ein deutsches WM-Spiel zu ergattern.]]></description>
-            <link>https://www.handball-world.news/artikel/finale-verkaufsphase-letzte-chance-auf-deutsche-wm-tickets-1275604</link>
-            <guid isPermaLink="false">1275604</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 14:37:03 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Laut Gaugisch: "Bestätigung der Arbeit" für DHB-Frauen]]></title>
             <description><![CDATA[Die deutschen Handballerinnen sind bereit für die Handball-EM 2026. Mit einem überzeugenden 32:27-Erfolg gegen Frankreich haben die DHB-Frauen ein klares Signal gesendet. Bundestrainer Markus Gaugisch blickt selbstbewusst auf die bevorstehende EM. Doch die Französinnen dürften sich im zweiten Duell am Samstag revanchieren wollen.]]></description>
             <link>https://www.handball-world.news/artikel/laut-gaugisch-bestaetigung-der-arbeit-fuer-dhb-frauen-1275617</link>
@@ -824,390 +1208,6 @@
             <guid isPermaLink="false">1275550</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Fri, 27 Nov 2026 09:49:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Mit WM-Silber im Rücken: Vogel über die deutschen EM-Ambitionen]]></title>
-            <description><![CDATA[Nach dem deutlichen 32:27-Erfolg gegen Frankreich blickt Emily Vogel voller Vorfreude auf die anstehende Handball-EM. Im exklusiven Gespräch mit handball-world spricht die Nationalspielerin über die Erkenntnisse aus dem Härtetest, das anstehende zweite Duell mit Frankreich und die gewachsenen Ansprüche nach WM-Silber.]]></description>
-            <link>https://www.handball-world.news/artikel/mit-wm-silber-im-ruecken-vogel-ueber-die-deutschen-em-ambitionen-1275540</link>
-            <guid isPermaLink="false">1275540</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 09:12:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Dann hätten wir es nicht gemacht": Schindler erklärt den Wolff-Transfer]]></title>
-            <description><![CDATA[Der Stolz ist zu spüren. Anstatt Stars abzugeben, hat man nun mit Andreas Wolff den wohl bekanntesten aktiven, deutschen Handballer zum VfL Gummersbach geholt. VfL-Geschäftsführer Christoph Schindler erklärt bei handball-world, warum der Klub den Europameister von 2016 unter Vertrag genommen hat.]]></description>
-            <link>https://www.handball-world.news/artikel/dann-haetten-wir-es-nicht-gemacht-schindler-erklaert-den-wolff-transfer-1275387</link>
-            <guid isPermaLink="false">1275387</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 12:02:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Moral auf Lemgoer Seite, Frust in Balingen: Die Stimmen zum Krimi]]></title>
-            <description><![CDATA[Lemgo jubelt nach einem dramatischen Auswärtssieg, Balingen hadert mit der nächsten knappen Niederlage. Während die Lipper ihre Moral und Coolness hervorheben, sieht Mex Raguse beim HBW vor allem in der Crunchtime noch Lernbedarf.]]></description>
-            <link>https://www.handball-world.news/artikel/moral-auf-lemgoer-seite-frust-in-balingen-die-stimmen-zum-krimi-1275532</link>
-            <guid isPermaLink="false">1275532</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 08:14:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Da bin ich zu dumm": Gidsel über seine 14 Tore im CL-Spiel]]></title>
-            <description><![CDATA[Mathias Gidsel führt die Füchse Berlin mit 14 Toren zum wichtigen CL-Sieg gegen Melsungen. Doch trotz seiner nächsten Gala sieht der Däne noch Luft nach oben, spricht über die Fehler im Spiel, seine persönliche Torquote und die Chancen der Berliner auf das Weiterkommen in der Königsklasse.]]></description>
-            <link>https://www.handball-world.news/artikel/da-bin-ich-zu-dumm-gidsel-ueber-seine-14-tore-im-cl-spiel-1275524</link>
-            <guid isPermaLink="false">1275524</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 07:49:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Handball am Freitag: HBL mit Gummersbach und Kiel, Topspiel in 2. HBL]]></title>
-            <description><![CDATA[Der 14. Spieltag der Handball-Bundesliga hat gleich drei Partien am Freitagabend. Unter anderem sind Gummersbach und der THW Kiel im Einsatz. Die 2. HBL hat das Topspiel zwischen Hagen und Elbflorenz. Auch in der 3. Liga und international wird gespielt. Wo die Partien übertragen werden:]]></description>
-            <link>https://www.handball-world.news/artikel/handball-am-freitag-hbl-mit-gummersbach-und-kiel-topspiel-in-2-hbl-1247433</link>
-            <guid isPermaLink="false">1247433</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 07:26:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Krafttraining, Arbeit, Hallentraining, Schlafen: Der Alltag einer Profihandballerin]]></title>
-            <description><![CDATA[Das Leben einer Profisportlerin ist häufig durchgetaktet: Neben Mannschaftstraining, Krafteinheiten und Regeneration gehört häufig auch noch ein zweites Standbein dazu. Viel Zeit bleibt im Alltag anschließend nicht mehr. Mit der Kampagne 'Frauen. Verdienen. Mehr.' möchte der Buxtehuder SV genau auf solche Aspekte aufmerksam machen und dem Frauenhandball mehr Sichtbarkeit geben.]]></description>
-            <link>https://www.handball-world.news/artikel/krafttraining-arbeit-hallentraining-schlafen-der-alltag-einer-profihandballerin-1275266</link>
-            <guid isPermaLink="false">1275266</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 07:00:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Lichtlein kämpft um die Heim-WM: "Was, wenn nicht?"]]></title>
-            <description><![CDATA[Nils Lichtlein muss weiter auf sein Comeback warten. Nach zuletzt eher ernüchternden Nachrichten von Füchse-Trainer Nicolej Krickau gibt der Rückraumspieler nun selbst ein Update zu seiner Schulterverletzung. Mit handball-world spricht der 24-Jährige über seine WM-Chancen und die Gedanken an einen möglichen Ausfall.]]></description>
-            <link>https://www.handball-world.news/artikel/lichtlein-kaempft-um-die-heim-wm-was-wenn-nicht-1275518</link>
-            <guid isPermaLink="false">1275518</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 06:54:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Video: Hutecek wirft Lemgo in Balingen zum Krimisieg]]></title>
-            <description><![CDATA[Das 28:27 von Lukas Hutecek war die erste Führung des TBV Lemgo Lippe nach der Pause - und es war der Siegtreffer gegen HBW Balingen-Weilstetten, da die Hausherren im letzten Angriff nicht mehr antworten konnten.]]></description>
-            <link>https://www.handball-world.news/videos/video-hutecek-wirft-lemgo-in-balingen-zum-krimisieg-1275470</link>
-            <guid isPermaLink="false">1275470</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 22:45:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Dank Traumstart: Füchse gewinnen deutsches CL-Duell gegen Melsungen]]></title>
-            <description><![CDATA[Die Füchse Berlin hatten keine Punkte mit in die Hauptrunde genommen und den Auftakt der Hauptrunde in Aalborg verloren, im deutschen Duell der Königsklasse im Handball gegen die MT Melsungen hielten sie dem Druck aber stand und dürfen nach dem 33:29-Erfolg gegen den Ligakonkurrenten wieder auf das Weiterkommen hoffen.]]></description>
-            <link>https://www.handball-world.news/spiel/berlin-gegen-melsungen-2026-ehf-champions-league-5275644/bericht</link>
-            <guid isPermaLink="false">1275441</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 22:21:34 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Da gibt es fast nichts zu meckern": Döll schwärmt nach DHB-Gala]]></title>
-            <description><![CDATA[Mit einem beeindruckenden 32:27-Erfolg gegen WM-Dritten Frankreich haben die DHB-Frauen ihre EM-Generalprobe bestanden. Vor allem die erste Halbzeit mit einer 20:8-Führung sorgte für Begeisterung. Kapitänin Antje Döll verrät im exklusiven Gespräch mit handball-world, wie sie die starke Leistung einordnet.]]></description>
-            <link>https://www.handball-world.news/artikel/da-gibt-es-fast-nichts-zu-meckern-doell-schwaermt-nach-dhb-gala-1275468</link>
-            <guid isPermaLink="false">1275468</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 08:16:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Abwehrbollwerk und Torfestival: DHB-Frauen überrollen Frankreich vor der Pause]]></title>
-            <description><![CDATA[Deutschland setzte im Härtetest vor der Handball-EM der Frauen gegen Frankreich ein deutliches Ausrufezeichen. Nach einer überragenden ersten Halbzeit (20:8) und einer zwischenzeitlichen Zwölf-Tore-Führung wurde es zum Ende noch einmal etwas enger. Am Ende feierte die DHB-Auswahl einen 32:27-Erfolg gegen den WM-Dritten.]]></description>
-            <link>https://www.handball-world.news/spiel/deutschland-gegen-frankreich-2026-handball-nationalteams-frauen-freundschaftsspiele-5268068/bericht</link>
-            <guid isPermaLink="false">1275429</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 20:38:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Lemgo gewinnt Krimi in Balingen mit erster Führung nach der Pause]]></title>
-            <description><![CDATA[In den letzten fünf Duellen zwischen dem HBW Balingen-Weilstetten und dem TBV Lemgo-Lippe ging stets Lemgo als Sieger hervor. Auch heute konnten der TBV seine Serie mit einem 28:27 Auswärtssieg fortsetzen - der Siegtreffer war dabei die erste Führung nach der Pause. Der TBV rangiert auf dem sechsten Platz, Balingen liegt weiterhin auf dem fünfzehnten Rang.]]></description>
-            <link>https://www.handball-world.news/spiel/balingen-gegen-lemgo-2026-handball-bundesliga-5213872/bericht</link>
-            <guid isPermaLink="false">1275427</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 21:22:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[DHB-Pokal: Halbfinal-Auslosung bringt echtes Favoritenduell]]></title>
-            <description><![CDATA[Die Halbfinal-Auslosung des DHB-Pokals verspricht Hochspannung beim Haushahn Final4 in Stuttgart. Besonders ein Duell lässt bereits jetzt aufhorchen und sorgt für ein echtes Favoritenduell.]]></description>
-            <link>https://www.handball-world.news/artikel/dhb-pokal-halbfinal-auslosung-bringt-echtes-favoritenduell-1275450</link>
-            <guid isPermaLink="false">1275450</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 21:45:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Mex Raguse bleibt: Nächste Verlängerung bei Balingen]]></title>
-            <description><![CDATA[Nach Yonatan Dayan, Magnus Grupe, Sascha Pfattheicher, Tim Ruggiero-Matthes und Mannschaftskapitän Tobias Heinzelmann hat auch Mex Raguse seinen Vertrag bei HBW Balingen-Weilstetten verlängert. Der Handball-Bundesligist schafft so zusehends Planungssicherheit für die neue Saison.]]></description>
-            <link>https://www.handball-world.news/artikel/mex-raguse-bleibt-naechste-verlaengerung-bei-balingen-1275465</link>
-            <guid isPermaLink="false">1275465</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 20:54:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Transferticker: Wolff-Deal, BHC-Personalien]]></title>
-            <description><![CDATA[Was passiert gerade auf dem Handball-Transfermarkt? Im Transferticker von handball-world gibt es - in Kooperation mit Picard - die neuesten Entwicklungen.]]></description>
-            <link>https://www.handball-world.news/liveticker/handball-transfers-1034721</link>
-            <guid isPermaLink="false">1034721</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 16:47:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gute Idee für den Handball? Jetzt ist der richtige Zeitpunkt!]]></title>
-            <description><![CDATA[Wie lässt sich eine gute Idee für den Handball verwirklichen? Der FDDH bietet auch 2027 Möglichkeiten, engagierte Projekte auf den Weg zu bringen.]]></description>
-            <link>https://www.handball-world.news/artikel/gute-idee-fuer-den-handball-jetzt-ist-der-richtige-zeitpunkt-1275324</link>
-            <guid isPermaLink="false">1275324</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 16:23:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Witzke über Flensburgs Grgic-Transfer: "Das war für mich überraschend"]]></title>
-            <description><![CDATA[Nach einem von Verletzungen und sportlichen Enttäuschungen geprägten Jahr bei der SG Flensburg-Handewitt wagt Luca Witzke beim Handball Club Hamburg einen Neustart. Im Gespräch mit handball-world gibt der Nationalspieler Einblicke in die Hintergründe seiner gescheiterten Mission an der Förde.]]></description>
-            <link>https://www.handball-world.news/artikel/witzke-ueber-flensburgs-grgic-transfer-das-war-fuer-mich-ueberraschend-1275313</link>
-            <guid isPermaLink="false">1275313</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 16:00:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Zwischen Mutterglück und EM-Ambitionen: Minko kämpft sich zurück]]></title>
-            <description><![CDATA[Estelle Nze Minko ist zurück auf dem Handballfeld und hat nach der Geburt ihres Sohnes einen besonderen Weg hinter sich. Mit Frankreich richtet die Rückraumspielerin den Blick nun auf die bevorstehende Europameisterschaft. Wie sie Muttersein und Leistungssport unter einen Hut bringt:]]></description>
-            <link>https://www.handball-world.news/artikel/zwischen-mutterglueck-und-em-ambitionen-minko-kaempft-sich-zurueck-1275337</link>
-            <guid isPermaLink="false">1275337</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 15:33:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Mit sofortiger Wirkung: Krefeld trennt sich von nächstem Kreisläufer]]></title>
-            <description><![CDATA[Beim Zweitliga-Absteiger HSG Krefeld Niederrhein gibt es derzeit große personelle Veränderungen: Der Trainer wurde gewechselt, der Kapitän freigestellt und jetzt folgt die Trennung vom nächsten Kreisläufer.]]></description>
-            <link>https://www.handball-world.news/artikel/mit-sofortiger-wirkung-krefeld-trennt-sich-von-naechstem-kreislaeufer-1275350</link>
-            <guid isPermaLink="false">1275350</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 14:38:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Die Bundesliga-Transfers für den Sommer 2027 im Überblick]]></title>
-            <description><![CDATA[Bundesliga-Transfers 2027 - Aktuelle Wechsel-Übersicht der Handball-Teams für den Sommer 2027 - Hier weiter lesen]]></description>
-            <link>https://www.handball-world.news/artikel/die-bundesliga-transfers-fuer-den-sommer-2027-im-ueberblick-1243791</link>
-            <guid isPermaLink="false">1243791</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 11:53:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Die Teilnehmer an der Frauen-EM 2026]]></title>
-            <description><![CDATA[24 Nationen kämpfen vom 3. bis zum 20. Dezember 2026 an sechs Orten in fünf Ländern um den EM-Titel. Ein Blick auf das Teilnehmerfeld der Handball-Europameisterschaft der Frauen 2026:]]></description>
-            <link>https://www.handball-world.news/artikel/die-teilnehmer-an-der-frauen-em-2026-1200077</link>
-            <guid isPermaLink="false">1200077</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 13:44:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Transfer-Coup mit Ansage: Wolffs Meistertraum in Gummersbach]]></title>
-            <description><![CDATA[Ein Torhüter mit "Aura" und großen Zielen: Deutschlands bekanntester Handballer will Gummersbach zurück zu alter Größe führen. Über eine Lücke in der Titelsammlung und einen Neustart mit fast 40.]]></description>
-            <link>https://www.handball-world.news/artikel/transfer-coup-mit-ansage-wolffs-meistertraum-in-gummersbach-1275332</link>
-            <guid isPermaLink="false">1275332</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 13:18:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Türkei vor historischer Premiere bei der Handball-WM 2027]]></title>
-            <description><![CDATA[Erstmals steht die Türkei bei einer Männer-Handball-Weltmeisterschaft auf der Platte. Die Premiere in Deutschland soll mehr als nur ein sportliches Abenteuer werden. Was sich die Mannschaft von Oliver Roy Camino vorgenommen hat:]]></description>
-            <link>https://www.handball-world.news/artikel/tuerkei-vor-historischer-premiere-bei-der-handball-wm-2027-1275289</link>
-            <guid isPermaLink="false">1275289</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 12:51:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Matschke über Ex-Verein Wetzlar: "Wundere mich, dass sie ..."]]></title>
-            <description><![CDATA[Ben Matschke trifft mit Frisch Auf Göppingen in der Handball-Bundesliga am Freitag auf die HSG Wetzlar. Vor dem Duell gegen seinen Ex-Klub äußert Matschke seine Verwunderung über die aktuelle Situation der Mittelhessen.]]></description>
-            <link>https://www.handball-world.news/artikel/matschke-ueber-ex-verein-wetzlar-wundere-mich-dass-sie-1275267</link>
-            <guid isPermaLink="false">1275267</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 12:23:06 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Geht die Talfahrt weiter? Rhein-Neckar-Löwen vor Krisenduell]]></title>
-            <description><![CDATA[Schon lange haben die Rhein-Neckar Löwen in der Bundesliga nicht mehr gewonnen. Gelingt im Landesduell gegen den Tabellenvorletzten Bietigheim kein Sieg, droht dem früheren Meister der Abstiegskampf.]]></description>
-            <link>https://www.handball-world.news/artikel/geht-die-talfahrt-weiter-rhein-neckar-loewen-vor-krisenduell-1275260</link>
-            <guid isPermaLink="false">1275260</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 11:55:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ergebnisse und Tabelle der Asienmeisterschaft der Frauen]]></title>
-            <description><![CDATA[In Kasachstans Metropole Almaty wird aktuell die Asienmeisterschaft ausgespielt. Die zehn Teams kämpfen nicht nur um die Medaillen. Das Turnier dient auch als Qualifikation für die Handball-WM 2027, die im kommenden Jahr in Ungarn ausgespielt wird.]]></description>
-            <link>https://www.handball-world.news/artikel/ergebnisse-und-tabelle-der-asienmeisterschaft-der-frauen-1275223</link>
-            <guid isPermaLink="false">1275223</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 11:29:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kooij-Vertrag nicht verlängert: BHC verpflichtet Kreisläufer von Zweitligist]]></title>
-            <description><![CDATA[Der Bergische HC nimmt zur kommenden Saison Veränderungen am Kreis vor. Der Vertrag von Lars Kooij wird nicht verlängert. Sein Nachfolger steht bereits fest.]]></description>
-            <link>https://www.handball-world.news/artikel/kooij-vertrag-nicht-verlaengert-bhc-verpflichtet-kreislaeufer-von-zweitligist-1275296</link>
-            <guid isPermaLink="false">1275296</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 12:47:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Wolff in diesem Team: Der Kader des VfL Gummersbach 2028/29]]></title>
-            <description><![CDATA[Wie sieht der Kader des VfL Gummersbach für die Handball-Saison 2026/27 aus?]]></description>
-            <link>https://www.handball-world.news/artikel/wolff-in-diesem-team-der-kader-des-vfl-gummersbach-2028-29-1266595</link>
-            <guid isPermaLink="false">1266595</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 12:52:35 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Einer der größten Transfers" der VfL-Geschichte: Gummersbach holt Wolff]]></title>
-            <description><![CDATA[Dem VfL Gummersbach ist ein großer Transfer-Coup gelungen: Der deutsche Handball-Nationaltorhüter Andreas Wolff wechselt 2028 vom THW Kiel ins Oberbergische.]]></description>
-            <link>https://www.handball-world.news/artikel/einer-der-groessten-transfers-der-vfl-geschichte-gummersbach-holt-wolff-1275291</link>
-            <guid isPermaLink="false">1275291</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 11:26:20 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Die Schiedsrichter-Ansetzungen der 2. HBL]]></title>
-            <description><![CDATA[10. Spieltag in der 2. Handball-Bundesliga - Die Schiedsrichter-Ansetzungen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/die-schiedsrichter-ansetzungen-der-2-hbl-1069520</link>
-            <guid isPermaLink="false">1069520</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 10:35:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ohne Wolff: Der Kader des THW Kiel 2028/29]]></title>
-            <description><![CDATA[Andreas Wolff wird den THW Kiel nach Ablauf seines bis 2028 laufenden Vertrags verlassen. Wie sieht der Kader des Handball-Rekordmeisters derzeit für die Saison 2028/29 aus?]]></description>
-            <link>https://www.handball-world.news/artikel/ohne-wolff-der-kader-des-thw-kiel-2028-29-1266720</link>
-            <guid isPermaLink="false">1266720</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 11:28:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Noch eine Woche: Der Spielplan der Frauen-EM 2026]]></title>
-            <description><![CDATA[In einer Woche geht's los: Die Handball-Europameisterschaft der Frauen 2026 findet vom 3. bis 20. Dezember in Polen, Rumänien, Tschechien, der Slowakei und der Türkei statt. Ein Blick auf den Spielplan:]]></description>
-            <link>https://www.handball-world.news/artikel/noch-eine-woche-der-spielplan-der-frauen-em-2026-1211213</link>
-            <guid isPermaLink="false">1211213</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 13:41:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kielce meldet sich im Rennen um die CL-Viertelfinal-Plätze zurück]]></title>
-            <description><![CDATA[Die Hoffnung lebt: Im Alles-oder-Nichts-Duell holte Kielce am Mittwochabend bei Dinamo Bukarest den ersten Hauptrundensieg in der Handball Champions League und wahrt damit die Chancen auf den Viertelfinal-Einzug.]]></description>
-            <link>https://www.handball-world.news/spiel/din-bukarest-gegen-kielce-2026-ehf-champions-league-5275642/bericht</link>
-            <guid isPermaLink="false">1275179</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 09:22:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Handball am Donnerstag: Wo Deutschland - Frankreich übertragen wird]]></title>
-            <description><![CDATA[Heute treffen die Füchse Berlin und die MT Melsungen in der EHF Champions League aufeinander. Auch in der Handball-Bundesliga fliegt der Ball. Zudem spielen die DHB-Frauen im vorletzten EM-Test gegen Frankreich. Wo die Partien übertragen werden:]]></description>
-            <link>https://www.handball-world.news/artikel/handball-am-donnerstag-wo-deutschland-frankreich-uebertragen-wird-1272848</link>
-            <guid isPermaLink="false">1272848</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 08:55:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Welche Top-Transfers schon für 2027 feststehen]]></title>
-            <description><![CDATA[Die Saison 2026/27 läuft, da steht schon die kommende Spielzeit im Fokus. Im Sommer 2027 werden einige Stars ihre Vereine verlassen. So haben in Renars Uscins, Juri Knorr und Justus Fischer bereits drei Nationalspieler eine Wechselentscheidung getroffen. Ein Blick auf einige Top-Transfers, die für 2027 bereits feststehen:]]></description>
-            <link>https://www.handball-world.news/artikel/welche-top-transfers-schon-fuer-2027-feststehen-1223831</link>
-            <guid isPermaLink="false">1223831</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 08:33:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[SCM bremst Sportings Offensive: Wiegert rundum zufrieden]]></title>
-            <description><![CDATA[Gegen die offensivstärkste Mannschaft der Champions League, den Sporting CP, war der gestrige SCM-Sieg zu keiner Zeit ernsthaft gefährdet. Sporting hatte vor dem Duell im Schnitt 38 Tore pro Spiel erzielt, blieb in Magdeburg aber deutlich unter diesem Wert.]]></description>
-            <link>https://www.handball-world.news/artikel/scm-bremst-sportings-offensive-wiegert-rundum-zufrieden-1275163</link>
-            <guid isPermaLink="false">1275163</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 08:09:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Chancen, Modus, Favoriten: So läuft die EM 2026]]></title>
-            <description><![CDATA[In einer Woche geht es los: Die Handball-EM der Frauen wird vom 03. bis 20. Dezember in Polen, Rumänien, Tschechien, der Slowakei und der Türkei wieder Millionen Fans elektrisieren. handball-world beantwortet die wichtigsten Fragen zum Turnier:]]></description>
-            <link>https://www.handball-world.news/artikel/chancen-modus-favoriten-so-laeuft-die-em-2026-1274362</link>
-            <guid isPermaLink="false">1274362</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 07:42:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Europas Handball in Gefahr? Kretzschmar macht sich "ernsthaft Sorgen"]]></title>
-            <description><![CDATA[Immer mehr osteuropäische Traditionsklubs wie Vardar Skopje, Partizan Belgrad und Industria Kielce kämpfen mit finanziellen Problemen und personellem Umbruch. Für Stefan Kretzschmar ist das eine alarmierende Entwicklung. Seine Sorge: Der europäische Spitzenhandball könnte sich zunehmend auf Deutschland konzentrieren und in einem deutschen Handball-Monokult enden.]]></description>
-            <link>https://www.handball-world.news/artikel/europas-handball-in-gefahr-kretzschmar-macht-sich-ernsthaft-sorgen-1275152</link>
-            <guid isPermaLink="false">1275152</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 19:08:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Zweimal Deutschland-Härtetest: Frankreich auf dem Weg zur EM-Form]]></title>
-            <description><![CDATA[Für Frankreich geht es in den Endspurt der Vorbereitung auf die EM im Dezember. Mit zwei Tests gegen Deutschland wollen die Französinnen den letzten Feinschliff finden - dabei steht auch ein Comeback von im Fokus.]]></description>
-            <link>https://www.handball-world.news/artikel/zweimal-deutschland-haertetest-frankreich-auf-dem-weg-zur-em-form-1274809</link>
-            <guid isPermaLink="false">1274809</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 07:17:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Jetzt ist Deine Zeit": Als Gidsel Lichtlein eine ungewöhnliche Nachricht schrieb]]></title>
-            <description><![CDATA[Als Mathias Gidsel einst im Champions-League-Halbfinale gegen Nantes früh die Rote Karte sah, schrieb er Nils Lichtlein einen Zettel: Jetzt ist Deine Zeit. Übernimm Verantwortung! Bei der nun anstehenden Weltmeisterschaft 2027 in Deutschland wollen die beiden in die Kölner LANXESS arena zurückkehren. Dann allerdings als Konkurrenten.]]></description>
-            <link>https://www.handball-world.news/artikel/jetzt-ist-deine-zeit-als-gidsel-lichtlein-eine-ungewoehnliche-nachricht-schrieb-1274284</link>
-            <guid isPermaLink="false">1274284</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 05:00:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Falls Lichtlein ausfällt: Wer sind Gislasons WM-Alternativen?]]></title>
-            <description><![CDATA[Handball-Nationalspieler Nils Lichtlein muss weiter wegen einer Schulterverletzung pausieren. Die große Frage lautet: Wird der Spielmacher rechtzeitig für die Heim-WM im Januar wieder fit? Und falls nicht: Welche Alternativen stehen Bundestrainer Alfred Gislason zur Verfügung?]]></description>
-            <link>https://www.handball-world.news/artikel/falls-lichtlein-ausfaellt-wer-sind-gislasons-wm-alternativen-1265474</link>
-            <guid isPermaLink="false">1265474</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 04:45:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Schon fünfmal im Finale: Deutsch-deutsche Duelle in der Champions League]]></title>
-            <description><![CDATA[Am heutigen Donnerstagabend treffen die Füchse Berlin und die MT Melsungen in der Champions League aufeinander. Es ist nicht das erste Mal, dass im höchsten Vereinswettbewerb zwei Teams aus Deutschland gegeneinander spielen. Eine Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/schon-fuenfmal-im-finale-deutsch-deutsche-duelle-in-der-champions-league-1274574</link>
-            <guid isPermaLink="false">1274574</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 04:30:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[CL kompakt: Barca mit SCM gleichauf, PSG nur Remis]]></title>
-            <description><![CDATA[Am 6. Spieltag der Handball Champions League haben Wisla Plock, die MT Melsungen und Dinamo Bukarest sich die letzten drei Tickets in die Hauptrunde gesichert. PSG besiegte Aalborg und Sporting Lissabon GOG. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/cl-kompakt-barca-mit-scm-gleichauf-psg-nur-remis-1274802</link>
-            <guid isPermaLink="false">1274802</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 22:20:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Paraden-Show und hitzige Schlussphase: SCM lässt Sporting keine Chance]]></title>
-            <description><![CDATA[Der SC Magdeburg feiert in der EHF Champions League einen deutlichen Erfolg gegen Sporting Clube de Portugal. Mit einer starken Defensive, zahlreichen Paraden und einer überzeugenden Chancenverwertung lässt der SCM dem Gegner kaum eine Chance und sichert sich mit dem 37:31 Sieg wichtige Punkte im Kampf um das Weiterkommen.]]></description>
-            <link>https://www.handball-world.news/spiel/magdeburg-gegen-sporting-cp-2026-ehf-champions-league-5275643/bericht</link>
-            <guid isPermaLink="false">1275059</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 22:22:35 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[München präsentiert Olympia-Ideen dem IOC: "Schulterschluss"]]></title>
-            <description><![CDATA[München hat vor dem IOC erstmals seine Ideen und Pläne für Sommerspiele vorgestellt. Welche nächsten Schritte im Rennen um die Austragung anstehen. Und was die Olympia-Gegner tun.]]></description>
-            <link>https://www.handball-world.news/artikel/muenchen-praesentiert-olympia-ideen-dem-ioc-schulterschluss-1275002</link>
-            <guid isPermaLink="false">1275002</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 16:43:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gesamtpaket passt nicht mehr: THW Kiel bestätigt Wolff-Abschied]]></title>
-            <description><![CDATA[Seit Wochen gibt es Gerüchte um einen Wechsel von Andreas Wolff zum VfL Gummersbach. Nun hat zumindest der THW Kiel schon den Abschied des Nationaltorhüters bestätigt.]]></description>
-            <link>https://www.handball-world.news/artikel/gesamtpaket-passt-nicht-mehr-thw-kiel-bestaetigt-wolff-abschied-1275013</link>
-            <guid isPermaLink="false">1275013</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 18:13:12 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Drohendes Karriereende? Erlangens Kristjansson spricht über Verletzung]]></title>
-            <description><![CDATA[Im Endspurt der Hinrunde muss Hanbdall-Bundesligist HC Erlangen erneut personelle Rückschläge verdauen. Vor allem Topstar Viggo Kristjansson macht Sorgen. Nun hat sich der Isländer geäußert.]]></description>
-            <link>https://www.handball-world.news/artikel/drohendes-karriereende-erlangens-kristjansson-spricht-ueber-verletzung-1274975</link>
-            <guid isPermaLink="false">1274975</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 16:00:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Zwischen Wichteln und EM-Fokus: Weihnachten beim DHB-Team]]></title>
-            <description><![CDATA[Wie kommt bei Deutschlands Handballerinnen zwischen Trainingshalle und EM-Stress Weihnachtsstimmung auf? Vom 3. bis 20. Dezember steht die Europameisterschaft an - doch auch inmitten des Turniertrubels darf ein wenig Vorweihnachtsfreude nicht fehlen.]]></description>
-            <link>https://www.handball-world.news/artikel/zwischen-wichteln-und-em-fokus-weihnachten-beim-dhb-team-1274998</link>
-            <guid isPermaLink="false">1274998</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 15:49:45 GMT</pubDate>
         </item>
     </channel>
 </rss>
