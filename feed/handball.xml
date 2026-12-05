@@ -4,11 +4,43 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 00:45:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 08:28:37 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 00:45:29 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 08:28:37 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Ungarische Nationalspielerin Vamos verlässt CL-Sieger Metz]]></title>
+            <description><![CDATA[Wechsel im internationalen Spitzenhandball. Spielmacherin Petra Vamos verlässt den Champions-League-Sieger Metz und kehrt nach Ungarn zurück.]]></description>
+            <link>https://www.handball-world.news/artikel/ungarische-nationalspielerin-vamos-verlaesst-cl-sieger-metz-1277239</link>
+            <guid isPermaLink="false">1277239</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 08:23:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Handball am Samstag: HBL mit Kiel, Flensburg und Füchsen]]></title>
+            <description><![CDATA[Am Samstagabend sind gleich mehrere Topteams der Handball-Bundesliga im Einsatz, zudem gibt es auch bei der Handball-EM der Frauen weiter. Auch in 2. und 3. Liga wird gespielt. Ein Klick auf den Zwischenstand führt direkt zum Liveticker, einer auf das Team zu weiteren Infos wie Kader, News und Vereinsspielplan.]]></description>
+            <link>https://www.handball-world.news/artikel/handball-am-samstag-hbl-mit-kiel-flensburg-und-fuechsen-1262208</link>
+            <guid isPermaLink="false">1262208</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 08:00:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Behrend treffsicher: Deutschland gegen Schweden in der Einzelkritik]]></title>
+            <description><![CDATA[Mit einem souveränen 29:23-Sieg ist Deutschland gegen Schweden erfolgreich in die Handball-EM gestartet. Jenny Behrend sicherte sich die Auszeichnung zur Player of the match. Doch auch ihre Mitspielerinnen wussten zu überzeugen. Das Auftaktspiel des DHB-Teams in der Einzelkritik:]]></description>
+            <link>https://www.handball-world.news/slideshow/behrend-treffsicher-deutschland-gegen-schweden-in-der-einzelkritik-1277884</link>
+            <guid isPermaLink="false">1277884</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 06:00:07 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: Gummersbach jubelt erst nach der Sirene]]></title>
+            <description><![CDATA[Mit einem furiosen Endspurt hat der VfL Gummersbach in der Handball-Bundesliga das Auswärtsspiel bei der SG BBM Bietigheim gedreht - vor dem finalen Jubel nach der Sirene lag aber noch ein Videobeweis.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-gummersbach-jubelt-erst-nach-der-sirene-1277908</link>
+            <guid isPermaLink="false">1277908</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 01:28:24 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[EM kompakt: Remis in der deutschen Gruppe, 13 Reistad-Tore]]></title>
             <description><![CDATA[Handball-Weltmeister Norwegen hat sein Auftaktspiel bei der Frauen-EM knapp gewonnen. Superstar Henny Reistad traf dabei 13 Mal. In der deutschen Gruppe gab es ein Remis. Die Spiele, Ergebnisse und Torschützinnen in der Übersicht:]]></description>
@@ -328,6 +360,14 @@
             <guid isPermaLink="false">1211213</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 12:41:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: TVB Stuttgart mit Derbysieg gegen Göppingen]]></title>
+            <description><![CDATA[Der TVB Stuttgart und Frisch Auf Göppingen standen unter Druck, beide warteten seit drei HBL-Partien auf einen Sieg. In einem umkämpften Schwabenderby gelang dieser am Ende dem TVB Stuttgart, der sich vor heimischer Kulisse mit 30:27 (14:13) durchsetzen und somit die Negativserie beenden konnte.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-tvb-stuttgart-mit-derbysieg-gegen-goeppingen-1277623</link>
+            <guid isPermaLink="false">1277623</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 01:32:05 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[CL kompakt: SCM auf Viertelfinal-Kurs, MT und Füchse verlieren]]></title>
@@ -1168,46 +1208,6 @@
             <guid isPermaLink="false">1255920</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Mon, 30 Nov 2026 16:47:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vor 25 Jahren: Warum dieser Zusammenprall die Handball-Welt veränderte]]></title>
-            <description><![CDATA[Am 30. November 2001 stockte den Handball-Fans der Atem. Beim Spiel zwischen dem VfL Gummersbach und dem THW Kiel prallten die beiden Schweden Jan Stankiewicz und Johan Petersson zusammen. Die Bilder aus der Kölner Lanxess-Arena schockten damals die Handball-Welt und haben letztlich auch die Sportart nachhaltig verändert.]]></description>
-            <link>https://www.handball-world.news/artikel/vor-25-jahren-warum-dieser-zusammenprall-die-handball-welt-veraenderte-1275339</link>
-            <guid isPermaLink="false">1275339</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 19:59:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Blau gegen Nahi: Kielce verliert Holy War gegen Plock]]></title>
-            <description><![CDATA[In Polens Superliga ist es die Meisterfrage immer wieder ein Zweikampf zwischen den Topteams Orlen Wisla Plock und Industria Kielce. Auch ein überragender Artsem Karalek reichte dem Titelverteidiger im ersten Ligaduell nicht, Plock siegte 36:30 (17:15).]]></description>
-            <link>https://www.handball-world.news/artikel/blau-gegen-nahi-kielce-verliert-holy-war-gegen-plock-1276554</link>
-            <guid isPermaLink="false">1276554</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 15:33:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Matchball: So kommen Gummersbach und BHC in die EL-Playoffs]]></title>
-            <description><![CDATA[In der EHF European League steht der letzte Spieltag der Gruppenphase an. Nachdem sich die SG Flensburg-Handewitt schon frühzeitig das Weiterkommen sicherte, könnten nun auch der VfL Gummersbach und der Bergische HC folgen. Eine Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/matchball-so-kommen-gummersbach-und-bhc-in-die-el-playoffs-1274329</link>
-            <guid isPermaLink="false">1274329</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 08:40:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bittere Nachricht: Göppingen muss auf Spielmacher Newel verzichten]]></title>
-            <description><![CDATA[Handball-Bundesligist Frisch Auf Göppingen muss einen Rückschlag verkraften. Spielmacher Elias Newel hat sich beim Auswärtsspiel in Wetzlar eine schwere Verletzung zugezogen. Nach weiteren Untersuchungen steht nun die Diagnose fest.]]></description>
-            <link>https://www.handball-world.news/artikel/bittere-nachricht-goeppingen-muss-auf-spielmacher-newel-verzichten-1276602</link>
-            <guid isPermaLink="false">1276602</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 14:48:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gerüst steht: Der Kader des SC Magdeburg 2027/28]]></title>
-            <description><![CDATA[Ein Blick auf den Kader des SC Magdeburgs für die Saison 2028/29:]]></description>
-            <link>https://www.handball-world.news/artikel/geruest-steht-der-kader-des-sc-magdeburg-2027-28-1276542</link>
-            <guid isPermaLink="false">1276542</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 14:41:06 GMT</pubDate>
         </item>
     </channel>
 </rss>
