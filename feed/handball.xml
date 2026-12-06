@@ -4,11 +4,27 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 23:19:56 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 04:02:14 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 23:19:56 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 04:02:14 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Tag 4: Der Spielplan der Frauen-EM 2026]]></title>
+            <description><![CDATA[Tag 4 bei der Handball-Europameisterschaft der Frauen 2026. Das Turnier findet seit dem 3. - und bis zum 20. Dezember in Polen, Rumänien, Tschechien, der Slowakei und der Türkei statt. Ein Blick auf den Spielplan:]]></description>
+            <link>https://www.handball-world.news/artikel/tag-4-der-spielplan-der-frauen-em-2026-1211213</link>
+            <guid isPermaLink="false">1211213</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 04:00:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: Flensburg schlägt MT bei Golla-Rückkehr]]></title>
+            <description><![CDATA[Die Personalie Johannes Golla überlagerte die Partie der SG Flensburg-Handewitt gegen die MT Melsungen. Am Ende musste sich die SG-Legende im MT-Trikot der Gäste knapp geschlagen geben. Die Hausherren festigen so ihre Position in der Spitzengruppe der Handball-Bundesliga.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-flensburg-schlaegt-mt-bei-golla-rueckkehr-1278299</link>
+            <guid isPermaLink="false">1278299</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 23:47:37 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[EM kompakt: Erste Hauptrundentickets vergeben, Ungarn droht Aus]]></title>
             <description><![CDATA[Schon am zweiten Vorrundenspieltag bei der Handball-EM konnten sich die ersten beiden Teams ihr Hauptrundenticket schnappen. Ungarn, Bronzemedaillengewinner von 2024, droht hingegen das frühe Aus.]]></description>
@@ -16,6 +32,14 @@
             <guid isPermaLink="false">1278281</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sat, 05 Dec 2026 22:42:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: Erlangen verliert Füchse nach der Pause aus den Augen]]></title>
+            <description><![CDATA[Im ersten Abschnitt legte der HC Erlangen gegen die Füchse Berlin vor, doch diese drehten nach dem Seitenwechsel auf und distanzierten die Gastgeber in Nürnberg mit einer Sechser-Serie. Neben dem vierzehnfachen Torschützen Mathias Gidsel war auch Torhüter Lasse Ludwig bei seinem Jubiläum zweistellig.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-erlangen-verliert-fuechse-nach-der-pause-aus-den-augen-1278264</link>
+            <guid isPermaLink="false">1278264</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 23:33:46 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[3. Liga: Ergebnisse und Tabellen]]></title>
@@ -47,7 +71,7 @@
             <link>https://www.handball-world.news/artikel/hbl-flensburg-zieht-topspiel-kiel-und-fuechse-erfolgreich-1277869</link>
             <guid isPermaLink="false">1277869</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 21:36:51 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 23:47:16 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[EM kompakt: Historischer Sieg für Färöer]]></title>
@@ -263,7 +287,7 @@
             <link>https://www.handball-world.news/artikel/em-auftakt-vor-leeren-raengen-es-ist-schade-1277905</link>
             <guid isPermaLink="false">1277905</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 10:13:37 GMT</pubDate>
+            <pubDate>Sun, 06 Dec 2026 00:28:41 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Die Schiedsrichter-Ansetzungen der Frauen-EM]]></title>
@@ -314,14 +338,6 @@
             <pubDate>Sat, 05 Dec 2026 06:00:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Tag 3: Der Spielplan der Frauen-EM 2026]]></title>
-            <description><![CDATA[Tag 3 bei der Handball-Europameisterschaft der Frauen 2026. Das Turnier findet seit dem 3. - und bis zum 20. Dezember in Polen, Rumänien, Tschechien, der Slowakei und der Türkei statt. Ein Blick auf den Spielplan:]]></description>
-            <link>https://www.handball-world.news/artikel/tag-3-der-spielplan-der-frauen-em-2026-1211213</link>
-            <guid isPermaLink="false">1211213</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 11:38:12 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Im Video: Gummersbach jubelt erst nach der Sirene]]></title>
             <description><![CDATA[Mit einem furiosen Endspurt hat der VfL Gummersbach in der Handball-Bundesliga das Auswärtsspiel bei der SG BBM Bietigheim gedreht - vor dem finalen Jubel nach der Sirene lag aber noch ein Videobeweis.]]></description>
             <link>https://www.handball-world.news/videos/im-video-gummersbach-jubelt-erst-nach-der-sirene-1277908</link>
@@ -352,6 +368,38 @@
             <guid isPermaLink="false">1277898</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 21:32:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Viola Leuchter: "Waren von Anfang an da"]]></title>
+            <description><![CDATA[Deutschland absolvierte gleich zum Auftakt der Handball-EM der Frauen gegen Schweden ein Schlüsselspiel für den weiteren Verlauf des Turniers. Entsprechend erleichtert zeigte sich Viola Leuchter nach dem Sieg in der Mixed Zone.]]></description>
+            <link>https://www.handball-world.news/videos/viola-leuchter-waren-von-anfang-an-da-1277917</link>
+            <guid isPermaLink="false">1277917</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 00:13:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Katharina Filter über Atmosphäre, Klopp-Gruß und Busfahrt]]></title>
+            <description><![CDATA[Über die Atmosphäre, die Grußbotschaft von Fußball-Bundestrainer Jürgen Klopp sowie die kurze Busfahrt zur Halle sprach Katharina Filter in der Mixed Zone nach dem Auftaktsieg von Deutschland bei der Handball-EM der Frauen gegen Schweden.]]></description>
+            <link>https://www.handball-world.news/videos/katharina-filter-ueber-atmosphaere-klopp-gruss-und-busfahrt-1277916</link>
+            <guid isPermaLink="false">1277916</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 00:08:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Jenny Behrend: "Super Happy" nach deutschem Auftaktsieg]]></title>
+            <description><![CDATA[Deutschland ist mit einem Sieg gegen Schweden in die Handball-EM der Frauen gestartet. Jenny Behrend sprach in der Mixed Zone über die wichtigen Punkte, die bevorstehende Eistonne "und dann geht es weiter".]]></description>
+            <link>https://www.handball-world.news/videos/jenny-behrend-super-happy-nach-deutschem-auftaktsieg-1277915</link>
+            <guid isPermaLink="false">1277915</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 00:04:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Emily Vogel nach Auftaktsieg des DHB-Teams im Video-Interview]]></title>
+            <description><![CDATA[In der Mixed-Zone sprach Emily Bölk über den Auftaktsieg von Deutschland bei der Handball-EM der Frauen gegen Schweden sowie die Atmosphäre in der Halle, die Vorbereitung auf den weiteren Turnierverlauf und die Videobotschaft von Jürgen Klopp.]]></description>
+            <link>https://www.handball-world.news/videos/emily-vogel-nach-auftaktsieg-des-dhb-teams-im-video-interview-1277914</link>
+            <guid isPermaLink="false">1277914</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 23:57:53 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Im Video: Deutschland mit starkem Auftakt gegen Schweden]]></title>
@@ -1160,54 +1208,6 @@
             <guid isPermaLink="false">1137635</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 02 Dec 2026 04:30:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[EL kompakt: Flensburg und Gummersbach Gruppensieger, BHC raus]]></title>
-            <description><![CDATA[Die Vorrunde der European League ist beendet. Während sich die SG Flensburg-Handewitt und der VfL Gummersbach am letzten Spieltag jeweils den Gruppensieg sicherten, schied der Bergische HC trotz eines deutlichen Sieges aus.]]></description>
-            <link>https://www.handball-world.news/artikel/el-kompakt-flensburg-und-gummersbach-gruppensieger-bhc-raus-1276935</link>
-            <guid isPermaLink="false">1276935</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 21:44:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[European League: Diese Teams stehen in den Playoffs]]></title>
-            <description><![CDATA[In der Saison 2026/27 werden die European League und die Champions League erstmals mit einem reformierten Modus ausgetragen. Dieser sieht unter anderem vor, dass Teams aus der Königsklasse nach der Vorrunde in die European League wechseln. Nun steht das Teilnehmerfeld für die Playoffs des zweithöchsten europäischen Wettbewerbs fest. Eine Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/european-league-diese-teams-stehen-in-den-playoffs-1276932</link>
-            <guid isPermaLink="false">1276932</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 08:03:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[SG-Torfeuerwerk und Minne auf Linksaußen: Flensburg deklassiert Granollers]]></title>
-            <description><![CDATA[Die SG Flensburg-Handewitt bleibt in der European League weiterhin ohne Punktverlust. Im Duell um den Gruppensieg ließ der Bundesligist dem spanischen Vertreter BM Granollers keine Chance. Auf eine 21:14-Halbzeitführung folgte ein wahres Torfeuerwerk im zweiten Durchgang, an dessen Ende ein deutlicher 45:30-Erfolg stand.]]></description>
-            <link>https://www.handball-world.news/spiel/granollers-gegen-flensburg-2026-ehf-pokal-5260788/bericht</link>
-            <guid isPermaLink="false">1276933</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 19:50:35 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[BHC-Sieg wertlos: Sävehof-Niederlage besiegelt das Aus]]></title>
-            <description><![CDATA[Der Bergische HC hat seine Aufgabe in der European League gegen Tatran Presov erfüllt und mit 33:25 einen wichtigen Sieg eingefahren. Für das Weiterkommen sollte es am Ende dennoch nicht reichen. Da Sävehof im Parallelspiel nicht gewinnen konnte, müssen die Bergischen ihre Hoffnungen auf die Playoffs begraben. Ein bitterer Abend, an dem die eigene Leistung letztlich nicht belohnt wurde.]]></description>
-            <link>https://www.handball-world.news/spiel/bergischer-hc-gegen-presov-2026-ehf-pokal-5260785/bericht</link>
-            <guid isPermaLink="false">1276943</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 21:24:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Offensive um Schluroff nicht zu stoppen: Gummersbach zieht in die Playoffs ein]]></title>
-            <description><![CDATA[Trotz verlorenem Hinspiel können die Gummersbacher im letzten Spiel der Gruppenphase überzeugen und ziehen mit einem 29:37 Sieg in die Play Offs der European League ein.]]></description>
-            <link>https://www.handball-world.news/spiel/wybrzeze-danzig-gegen-gummersbach-2026-ehf-pokal-5260780/bericht</link>
-            <guid isPermaLink="false">1276931</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 19:44:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Österreich mit viel Schwung und Optimismus vor EM]]></title>
-            <description><![CDATA[Mit viel Optimismus gehen Österreichs Handballfrauen in die am Freitag startende EM. Erstmals in der Ära von Teamchefin Monique Tijsterman stehen fast alle Spielerinnen zur Verfügung, der Aufstieg aus der Vorrundengruppe in Brünn ist durchaus realistisch.]]></description>
-            <link>https://www.handball-world.news/artikel/oesterreich-mit-viel-schwung-und-optimismus-vor-em-1276896</link>
-            <guid isPermaLink="false">1276896</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 17:26:06 GMT</pubDate>
         </item>
     </channel>
 </rss>
