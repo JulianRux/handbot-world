@@ -4,9 +4,9 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 21:12:47 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 02:31:09 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 06 Dec 2026 21:12:47 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 02:31:09 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
         <item>
@@ -34,6 +34,14 @@
             <pubDate>Sun, 06 Dec 2026 20:37:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[2. HBL: Top-Teams gewinnen, Essen macht Sprung]]></title>
+            <description><![CDATA[Zum Auftakt des 14. Spieltags der 2. Handball-Bundesliga hat GWD Minden das Verfolgerduell für sich entschieden. Am Samstagabend gab es unter anderem im Kellerduell zwischen Hüttenberg und Coburg keinen Sieger. Am Sonntag siegten die Top-Teams Dresden und Leipzig in heimischer Halle, Verfolger Lübeck punktete ebenfalls doppelt. Im Keller verloren neben den Eulen auch Hamm, während Essen zwei Punkte gegen Großwallstadt einfuhr. Ergebnisse und Torschützen in der Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/2-hbl-top-teams-gewinnen-essen-macht-sprung-1277868</link>
+            <guid isPermaLink="false">1277868</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 21:22:30 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Im Video: TBV Lemgo Lippe packt zwei Punkte in den Sack]]></title>
             <description><![CDATA[Am Nikolaustag hatte der TBV Lemgo Lippe keine Probleme mit dem Bergischen HC und sackte zwei Punkte ein, mit denen der TBV nun auf dem sechsten Platz das vordere Mittelfeld der Handball-Bundesliga anführt. Der BHC liegt hingegen nur noch einen Punkt vor der Abstiegszone.]]></description>
             <link>https://www.handball-world.news/videos/im-video-tbv-lemgo-lippe-packt-zwei-punkte-in-den-sack-1278582</link>
@@ -56,6 +64,14 @@
             <guid isPermaLink="false">1278671</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sun, 06 Dec 2026 20:32:48 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[3. Liga: Ergebnisse und Tabellen]]></title>
+            <description><![CDATA[Die Saison in der 3. Handball-Liga ist gestartet. In vier Staffeln kämpfen insgesamt 64 Mannschaften um die Platzierungen. Gesucht werden Aufsteiger in die 2. Bundesliga, Absteiger in die Regionalligen und auch Teilnehmer am DHB-Pokal. Die Spiele und Ergebnisse der Woche auf einen Blick.]]></description>
+            <link>https://www.handball-world.news/artikel/3-liga-ergebnisse-und-tabellen-1047810</link>
+            <guid isPermaLink="false">1047810</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 21:45:32 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Im Video: Xenia Smits über Comeback, Sieg und Wechselfehler]]></title>
@@ -408,22 +424,6 @@
             <guid isPermaLink="false">1278264</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sat, 05 Dec 2026 23:33:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[3. Liga: Ergebnisse und Tabellen]]></title>
-            <description><![CDATA[Die Saison in der 3. Handball-Liga ist gestartet. In vier Staffeln kämpfen insgesamt 64 Mannschaften um die Platzierungen. Gesucht werden Aufsteiger in die 2. Bundesliga, Absteiger in die Regionalligen und auch Teilnehmer am DHB-Pokal. Die Spiele und Ergebnisse der Woche auf einen Blick.]]></description>
-            <link>https://www.handball-world.news/artikel/3-liga-ergebnisse-und-tabellen-1047810</link>
-            <guid isPermaLink="false">1047810</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 22:22:42 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[2. HBL: Remis im Kellerduell, Minden gewinnt Verfolgerduell]]></title>
-            <description><![CDATA[Zum Auftakt des 14. Spieltags der 2. Handball-Bundesliga hat GWD Minden das Verfolgerduell für sich entschieden. Am Samstagabend gab es unter anderem im Kellerduell zwischen Hüttenberg und Coburg keinen Sieger. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/2-hbl-remis-im-kellerduell-minden-gewinnt-verfolgerduell-1277868</link>
-            <guid isPermaLink="false">1277868</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 22:04:58 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Im Video: Kieler Wolff stoppt die Gallier aus Balingen]]></title>
