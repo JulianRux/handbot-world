@@ -4,11 +4,27 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 18:53:39 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 22:35:50 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 18:53:39 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 22:35:50 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Vier Top-Teams im LIDL Final4]]></title>
+            <description><![CDATA[Nach drei Krimis am Mittwochabend, in denen sich mit den Füchsen Berlin, dem THW Kiel und dem SC Magdeburg letztlich die Favoriten durchsetzten, feierte die SG Flensburg-Handewitt am Donnerstag einen souveränen Sieg gegen Frisch Auf Göppingen. Damit stehen vier absolute Top-Teams im LIDL Final4 um den DHB-Pokal, wobei es noch gilt den Einspruch der MT Melsungen abzuwarten.]]></description>
+            <link>https://www.handball-world.news/artikel/vier-top-teams-im-lidl-final4-1281629</link>
+            <guid isPermaLink="false">1281629</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 19:57:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Göppingen 13 Minuten ohne Tor: Flensburg bucht Ticket fürs LIDL Final4]]></title>
+            <description><![CDATA[Das letzte Ticket fürs LIDL Final4 im DHB-Pokal ist vergeben: Die SG Flensburg-Handewitt dominierte das Viertelfinale gegen Frisch Auf Göppingen von Beginn an und setzte sich am Ende souverän mit 32:27 durch.]]></description>
+            <link>https://www.handball-world.news/spiel/flensburg-gegen-goeppingen-2026-dhb-pokal-5276719/bericht</link>
+            <guid isPermaLink="false">1282107</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 22:04:08 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA["Auf dem richtigen Weg": Minden setzt weiter auf Richardsson]]></title>
             <description><![CDATA[Seit Erlingur Richardsson Anfang Oktober das Traineramt bei der GWD Minden übernommen hat, zeigt die Formkurve der Grün-Weißen deutlich nach oben. Nun ist eine Entscheidung für die gemeinsame Zukunft gefallen.]]></description>
@@ -274,6 +290,14 @@
             <pubDate>Thu, 17 Dec 2026 07:42:35 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Ungarns Handball trauert um Ex-Nationaltrainer]]></title>
+            <description><![CDATA[Ungarns Frauen stehen am heutigen Abend im Halbfinale der Handball-EM und treffen dort auf Deutschland. Der ungarische Handball ist allerdings in Trauer um einen früheren Nationaltrainer.]]></description>
+            <link>https://www.handball-world.news/artikel/ungarns-handball-trauert-um-ex-nationaltrainer-1282119</link>
+            <guid isPermaLink="false">1282119</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 20:28:27 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA["Super, super": Gaugischs besondere Vorfreude auf das Ungarn-Duell]]></title>
             <description><![CDATA[Markus Gaugisch hat große Lust auf das Halbfinale gegen Ungarn. Warum der Gegner ihn besonders reizt und welche Vorteile seine Mannschaft bei der Vorbereitung hat.]]></description>
             <link>https://www.handball-world.news/artikel/super-super-gaugischs-besondere-vorfreude-auf-das-ungarn-duell-1281811</link>
@@ -370,14 +394,6 @@
             <pubDate>Wed, 16 Dec 2026 21:37:24 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Füchse, Kiel und SCM zittern sich ins LIDL Final4]]></title>
-            <description><![CDATA[Im DHB-Pokal werden die Tickets in LIDL Final4 vergeben. Die drei Mittwochspartien waren lange Zeit Krimis. Die Füchse mussten gar in die zweimalige Verlängerung, ehe das 45:43 gegen Erlangen feststand. Kiel kämpfte sich bei Melsungen durch, Magdeburg konnte das Match in Hagen in der Crunchtime ziehen.]]></description>
-            <link>https://www.handball-world.news/artikel/fuechse-kiel-und-scm-zittern-sich-ins-lidl-final4-1281629</link>
-            <guid isPermaLink="false">1281629</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 12:26:29 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Abwehrschlacht mit Doppel-Verlängerung: Füchse ringen Erlangen nach 80 Minuten nieder]]></title>
             <description><![CDATA[In einem packenden DHB-Pokal-Viertelfinale lieferten sich der HC Erlangen und Titelverteidiger Füchse Berlin ein intensives Duell, das nach regulärer Spielzeit und sogar einer ersten Verlängerung noch immer keinen Sieger fand. Erst in der zweiten Verlängerung setzten sich die Berliner durch und ziehen damit ins LIDL Final4 ein.]]></description>
             <link>https://www.handball-world.news/spiel/erlangen-gegen-berlin-2026-dhb-pokal-5276720/bericht</link>
@@ -442,20 +458,20 @@
             <pubDate>Wed, 16 Dec 2026 16:51:05 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Mehr als Presse: Hamburg holt Creator an den Spielfeldrand]]></title>
-            <description><![CDATA[Der Handball Club Hamburg geht neue Wege in der digitalen Fanansprache und öffnet seine Heimspiele ab sofort auch für Content Creator, Influencer und Vlogger.]]></description>
-            <link>https://www.handball-world.news/artikel/mehr-als-presse-hamburg-holt-creator-an-den-spielfeldrand-1281744</link>
-            <guid isPermaLink="false">1281744</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 16:25:04 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Nach drei Monaten: Blomberg trennt sich von Axmann]]></title>
             <description><![CDATA[Die HSG Blomberg-Lippe hatte sich im Herbst kurzfristig mit Isabelle Axmann verstärkt. Nach drei Monaten beendete der Deutsche Meister die Zusammenarbeit wieder.]]></description>
             <link>https://www.handball-world.news/artikel/nach-drei-monaten-blomberg-trennt-sich-von-axmann-1281748</link>
             <guid isPermaLink="false">1281748</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 16:25:11 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mehr als Presse: Hamburg holt Creator an den Spielfeldrand]]></title>
+            <description><![CDATA[Der Handball Club Hamburg geht neue Wege in der digitalen Fanansprache und öffnet seine Heimspiele ab sofort auch für Content Creator, Influencer und Vlogger.]]></description>
+            <link>https://www.handball-world.news/artikel/mehr-als-presse-hamburg-holt-creator-an-den-spielfeldrand-1281744</link>
+            <guid isPermaLink="false">1281744</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 16:25:04 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ohne Smits: Deutschlands Spieltagskader gegen die Niederlande]]></title>
@@ -663,7 +679,7 @@
             <link>https://www.handball-world.news/slideshow/im-portrait-deutschlands-kader-fuer-die-em-2026-1274518</link>
             <guid isPermaLink="false">1274518</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 10:16:03 GMT</pubDate>
+            <pubDate>Thu, 17 Dec 2026 20:21:18 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA["War nicht so absehbar": Wiegert über Mertens' WM-Nominierung]]></title>
@@ -1192,22 +1208,6 @@
             <guid isPermaLink="false">1281053</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Mon, 14 Dec 2026 14:25:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gislason über Wackelkandidaten: "Wir wetten darauf, dass Köster gesund wird"]]></title>
-            <description><![CDATA[Mit der Bekanntgabe des WM-Kaders beginnt die intensive Vorbereitungsphase bei Gastgeber Deutschland. Fürs Turnier selbst will Bundestrainer Alfred Gislason aber noch bis zu drei Spieler streichen.]]></description>
-            <link>https://www.handball-world.news/artikel/gislason-ueber-wackelkandidaten-wir-wetten-darauf-dass-koester-gesund-wird-1281059</link>
-            <guid isPermaLink="false">1281059</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 11:17:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Noch 30 Tage: Der Spielplan der Heim-WM 2027]]></title>
-            <description><![CDATA[Ab dem 13. Januar 2027 findet in Deutschland die Handball-WM 2027 statt. Der Titel wird am 31. Januar vergeben. Das DHB-Team spielt die Vorrunde in München. Ein Blick auf den Spielplan des Turniers:]]></description>
-            <link>https://www.handball-world.news/artikel/noch-30-tage-der-spielplan-der-heim-wm-2027-1166869</link>
-            <guid isPermaLink="false">1166869</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 11:00:03 GMT</pubDate>
         </item>
     </channel>
 </rss>
