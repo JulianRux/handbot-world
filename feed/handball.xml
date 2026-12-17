@@ -4,11 +4,43 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 01:02:45 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 07:00:43 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 01:02:45 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 07:00:43 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Emily Vogel und das "Familienduell" gegen Ungarn]]></title>
+            <description><![CDATA[Mit dem Sieg gegen die Niederlande sicherte sich Deutschland bei der Handball-EM der Frauen den Gruppensieg und geht im Halbfinale Turnierfavorit Norwegen aus dem Weg. Für Emily Vogel wird es ein "Familienduell" und sie versichert ihr Mann Szymon, ungarischer Wasserball-Nationaltorhüter, wird im deutschen Block sitzen.]]></description>
+            <link>https://www.handball-world.news/videos/emily-vogel-und-das-familienduell-gegen-ungarn-1281822</link>
+            <guid isPermaLink="false">1281822</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 06:19:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tore, Würfe, Einsatzzeit: Die EM-Zahlen der DHB-Frauen]]></title>
+            <description><![CDATA[Nach den starken Leistungen in der Vorrunde hat Deutschland auch den Start in die Hauptrunde der Handball-EM 2026 souverän gemeistert und mit dem siebten Sieg in Serie das Halbfinale erreicht. Wie hat Bundestrainer Markus Gaugisch bislang die Einsatzzeiten verteilt, wer waren die Leistungsträgerinnen und wer kam nur dosiert zum Zuge?]]></description>
+            <link>https://www.handball-world.news/slideshow/tore-wuerfe-einsatzzeit-die-em-zahlen-der-dhb-frauen-1277599</link>
+            <guid isPermaLink="false">1277599</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 05:30:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA["Wir müssen lauter werden": Handballstars fordern von Spielerinnen, ihre Stimme zu erheben]]></title>
+            <description><![CDATA[Weniger Zurückhaltung, mehr Selbstbewusstsein: Barbara Arenhart und Andrea Lekic appellieren bei der "Women in Handball"-Konferenz an die Spielerinnen, gemeinsam ihre Stimmen stärker zu erheben. Es seien aber auch noch nicht alle Grundlagen dafür vorhanden.]]></description>
+            <link>https://www.handball-world.news/artikel/wir-muessen-lauter-werden-handballstars-fordern-von-spielerinnen-ihre-stimme-zu-erheben-1281732</link>
+            <guid isPermaLink="false">1281732</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 05:00:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mindestens zwei wird es treffen: Diese Spieler könnte Gislason streichen]]></title>
+            <description><![CDATA[Am Montagvormittag hat Alfred Gislason seinen Kader für die Handball-Weltmeisterschaft im eigenen Land präsentiert. In der Vorbereitung vertraut der Bundestrainer zunächst 20 Spielern, doch mindestens zwei Spieler will der Bundestrainer noch aussortieren. handball-world hat sich angeschaut, wen es treffen könnte.]]></description>
+            <link>https://www.handball-world.news/artikel/mindestens-zwei-wird-es-treffen-diese-spieler-koennte-gislason-streichen-1281649</link>
+            <guid isPermaLink="false">1281649</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 04:30:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[EM kompakt - 4. Hauptrunden-Spieltag: Frankreich folgt Deutschland ins Halbfinale]]></title>
             <description><![CDATA[Bei der Handball-EM der Frauen endete die Hauptrundengruppe in Cluj-Napoca bereits Dienstag. Dänemark hat als drittes Team die Reise nach Kattowitz gebucht und damit Ungarn vorzeitig ins Halbfinale geschickt. Deutschland holte sich den Gruppensieg, davon konnte Frankreich am Ende profitieren.]]></description>
@@ -122,20 +154,20 @@
             <pubDate>Wed, 16 Dec 2026 16:51:05 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Nach drei Monaten: Blomberg trennt sich von Axmann]]></title>
-            <description><![CDATA[Die HSG Blomberg-Lippe hatte sich im Herbst kurzfristig mit Isabelle Axmann verstärkt. Nach drei Monaten beendete der Deutsche Meister die Zusammenarbeit wieder.]]></description>
-            <link>https://www.handball-world.news/artikel/nach-drei-monaten-blomberg-trennt-sich-von-axmann-1281748</link>
-            <guid isPermaLink="false">1281748</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 16:25:11 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Mehr als Presse: Hamburg holt Creator an den Spielfeldrand]]></title>
             <description><![CDATA[Der Handball Club Hamburg geht neue Wege in der digitalen Fanansprache und öffnet seine Heimspiele ab sofort auch für Content Creator, Influencer und Vlogger.]]></description>
             <link>https://www.handball-world.news/artikel/mehr-als-presse-hamburg-holt-creator-an-den-spielfeldrand-1281744</link>
             <guid isPermaLink="false">1281744</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 16:25:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Nach drei Monaten: Blomberg trennt sich von Axmann]]></title>
+            <description><![CDATA[Die HSG Blomberg-Lippe hatte sich im Herbst kurzfristig mit Isabelle Axmann verstärkt. Nach drei Monaten beendete der Deutsche Meister die Zusammenarbeit wieder.]]></description>
+            <link>https://www.handball-world.news/artikel/nach-drei-monaten-blomberg-trennt-sich-von-axmann-1281748</link>
+            <guid isPermaLink="false">1281748</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 16:25:11 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ohne Smits: Deutschlands Spieltagskader gegen die Niederlande]]></title>
@@ -424,14 +456,6 @@
             <guid isPermaLink="false">1281513</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 23:23:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tore, Würfe, Einsatzzeit: Die EM-Zahlen der DHB-Frauen]]></title>
-            <description><![CDATA[Nach den starken Leistungen in der Vorrunde hat Deutschland auch den Start in die Hauptrunde der Handball-EM 2026 souverän gemeistert und mit dem siebten Sieg in Serie das Halbfinale erreicht. Wie hat Bundestrainer Markus Gaugisch bislang die Einsatzzeiten verteilt, wer waren die Leistungsträgerinnen und wer kam nur dosiert zum Zuge?]]></description>
-            <link>https://www.handball-world.news/slideshow/tore-wuerfe-einsatzzeit-die-em-zahlen-der-dhb-frauen-1277599</link>
-            <guid isPermaLink="false">1277599</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 21:49:39 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Im Video: Döll will "den ersten Platz haben"]]></title>
@@ -930,20 +954,20 @@
             <pubDate>Mon, 14 Dec 2026 11:17:55 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Noch 30 Tage: Der Spielplan der Heim-WM 2027]]></title>
-            <description><![CDATA[Ab dem 13. Januar 2027 findet in Deutschland die Handball-WM 2027 statt. Der Titel wird am 31. Januar vergeben. Das DHB-Team spielt die Vorrunde in München. Ein Blick auf den Spielplan des Turniers:]]></description>
-            <link>https://www.handball-world.news/artikel/noch-30-tage-der-spielplan-der-heim-wm-2027-1166869</link>
-            <guid isPermaLink="false">1166869</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 11:00:03 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Das war die SPORT MARKE MEDIEN 2026]]></title>
             <description><![CDATA[Wie gewinnt Cricket in Deutschland neue Fans? Wie lässt sich der Ski-Weltcup über eine ganze Saison besser vermarkten? Und was bleibt von der Aufmerksamkeit einer Heim-WM? Bei der SPORT MARKE MEDIEN in München diskutierten rund 1.400 Vertreterinnen und Vertreter aus Sport, Wirtschaft und Medien darüber, wie ihre Sportarten wachsen können.]]></description>
             <link>https://www.handball-world.news/artikel/das-war-die-sport-marke-medien-2026-1279892</link>
             <guid isPermaLink="false">1279892</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Mon, 14 Dec 2026 11:36:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Noch 30 Tage: Der Spielplan der Heim-WM 2027]]></title>
+            <description><![CDATA[Ab dem 13. Januar 2027 findet in Deutschland die Handball-WM 2027 statt. Der Titel wird am 31. Januar vergeben. Das DHB-Team spielt die Vorrunde in München. Ein Blick auf den Spielplan des Turniers:]]></description>
+            <link>https://www.handball-world.news/artikel/noch-30-tage-der-spielplan-der-heim-wm-2027-1166869</link>
+            <guid isPermaLink="false">1166869</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 11:00:03 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Moré-Verzicht und Insiderinfos bei Lichtlein: Hanning bewertet WM-Kader]]></title>
@@ -1184,30 +1208,6 @@
             <guid isPermaLink="false">1280744</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sun, 13 Dec 2026 15:20:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[SCM-Rechtsaußen Pettersson verlässt Handball-Bundesliga]]></title>
-            <description><![CDATA[Nach elf Jahren verlässt Daniel Pettersson den SC Magdeburg. Nun ist auch klar, wohin es den Schweden zieht. Der 34-Jährige verlässt die Handball-Bundesliga und spielt ab Sommer in Dänemark.]]></description>
-            <link>https://www.handball-world.news/artikel/scm-rechtsaussen-pettersson-verlaesst-handball-bundesliga-1280730</link>
-            <guid isPermaLink="false">1280730</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 15:09:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Nach Hempel-Verletzung: Minden gibt Neun-Tore-Polster ab]]></title>
-            <description><![CDATA[Im Spitzenspiel des 15. Spieltags hat sich der VfL LübeckSchwartau mit 34:34 (14:19) von GWD Minden getrennt. Dabei sah die Mannschaft von Trainer David Röhrig in der 40. Minute beim Stand von 17:26 bereits wie der sichere Verlierer aus. Nach einer verletzungsbedingten Unterbrechung um Morten Hempel Jensen verloren die Grün-Weißen jedoch zunehmend die Kontrolle über die Partie und mussten sich am Ende mit einem Punkt zufriedengeben.]]></description>
-            <link>https://www.handball-world.news/spiel/lueb-schwartau-gegen-minden-2026-handball-bundesliga-5214185/bericht</link>
-            <guid isPermaLink="false">1280715</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 14:41:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Zweitliga-Topteam Nürtingen sieht ohne neue Arena keine Bundesliga-Zukunft]]></title>
-            <description><![CDATA[Die SG Nürtingen-Zizishausen bringt gemeinsam mit einem vereinsnahen Investor ein Konzept für eine erstligataugliche, multifunktionale Arena ins Spiel.]]></description>
-            <link>https://www.handball-world.news/artikel/zweitliga-topteam-nuertingen-sieht-ohne-neue-arena-keine-bundesliga-zukunft-1280710</link>
-            <guid isPermaLink="false">1280710</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 14:15:06 GMT</pubDate>
         </item>
     </channel>
 </rss>
