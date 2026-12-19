@@ -4,9 +4,9 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 22:19:19 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:25:20 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 22:19:19 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 01:25:20 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
         <item>
@@ -15,7 +15,7 @@
             <link>https://www.handball-world.news/spiel/norwegen-gegen-frankreich-2026-handball-frauen-em-5278396/bericht</link>
             <guid isPermaLink="false">1282406</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 21:50:26 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 22:18:18 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Merz gratuliert DHB-Frauen: "Starke Leistung, starkes Team"]]></title>
@@ -111,7 +111,7 @@
             <link>https://www.handball-world.news/spiel/ungarn-gegen-deutschland-2026-handball-frauen-em-5278397/bericht</link>
             <guid isPermaLink="false">1282357</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 20:04:07 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 23:52:28 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Nach Biosca-Abgang: Kommt nun die Torwart-Rochade der Nationalkeeper?]]></title>
@@ -1026,14 +1026,6 @@
             <pubDate>Tue, 15 Dec 2026 23:19:06 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Im Video: Wachter-Gala und Abwehrbollwerk bei DHB-Rekordsieg]]></title>
-            <description><![CDATA[Deutschlands Handballfrauen eilen bei der Handball-EM von Sieg zu Sieg. Die Abwehr und Torhüterin Sarah Wachter zeigten vor allem im ersten Durchgang eine konsequente Leistung, mit hohem Tempo ging es zur 22:10-Pausenführung. Am Ende stand ein klares 38:20 zu Buche. Der siebte Sieg in Folge im Rahmen einer EM ist Verbandsrekord, auch 38 Tore gelangen den DHB-Frauen noch nie.]]></description>
-            <link>https://www.handball-world.news/videos/im-video-wachter-gala-und-abwehrbollwerk-bei-dhb-rekordsieg-1281517</link>
-            <guid isPermaLink="false">1281517</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 16:26:35 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Halbfinaleinzug für Gaugisch "toll und verdient"]]></title>
             <description><![CDATA["Toll und verdient" sei Deutschlands Einzug ins Halbfinale der Handball-EM für Markus Gaugisch. "Es wäre schon hart gewesen, wenn wir nach zwei so tollen Wochen mit einem schlechten Spiel nur um Platz 5 und 6 gespielt hätten. Die Konstellation ist schon hart." Der Bundestrainer muss den Blick direkt schon nach vorne richten, auf den Abschlussgegner Niederlande und auch einen möglichen Kontrahenten am Finalwochenende. "Hauptsache, wir gewinnen."]]></description>
             <link>https://www.handball-world.news/videos/halbfinaleinzug-fuer-gaugisch-toll-und-verdient-1281516</link>
@@ -1208,6 +1200,14 @@
             <guid isPermaLink="false">1281322</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 13:16:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wechsel von einem Liga-Rivalen: Aspenbäck wird Uscins-Nachfolger in Hannover]]></title>
+            <description><![CDATA[Renars Uscins wird die TSV Hannover-Burgdorf im Sommer in Richtung Paris Saint-Germain verlassen. Nun haben die Niedersachsen einen Nachfolger für den Nationalspieler gefunden: Er kommt von den Rhein-Neckar Löwen.]]></description>
+            <link>https://www.handball-world.news/artikel/wechsel-von-einem-liga-rivalen-aspenbaeck-wird-uscins-nachfolger-in-hannover-1281339</link>
+            <guid isPermaLink="false">1281339</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 13:11:17 GMT</pubDate>
         </item>
     </channel>
 </rss>
