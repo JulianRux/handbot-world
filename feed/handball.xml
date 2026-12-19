@@ -4,11 +4,35 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 17:16:49 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 20:21:24 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 17:16:49 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 20:21:24 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Saeveras-Show ermöglicht Blitzstart: Göppingen gewinnt Schwabenderby]]></title>
+            <description><![CDATA[Frisch Auf Göppingen legte einen Blitzstart hin und konnte sich früh lösen. Trotz großer personeller Sorgen gelang es dann dem Druck vom HBW Balingen-Weilstetten standzuhalten. Am Ende setzten sich die Hausherren im ausverkauften Derby mit 32:27 (18:12) durch.]]></description>
+            <link>https://www.handball-world.news/spiel/goeppingen-gegen-balingen-2026-handball-bundesliga-5213895/bericht</link>
+            <guid isPermaLink="false">1282637</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 19:57:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Frühes Kristopans-Rot: Melsungen kämpft in Kiel vergeblich]]></title>
+            <description><![CDATA[Die Ausfallliste wird länger: Die MT Melsungen musste auf der Mission Pokalrevanche auch auf Aaron Mensing und Johannes Golla verzichten. Nach 18 Minuten wurde dann auch Dainis Kristopans disqualifiziert. Die Nordhessen gaben zwar nie auf, mussten sich schließlich jedoch mit 29:32 (16:22) geschlagen geben.]]></description>
+            <link>https://www.handball-world.news/spiel/kiel-gegen-melsungen-2026-handball-bundesliga-5213891/bericht</link>
+            <guid isPermaLink="false">1282647</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 20:16:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ausfallzeit ungewiss: Melsungen muss auf Golla verzichten]]></title>
+            <description><![CDATA[Bittere Nachrichten für die MT Melsungen und die deutsche Handball-Nationalmannschaft. Johannes Golla hat sich im Pokal-Viertelfinale am Mittwoch eine Verletzung zugezogen. Wie lange der DHB-Kapitän ausfällt, ist noch unklar. Ist sogar die WM in Gefahr?]]></description>
+            <link>https://www.handball-world.news/artikel/ausfallzeit-ungewiss-melsungen-muss-auf-golla-verzichten-1282633</link>
+            <guid isPermaLink="false">1282633</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 20:05:50 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Live: HBL mit Pokalrevanche und Schwabenderby]]></title>
             <description><![CDATA[Am Ruhetag der Handball-EM der Frauen richtet sich der Fokus auf die stärkste Liga der Welt. Melsungen sucht die Pokalrevanche bei Kiel, in Göppingen steigt das Schwabenderby. Später spielen auch die Füchse und Gummersbach. Die Partien im Liveticker:]]></description>
@@ -31,7 +55,7 @@
             <link>https://www.handball-world.news/artikel/em-praemie-der-dhb-frauen-wofuer-vogel-und-leuchter-das-geld-ausgeben-wollen-1282545</link>
             <guid isPermaLink="false">1282545</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 16:49:00 GMT</pubDate>
+            <pubDate>Sat, 19 Dec 2026 20:00:15 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[EM-Finale: Frankreichs Gardillou erklärt DHB-Frauen zum Favoriten]]></title>
@@ -39,7 +63,7 @@
             <link>https://www.handball-world.news/artikel/em-finale-frankreichs-gardillou-erklaert-dhb-frauen-zum-favoriten-1282549</link>
             <guid isPermaLink="false">1282549</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 15:49:08 GMT</pubDate>
+            <pubDate>Sat, 19 Dec 2026 20:07:47 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[WM-Playoffs: EM-Titel oder Ukraine-Los für DHB-Frauen]]></title>
@@ -55,7 +79,7 @@
             <link>https://www.handball-world.news/artikel/em-gold-und-dreifach-bonus-was-die-dhb-frauen-und-frankreich-im-finale-antreibt-1282544</link>
             <guid isPermaLink="false">1282544</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 16:51:32 GMT</pubDate>
+            <pubDate>Sat, 19 Dec 2026 20:05:12 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Sogar Fair Play entscheidet: Die Abschlussplatzierungen der EM]]></title>
@@ -63,7 +87,7 @@
             <link>https://www.handball-world.news/artikel/sogar-fair-play-entscheidet-die-abschlussplatzierungen-der-em-1279810</link>
             <guid isPermaLink="false">1279810</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 14:48:39 GMT</pubDate>
+            <pubDate>Sat, 19 Dec 2026 17:28:18 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Buch-Empfehlungen für leselustige Handball-Fans]]></title>
@@ -954,20 +978,20 @@
             <pubDate>Wed, 16 Dec 2026 16:51:05 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Mehr als Presse: Hamburg holt Creator an den Spielfeldrand]]></title>
-            <description><![CDATA[Der Handball Club Hamburg geht neue Wege in der digitalen Fanansprache und öffnet seine Heimspiele ab sofort auch für Content Creator, Influencer und Vlogger.]]></description>
-            <link>https://www.handball-world.news/artikel/mehr-als-presse-hamburg-holt-creator-an-den-spielfeldrand-1281744</link>
-            <guid isPermaLink="false">1281744</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 16:25:04 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Nach drei Monaten: Blomberg trennt sich von Axmann]]></title>
             <description><![CDATA[Die HSG Blomberg-Lippe hatte sich im Herbst kurzfristig mit Isabelle Axmann verstärkt. Nach drei Monaten beendete der Deutsche Meister die Zusammenarbeit wieder.]]></description>
             <link>https://www.handball-world.news/artikel/nach-drei-monaten-blomberg-trennt-sich-von-axmann-1281748</link>
             <guid isPermaLink="false">1281748</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 16:25:11 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mehr als Presse: Hamburg holt Creator an den Spielfeldrand]]></title>
+            <description><![CDATA[Der Handball Club Hamburg geht neue Wege in der digitalen Fanansprache und öffnet seine Heimspiele ab sofort auch für Content Creator, Influencer und Vlogger.]]></description>
+            <link>https://www.handball-world.news/artikel/mehr-als-presse-hamburg-holt-creator-an-den-spielfeldrand-1281744</link>
+            <guid isPermaLink="false">1281744</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 16:25:04 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Kretzschmar nach Kader-Präsentation: "Ich hatte wirklich Herzschmerzen"]]></title>
@@ -1184,30 +1208,6 @@
             <guid isPermaLink="false">1281516</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 06:56:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Im Video: Grijseels gibt Entwarnung nach Fußverletzung]]></title>
-            <description><![CDATA["Es ist okay, glaube ich, hoffe ich", sagte Grijseels nach der Partie. Eine Gegenspielerin sei ihr "einfach blöd in den Fuß gefallen". Sie gehe aber davon aus, "dass es halbwegs okay ist". Mit Blick auf ihre ohnehin vorgeschädigten Außenbänder nahm sie die Situation sogar mit einer Portion Galgenhumor: "Meine Außenbänder existieren sowieso nicht mehr."]]></description>
-            <link>https://www.handball-world.news/videos/im-video-grijseels-gibt-entwarnung-nach-fussverletzung-1281513</link>
-            <guid isPermaLink="false">1281513</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 23:23:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Im Video: Döll will "den ersten Platz haben"]]></title>
-            <description><![CDATA["Wir sind das Spiel so angegangen, dass wir es unbedingt gewinnen wollen und das haben wir 60 Minuten durchgezogen", bilanzierte Deutschlands Kapitänin Antje Döll den 38:20-Sieg über Kroatien. "Wir sind super happy, aber noch nicht entspannt. Wir wollen den ersten Platz haben. Wir wissen was kommt, die Niederländerinnen aber auch."]]></description>
-            <link>https://www.handball-world.news/videos/im-video-doell-will-den-ersten-platz-haben-1281512</link>
-            <guid isPermaLink="false">1281512</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 23:19:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Grijseels mit vorsichtiger Entwarnung nach Verletzungsschreck]]></title>
-            <description><![CDATA[Die deutschen Handballerinnen haben vorzeitig das EM-Halbfinale erreicht. Sorgen bereitete nach dem Erfolg allerdings die Verletzung von Alina Grijseels. Die Rückraumspielerin gab anschließend vorsichtig Entwarnung.]]></description>
-            <link>https://www.handball-world.news/artikel/grijseels-mit-vorsichtiger-entwarnung-nach-verletzungsschreck-1281510</link>
-            <guid isPermaLink="false">1281510</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 22:54:57 GMT</pubDate>
         </item>
     </channel>
 </rss>
