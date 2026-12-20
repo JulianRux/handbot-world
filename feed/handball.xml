@@ -4,11 +4,83 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 20:46:17 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 23:52:25 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 20:46:17 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 23:52:25 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Im Video: Intensiver Abstiegskampf - Wetzlar besiegt BHC]]></title>
+            <description><![CDATA[Abstiegskampf pur in der Buderus-Arena. In einer intensiven Partie kompensierte die HSG Wetzlar auch die frühe Rote Karte gegen Josip Simic im ersten Durchgang, setzte sich am Ende mit 32:30 (17:16) gegen den Bergischen HC durch. Hinten sorgte Bart Ravensbergen mit 14 Paraden für das entscheidende Plus, offensiv glänzte der Rückraum mit Niklas Theiß (8), Dominik Mappes und Milos Kos (je 6).]]></description>
+            <link>https://www.handball-world.news/videos/im-video-intensiver-abstiegskampf-wetzlar-besiegt-bhc-1283005</link>
+            <guid isPermaLink="false">1283005</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 22:09:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: Aellen führt Eisenach zum Sieg in Lemgo]]></title>
+            <description><![CDATA[Jubel beim ThSV Eisenach: Vier Tage vor Heiligabend machten sich die Wartburgstädter mit dem Auswärtssieg in Lemgo ein unerwartetes Weihnachtsgeschenk. Die Thüringer konnten Mitte der ersten Halbzeit mit einem 5:0-Lauf zum 13:7 den Grundstock legen. Vor allem den zwölfmaligen Torschützen Felix Aellen bekam der TBV nicht unter Kontrolle. Lemgos Fehlerquote war zu hoch, um für etwas Zählbares in Frage zu kommen.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-aellen-fuehrt-eisenach-zum-sieg-in-lemgo-1283008</link>
+            <guid isPermaLink="false">1283008</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 22:05:07 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: Vogel "wollte Mannschaft zusammenscheißen"]]></title>
+            <description><![CDATA[Das Finale war eine klare Angelegenheit, Deutschland unterlag Frankreich mit 18:28. "Ich wollte eigentlich die Mannschaft zusammenscheißen", so Emily Vogel. "Die Mundwinkel sollten nach oben gehen, weil wir ein absolut geiles Turnier abgeliefert haben. Aber wenn man so nah dran ist, dann tut so eine Niederlage im ersten Moment weh. Aber es sickert bei vielen durch, was wir geleistet haben."]]></description>
+            <link>https://www.handball-world.news/videos/im-video-vogel-wollte-mannschaft-zusammenscheissen-1283039</link>
+            <guid isPermaLink="false">1283039</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 21:41:48 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: Filter sieht "Totalausfall" im Finale gegen Frankreich]]></title>
+            <description><![CDATA["Es ist super ärgerlich, dass wir heute einen Totalausfall hatten", sagt Deutschlands Torhüterin Katharina Filter nach dem 18:28 gegen Frankreich. "Wir sind seit 32 Jahren wieder im EM-Finale. Es ist wichtig, dass wir das nicht vergessen. Wir sind angekommen an der Spitze."]]></description>
+            <link>https://www.handball-world.news/videos/im-video-filter-sieht-totalausfall-im-finale-gegen-frankreich-1283034</link>
+            <guid isPermaLink="false">1283034</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 21:37:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gaugisch: "Andere Nationen haben Respekt vor uns"]]></title>
+            <description><![CDATA["Wir hätten gerne unsere Top-Leistung gebracht. Aber das hatte einen guten Grund, denn Frankreich war super. Das muss man einfach anerkennen", so Deutschlands Bundestrainer Markus Gaugisch nach dem deutlichen 18:28 gegen Les Bleus. "Wir haben nicht die Top-Leistung gezogen, aber viel Erfahrung gesammelt. Andere Nationen haben Respekt vor uns."]]></description>
+            <link>https://www.handball-world.news/videos/gaugisch-andere-nationen-haben-respekt-vor-uns-1283027</link>
+            <guid isPermaLink="false">1283027</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 21:37:35 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2. HBL: Topspielsiege für Leipzig und Elbflorenz]]></title>
+            <description><![CDATA[Mit einem Kantersieg gegen den 1. VfL Potsdam holte sich der SC DHfK Leipzig zumindest vorübergehend die Tabellenführung der 2. Handball-Bundesliga zurück. Am Sonntag konnte der HC Elbflorenz aber zurückschlagen. Der VfL Eintracht Hagen setzt sich im Krimi beim TV Hüttenberg durch, ist damit stärkster Verfolger, weil Lübeck-Schwartau und Minden Punkte liegen ließen. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/2-hbl-topspielsiege-fuer-leipzig-und-elbflorenz-1282696</link>
+            <guid isPermaLink="false">1282696</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 21:01:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Im Video: El-Tayar-Show ebnet Stuttgart den Heimsieg]]></title>
+            <description><![CDATA[Ein starker Mohamed El-Tayar ermöglichte dem TVB Stuttgart zunächst ein deutliches Polster, doch der HC Erlangen bewies Moral und kämpfte sich nach einem Elf-Tore-Rückstand nochmal zurück.]]></description>
+            <link>https://www.handball-world.news/videos/im-video-el-tayar-show-ebnet-stuttgart-den-heimsieg-1282967</link>
+            <guid isPermaLink="false">1282967</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 21:22:10 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Frankreich-Duo in Top5: Die Top-Torhüterinnen der Frauen-EM]]></title>
+            <description><![CDATA[Die Handball-EM der Frauen 2026 läuft. Wer sind beim Großturnier in Tschechien, Rumänien, Polen, der Slowakei und der Türkei die Top-Torhüterinnen? Die Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/frankreich-duo-in-top5-die-top-torhueterinnen-der-frauen-em-1277582</link>
+            <guid isPermaLink="false">1277582</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 20:53:46 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reistad mit EM-Rekord: Die Top-Torschützinnen der Frauen-EM]]></title>
+            <description><![CDATA[Die Handball-EM der Frauen 2026 läuft. Wer zeigte sich beim Großturnier in Tschechien, Rumänien, Polen, der Slowakei und der Türkei bisher besonders in Trefferlaune? Ein Blick auf die Top-Torschützinnen:]]></description>
+            <link>https://www.handball-world.news/artikel/reistad-mit-em-rekord-die-top-torschuetzinnen-der-frauen-em-1277584</link>
+            <guid isPermaLink="false">1277584</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 20:48:46 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Tore, Würfe, Einsatzzeit: Die EM-Zahlen der DHB-Frauen]]></title>
             <description><![CDATA[Nach den starken Leistungen in den Gruppenphasen hatte Deutschland auch das Halbfinale der Handball-EM 2026 souverän gemeistert und mit dem achten Sieg in Serie das Finale erreicht. Dort aber war Frankreich zu stark. Wie hat Bundestrainer Markus Gaugisch bislang die Einsatzzeiten verteilt, wer waren die Leistungsträgerinnen und wer kam nur dosiert zum Zuge?]]></description>
@@ -47,7 +119,7 @@
             <link>https://www.handball-world.news/artikel/hbl-kompakt-eisenach-ueberrascht-big-points-fuer-wetzlar-1282704</link>
             <guid isPermaLink="false">1282704</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 19:58:25 GMT</pubDate>
+            <pubDate>Sun, 20 Dec 2026 22:30:02 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Schwächster Auftritt zum falschen Zeitpunkt: Deutschland gegen Frankreich in der Einzelkritik]]></title>
@@ -63,7 +135,7 @@
             <link>https://www.handball-world.news/artikel/erstmal-tut-s-weh-em-maerchen-der-dhb-frauen-endet-mit-lehrstunde-1282990</link>
             <guid isPermaLink="false">1282990</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 19:56:15 GMT</pubDate>
+            <pubDate>Sun, 20 Dec 2026 21:15:03 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Vogel, Döll und Grijseels klettern: Die Top-Torschützinnen der DHB-Frauen]]></title>
@@ -111,7 +183,7 @@
             <link>https://www.handball-world.news/spiel/frankreich-gegen-deutschland-2026-handball-frauen-em-5278411/bericht</link>
             <guid isPermaLink="false">1282930</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 20:30:03 GMT</pubDate>
+            <pubDate>Sun, 20 Dec 2026 22:41:35 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Frankreich zu stark: DHB-Frauen verpassen historischen ersten EM-Titel]]></title>
@@ -176,14 +248,6 @@
             <guid isPermaLink="false">1282912</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sun, 20 Dec 2026 19:57:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Reistad mit EM-Rekord: Die Top-Torschützinnen der Frauen-EM]]></title>
-            <description><![CDATA[Die Handball-EM der Frauen 2026 läuft. Wer zeigte sich beim Großturnier in Tschechien, Rumänien, Polen, der Slowakei und der Türkei bisher besonders in Trefferlaune? Ein Blick auf die Top-Torschützinnen:]]></description>
-            <link>https://www.handball-world.news/artikel/reistad-mit-em-rekord-die-top-torschuetzinnen-der-frauen-em-1277584</link>
-            <guid isPermaLink="false">1277584</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 16:34:12 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Auch im Finale ohne Smits: Deutschlands Spieltagskader gegen Frankreich]]></title>
@@ -474,14 +538,6 @@
             <pubDate>Sat, 19 Dec 2026 23:42:01 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[2. HBL: Leipzig deklassiert Potsdam, Essen holt Big Points]]></title>
-            <description><![CDATA[Mit einem Kantersieg gegen den 1. VfL Potsdam holt sich der SC DHfK Leipzig zumindest vorübergehend die Tabellenführung der 2. Handball-Bundesliga zurück. Der VfL Eintracht Hagen setzt sich im Krimi beim TV Hüttenberg durch, der TuS Ferndorf und der TV Emsdetten holen im Kampf um den Klassenerhalt wichtige Auswärtssiege. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/2-hbl-leipzig-deklassiert-potsdam-essen-holt-big-points-1282696</link>
-            <guid isPermaLink="false">1282696</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 21:51:22 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Bei Lichtlein-Comeback: Füchse schlagen Löwen deutlich]]></title>
             <description><![CDATA[Die Füchse Berlin haben sich das kräftezehrende Viertelfinale im DHB-Pokal nicht anmerken lassen und dominieren die Partie bei den Rhein-Neckar Löwen ab der 20. Minute. Auch Nils Lichtlein konnte bei seinem Comeback beim 42:32-Auswärtserfolg überzeugen.]]></description>
             <link>https://www.handball-world.news/spiel/r-n-loewen-gegen-berlin-2026-handball-bundesliga-5213892/bericht</link>
@@ -576,14 +632,6 @@
             <guid isPermaLink="false">1282529</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 15:10:29 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Wachter rutscht etwas ab: Die Top-Torhüterinnen der Frauen-EM]]></title>
-            <description><![CDATA[Die Handball-EM der Frauen 2026 läuft. Wer sind beim Großturnier in Tschechien, Rumänien, Polen, der Slowakei und der Türkei die Top-Torhüterinnen? Die Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/wachter-rutscht-etwas-ab-die-top-torhueterinnen-der-frauen-em-1277582</link>
-            <guid isPermaLink="false">1277582</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 13:45:03 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA["Alle fit" fürs EM-Finale: DHB-Frauen in Bestbesetzung]]></title>
@@ -1160,54 +1208,6 @@
             <guid isPermaLink="false">1251047</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Fri, 18 Dec 2026 13:41:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vertrag gilt auch für die 2. Liga: Wetzlar verlängert mit Sigtryggsson]]></title>
-            <description><![CDATA[Runar Sigtryggsson stand in dieser Saison schon gehörig unter Druck. Nun hat sich die HSG Wetzlar dazu entschieden, den Vertrag mit Sigtryggsson zu verlängern. Interessant: Dieser gilt auch für die 2. Handball-Bundesliga.]]></description>
-            <link>https://www.handball-world.news/artikel/vertrag-gilt-auch-fuer-die-2-liga-wetzlar-verlaengert-mit-sigtryggsson-1282011</link>
-            <guid isPermaLink="false">1282011</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 13:34:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Drei HBL-Profis: Das ist Spaniens WM-Kader]]></title>
-            <description><![CDATA[18 Spieler nominierte Jordi Ribera für die Handball-WM 2027. Neben einem großen Block aus Barcelona wurden auch drei Spieler aus der Bundesliga berücksichtigt. Die Vorbereitung auf das Großturnier bestreitet Spanien in Ägypten.]]></description>
-            <link>https://www.handball-world.news/artikel/drei-hbl-profis-das-ist-spaniens-wm-kader-1281962</link>
-            <guid isPermaLink="false">1281962</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 13:14:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Im Alter von nur 23 Jahren: Ex-Magdeburger kündigt Karriereende an]]></title>
-            <description><![CDATA[Im Alter von nur 23 Jahren das eigene Handball-Karriereende ankündigen? Das hat nun der Ex-Magdeburger Alexander Möller getan.]]></description>
-            <link>https://www.handball-world.news/artikel/im-alter-von-nur-23-jahren-ex-magdeburger-kuendigt-karriereende-an-1281912</link>
-            <guid isPermaLink="false">1281912</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 11:52:06 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Saugstrup und Golla sorgen für ein Novum - Fischer klopft an]]></title>
-            <description><![CDATA[In der ersten kicker-Rangliste des Handballs gab es für die Jury am Kreis sogar zwei Spieler, die in die Weltklasse gehören. Dahinter klopft auch ein deutscher U-21-Weltmeister von 2023 an.]]></description>
-            <link>https://www.handball-world.news/artikel/saugstrup-und-golla-sorgen-fuer-ein-novum-fischer-klopft-an-1281109</link>
-            <guid isPermaLink="false">1281109</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 11:34:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Mit Andersson, ohne Arnoldsen: Das ist Dänemarks Kader für die WM]]></title>
-            <description><![CDATA[Zum fünften Mal in Folge möchte sich Dänemark bei der Handball-WM im Januar den Titel sichern. Nikolaj Jacobsen setzt - abgesehen von zwei Turnier-Debütanten auf viel Erfahrung, muss allerdings (vorerst) auf Thomas Arnoldsen verzichten.]]></description>
-            <link>https://www.handball-world.news/artikel/mit-andersson-ohne-arnoldsen-das-ist-daenemarks-kader-fuer-die-wm-1281909</link>
-            <guid isPermaLink="false">1281909</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 11:07:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Alles, was ein Pokalspiel so haben soll" - Hagen begeistert, Magdeburg jubelt]]></title>
-            <description><![CDATA[Hagen bringt Magdeburg an den Rand einer Pokalüberraschung, doch am Ende setzt sich die Klasse des SCM durch. Bennet Wiegert, Gisli Kristjansson und Pascal Bochmann blicken auf einen packenden Handballabend zurück.]]></description>
-            <link>https://www.handball-world.news/artikel/alles-was-ein-pokalspiel-so-haben-soll-hagen-begeistert-magdeburg-jubelt-1281906</link>
-            <guid isPermaLink="false">1281906</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 10:43:06 GMT</pubDate>
         </item>
     </channel>
 </rss>
