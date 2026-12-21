@@ -4,9 +4,9 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 23:52:25 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 02:44:42 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 23:52:25 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 02:44:42 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
         <item>
@@ -882,20 +882,20 @@
             <pubDate>Fri, 18 Dec 2026 16:00:01 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Dänemark sichert EM-Platz fünf gegen Oranje]]></title>
-            <description><![CDATA[Das Spiel um den fünften Platz bei der Europameisterschaft in Kattowitz stand - besonders in der ersten Halbzeit - im Zeichen der beiden Torhüterinnen, die einige Würfe parieren konnten. Die zweite Spielhälfte gestaltete besonders Dänemark torreicher und gewann dieses Spiel daher. Möglicherweise wird die Platzierung bei der Qualifikation für die Olympischen Spiele 2028 relevant.]]></description>
-            <link>https://www.handball-world.news/spiel/daenemark-gegen-niederlande-2026-handball-frauen-em-5278395/bericht</link>
-            <guid isPermaLink="false">1282317</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 16:20:36 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Mehrere Weltmeister: Die Titelsammlung der Sportfamilie Vogel]]></title>
             <description><![CDATA[Beim heutigen Halbfinale der Frauen-EM werden auf ungarischer Seite die Sympathien nicht gänzlich ungeteilt sein: So wirft Deutschlands Frontfrau Emily Vogel (Ferencvaros Budapest) nicht nur schon länger für das "Bayern München" des ungarischen Sports ihre Tore, sondern hat auch tief in die dortige Nationalsportart Wasserball eingeheiratet.]]></description>
             <link>https://www.handball-world.news/artikel/mehrere-weltmeister-die-titelsammlung-der-sportfamilie-vogel-1282337</link>
             <guid isPermaLink="false">1282337</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sun, 20 Dec 2026 08:56:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dänemark sichert EM-Platz fünf gegen Oranje]]></title>
+            <description><![CDATA[Das Spiel um den fünften Platz bei der Europameisterschaft in Kattowitz stand - besonders in der ersten Halbzeit - im Zeichen der beiden Torhüterinnen, die einige Würfe parieren konnten. Die zweite Spielhälfte gestaltete besonders Dänemark torreicher und gewann dieses Spiel daher. Möglicherweise wird die Platzierung bei der Qualifikation für die Olympischen Spiele 2028 relevant.]]></description>
+            <link>https://www.handball-world.news/spiel/daenemark-gegen-niederlande-2026-handball-frauen-em-5278395/bericht</link>
+            <guid isPermaLink="false">1282317</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 16:20:36 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[LIDL Final4 langfristig in Köln]]></title>
