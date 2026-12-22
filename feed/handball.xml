@@ -4,11 +4,59 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 19:26:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 07:57:07 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 19:26:25 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 07:57:07 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Gidsel pro Spiel zweistellig: Die Top-Torschützen der HBL]]></title>
+            <description><![CDATA[Die Saison 2026/27 der Opel Handball-Bundesliga ist 17 Spieltage alt. Wer hat die meisten Treffer erzielt? Ein Blick auf die Top-Torschützen der Liga:]]></description>
+            <link>https://www.handball-world.news/artikel/gidsel-pro-spiel-zweistellig-die-top-torschuetzen-der-hbl-1248389</link>
+            <guid isPermaLink="false">1248389</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 07:51:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Handball am Dienstag: Wo die Partien der HBL und 2. HBL übertragen werden]]></title>
+            <description><![CDATA[Nachdem gestern kein Spiel auf dem Programm stand, gibt es am heutigen Dienstag (22.12) mehrere Spiele in der 1. und 2. Handball-Bundesliga. Die genauen Spiele in der Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/handball-am-dienstag-wo-die-partien-der-hbl-und-2-hbl-uebertragen-werden-1283498</link>
+            <guid isPermaLink="false">1283498</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 07:24:07 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wieder Silber: Warum diese Medaille für Deutschland besonders wertvoll ist]]></title>
+            <description><![CDATA[Nach WM-Silber 2025 haben die deutschen Handballerinnen auch bei der EM 2026 das Finale erreicht. Die Voraussetzungen waren diesmal deutlich schwieriger, daher wiegt diese Medaille noch schwerer.]]></description>
+            <link>https://www.handball-world.news/artikel/wieder-silber-warum-diese-medaille-fuer-deutschland-besonders-wertvoll-ist-1283234</link>
+            <guid isPermaLink="false">1283234</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 07:11:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Droht das Aus für die Heim-WM? Das sagt Golla]]></title>
+            <description><![CDATA[Es war eine bittere Nachricht für die MT Melsungen und die Nationalmannschaft: Johannes Golla verletzte sich vergangene Woche am Bauchmuskel und fällt seitdem aus. Wann der Kapitän der DHB-Auswahl zurückkehrt, ist offen. Kurz vor der Heim-WM äußerte er sich nun selbst.]]></description>
+            <link>https://www.handball-world.news/artikel/droht-das-aus-fuer-die-heim-wm-das-sagt-golla-1283375</link>
+            <guid isPermaLink="false">1283375</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 06:00:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Warum der THW Kiel keinen Nachfolger für Duvnjak holen muss]]></title>
+            <description><![CDATA[Domagoj Duvnjak hört auf. Und der THW Kiel braucht keinen Nachfolger, findet unser Kolumnist Daniel Duhr. Er gibt allerdings zu, dass das nach einer ziemlich gewagten These klingt, wenn einer der größten Spieler der Vereinsgeschichte im Sommer seine Karriere beendet.]]></description>
+            <link>https://www.handball-world.news/artikel/warum-der-thw-kiel-keinen-nachfolger-fuer-duvnjak-holen-muss-1283370</link>
+            <guid isPermaLink="false">1283370</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 05:00:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA["Schwer enttäuscht": Das sagt Carstens zu seinem Leipzig-Aus]]></title>
+            <description><![CDATA[Es ist eine kuriose Konstellation: Frank Carstens wird möglicherweise mit dem SC DHfK Leipzig den Bundesliga-Aufstieg schaffen - muss dann aber aufhören. Denn im Sommer übernimmt Christian Prokop. Was Carstens davon hält:]]></description>
+            <link>https://www.handball-world.news/artikel/schwer-enttaeuscht-das-sagt-carstens-zu-seinem-leipzig-aus-1283332</link>
+            <guid isPermaLink="false">1283332</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 04:30:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[WM-Ticket für Grönlands Frauen]]></title>
             <description><![CDATA[In der kanadischen Metropole Montreal wurde die IHF Nationalstrophy für Nordamerika und die Karibik ausgetragen. Das Turnier mit sieben Mannschaften diente als Qualifikation für die WM 2027 und das Ticket zum Großturnier in Ungarn schnappte sich überraschend Grönland.]]></description>
@@ -95,7 +143,7 @@
             <link>https://www.handball-world.news/artikel/kretzschmar-ansage-fuer-wm-werde-keine-ruecksicht-nehmen-1283207</link>
             <guid isPermaLink="false">1283207</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 13:14:01 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 19:25:44 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[handball-world.news jetzt noch näher dran: Die neue App ist da]]></title>
@@ -247,7 +295,7 @@
             <link>https://www.handball-world.news/artikel/geiles-spiel-gemacht-heymann-zwiegespalten-1283025</link>
             <guid isPermaLink="false">1283025</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 09:03:22 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 19:26:44 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[ASICS NETBURNER BALLISTIC FF 4 im Handball-Test: Schnell und trotzdem hochstabil]]></title>
@@ -359,7 +407,7 @@
             <link>https://www.handball-world.news/artikel/wiegert-happy-kristjansson-so-ist-es-halt-in-der-bundesliga-1283004</link>
             <guid isPermaLink="false">1283004</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 20:26:50 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 19:27:34 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Norwegens Protest nach Bronze-Drama: Ungarns Trainer spricht von Schwäche]]></title>
@@ -1106,20 +1154,20 @@
             <pubDate>Fri, 18 Dec 2026 16:00:01 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Dänemark sichert EM-Platz fünf gegen Oranje]]></title>
-            <description><![CDATA[Das Spiel um den fünften Platz bei der Europameisterschaft in Kattowitz stand - besonders in der ersten Halbzeit - im Zeichen der beiden Torhüterinnen, die einige Würfe parieren konnten. Die zweite Spielhälfte gestaltete besonders Dänemark torreicher und gewann dieses Spiel daher. Möglicherweise wird die Platzierung bei der Qualifikation für die Olympischen Spiele 2028 relevant.]]></description>
-            <link>https://www.handball-world.news/spiel/daenemark-gegen-niederlande-2026-handball-frauen-em-5278395/bericht</link>
-            <guid isPermaLink="false">1282317</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 16:20:36 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Mehrere Weltmeister: Die Titelsammlung der Sportfamilie Vogel]]></title>
             <description><![CDATA[Beim heutigen Halbfinale der Frauen-EM werden auf ungarischer Seite die Sympathien nicht gänzlich ungeteilt sein: So wirft Deutschlands Frontfrau Emily Vogel (Ferencvaros Budapest) nicht nur schon länger für das "Bayern München" des ungarischen Sports ihre Tore, sondern hat auch tief in die dortige Nationalsportart Wasserball eingeheiratet.]]></description>
             <link>https://www.handball-world.news/artikel/mehrere-weltmeister-die-titelsammlung-der-sportfamilie-vogel-1282337</link>
             <guid isPermaLink="false">1282337</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sun, 20 Dec 2026 08:56:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dänemark sichert EM-Platz fünf gegen Oranje]]></title>
+            <description><![CDATA[Das Spiel um den fünften Platz bei der Europameisterschaft in Kattowitz stand - besonders in der ersten Halbzeit - im Zeichen der beiden Torhüterinnen, die einige Würfe parieren konnten. Die zweite Spielhälfte gestaltete besonders Dänemark torreicher und gewann dieses Spiel daher. Möglicherweise wird die Platzierung bei der Qualifikation für die Olympischen Spiele 2028 relevant.]]></description>
+            <link>https://www.handball-world.news/spiel/daenemark-gegen-niederlande-2026-handball-frauen-em-5278395/bericht</link>
+            <guid isPermaLink="false">1282317</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 16:20:36 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[LIDL Final4 langfristig in Köln]]></title>
@@ -1160,54 +1208,6 @@
             <guid isPermaLink="false">1282265</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Fri, 18 Dec 2026 12:55:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kretzschmar wundert sich über Hannover: "Was ist denn mit der Abwehr?"]]></title>
-            <description><![CDATA[Seit fünf Bundesliga-Spielen wartet die TSV Hannover-Burgdorf auf einen Sieg. Handball-Experte Stefan Kretzschmar äußert sich zur aktuellen Situation der "Recken".]]></description>
-            <link>https://www.handball-world.news/artikel/kretzschmar-wundert-sich-ueber-hannover-was-ist-denn-mit-der-abwehr-1281942</link>
-            <guid isPermaLink="false">1281942</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 12:31:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Überzeugt vom Aufstieg: Linkshänder Becker bleibt in Saarlouis]]></title>
-            <description><![CDATA[Marcel Becker wird auch in den kommenden Jahren das Trikot der HG Saarlouis tragen. Der Spitzenreiter der Südwest-Staffel der 3. Liga und der 29jährige Rückraumrechte haben sich jetzt darauf verständigt, ihren Vertrag zu verlängern.]]></description>
-            <link>https://www.handball-world.news/artikel/ueberzeugt-vom-aufstieg-linkshaender-becker-bleibt-in-saarlouis-1282202</link>
-            <guid isPermaLink="false">1282202</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 12:08:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Niederländer Janssen verlässt Emsdetten]]></title>
-            <description><![CDATA[Der TV Emsdetten wird sich im Rückraum neu aufstellen, der niederländische Nationalspieler Robin Jansen verlässt den Klub nach insgesamt sechs Jahren im Münsterland.]]></description>
-            <link>https://www.handball-world.news/artikel/niederlaender-janssen-verlaesst-emsdetten-1282184</link>
-            <guid isPermaLink="false">1282184</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 11:47:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gislason glaubt an EM-Medaille für Handballerinnen]]></title>
-            <description><![CDATA[Die deutschen Handballerinnen kämpfen um den Einzug ins EM-Finale, durch den sie eine 32-jährige Durststrecke beim Kontinentalturnier beenden würden. Auch der Männer-Bundestrainer drückt die Daumen.]]></description>
-            <link>https://www.handball-world.news/artikel/gislason-glaubt-an-em-medaille-fuer-handballerinnen-1282161</link>
-            <guid isPermaLink="false">1282161</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 11:00:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Hamburg reagiert auf Nowottny-Verletzung mit Füchse-Talent]]></title>
-            <description><![CDATA[Der Handball Club Hamburg reagiert auf den verletzungsbedingten Ausfall von Leon Nowottny. Die Hanseaten schlagen beim VfL Potsdam und den Füchsen Berlin zu.]]></description>
-            <link>https://www.handball-world.news/artikel/hamburg-reagiert-auf-nowottny-verletzung-mit-fuechse-talent-1282242</link>
-            <guid isPermaLink="false">1282242</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 10:34:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ASICS POWERBREAK FF im Handball-Test: Stabilität, Komfort und Dynamik für das Spiel im Rückraum]]></title>
-            <description><![CDATA[Sicher stehen, schnell reagieren und trotzdem beweglich bleiben: Der ASICS POWERBREAK FF setzt auf Stabilität, ohne die Dynamik aus dem Blick zu verlieren. Unsere Redakteurin hat den Hallenschuh getestet. Für die Rückraumspielerin steht dabei vor allem eine Frage im Mittelpunkt: Wie viel Sicherheit gibt der Schuh bei schnellen Richtungswechseln und im Eins-gegen-Eins?]]></description>
-            <link>https://www.handball-world.news/artikel/asics-powerbreak-ff-im-handball-test-stabilitaet-komfort-und-dynamik-fuer-das-spiel-im-rueckraum-1271047</link>
-            <guid isPermaLink="false">1271047</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 10:30:03 GMT</pubDate>
         </item>
     </channel>
 </rss>
