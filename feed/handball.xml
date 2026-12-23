@@ -4,11 +4,27 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 00:50:05 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 06:39:03 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 00:50:05 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 06:39:03 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Verletzung gegen Berlin: WM für Häseler in Gefahr?]]></title>
+            <description><![CDATA[Der Countdown zur Heim-WM läuft und auch Bundestrainer Alfred Gislason dürfte die letzten Bundesligapartien mit Spannung verfolgen. Droht ihm nun der nächste Ausfall eines deutschen Nationalspielers für das Turnier im Januar?]]></description>
+            <link>https://www.handball-world.news/artikel/verletzung-gegen-berlin-wm-fuer-haeseler-in-gefahr-1283759</link>
+            <guid isPermaLink="false">1283759</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 06:34:57 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Das war der Januar: Handball-EM und Transferkracher]]></title>
+            <description><![CDATA[Der Januar 2026 stand ganz im Zeichen der Handball-Europameisterschaft in Dänemark, Schweden und Norwegen. Überraschungssiege, torreiche Partien und spannende Entscheidungen prägten das Turnier. Doch auch abseits des Spielfelds sorgte ein spektakulärer Transferknaller für Aufsehen. Wir blicken auf die größten Ereignisse des Handball-Januars zurück.]]></description>
+            <link>https://www.handball-world.news/slideshow/das-war-der-januar-handball-em-und-transferkracher-1283650</link>
+            <guid isPermaLink="false">1283650</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 05:00:03 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Nach historischer Niederlage: "Das war peinlich, deswegen Entschuldigung"]]></title>
             <description><![CDATA[Mit 23:43 (15:24) verlor Frisch Auf! Göppingen beim THW Kiel und kassierte damit die höchste Niederlage der Bundesliga Vereins-Historie. Nach der Partie fand Victor Klöve deutliche Worte.]]></description>
@@ -1192,22 +1208,6 @@
             <guid isPermaLink="false">1282529</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 15:10:29 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Alle fit" fürs EM-Finale: DHB-Frauen in Bestbesetzung]]></title>
-            <description><![CDATA[Deutschlands Handballerinnen können im Finale der Europameisterschaft in Bestbesetzung antreten. Alle Spielerinnen sind fit, Bundestrainer Markus Gaugisch kann für das Duell gegen Frankreich am Sonntag aus dem Vollen schöpfen.]]></description>
-            <link>https://www.handball-world.news/artikel/alle-fit-fuers-em-finale-dhb-frauen-in-bestbesetzung-1282527</link>
-            <guid isPermaLink="false">1282527</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 13:17:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[EM-Finale: Diese Stärken wollen die DHB-Frauen und Frankreich in die Waagschale werfen]]></title>
-            <description><![CDATA[Acht Spiele, acht Siege: Deutschland geht mit einer makellosen Bilanz ins EM-Finale gegen Frankreich. Der Gegner musste sich dagegen erst aus einer Krise befreien - und bezwang im Halbfinale Norwegen. Was für ein Spiel um EM-Gold ist nun - im vierten Duell binnen vier Wochen - zu erwarten?]]></description>
-            <link>https://www.handball-world.news/artikel/em-finale-diese-staerken-wollen-die-dhb-frauen-und-frankreich-in-die-waagschale-werfen-1282539</link>
-            <guid isPermaLink="false">1282539</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 14:41:08 GMT</pubDate>
         </item>
     </channel>
 </rss>
