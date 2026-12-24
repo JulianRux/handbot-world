@@ -4,11 +4,91 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 12:44:31 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 19:15:41 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 12:44:31 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 19:15:41 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Tannenbaum statt Trainingsplatz? Weihnachten bei den Sportstars]]></title>
+            <description><![CDATA[Für viele deutsche Sportstars fällt die ersehnte Weihnachtspause kurz aus. Alexander Zverev reist gar an Heiligabend zum nächsten Turnier.]]></description>
+            <link>https://www.handball-world.news/artikel/tannenbaum-statt-trainingsplatz-weihnachten-bei-den-sportstars-1284019</link>
+            <guid isPermaLink="false">1284019</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 16:00:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Fünf Debütanten: U 17 startet mit Länderspiel-Doppelpack ins neue Jahr]]></title>
+            <description><![CDATA[Auch 2027 soll es direkt wieder voll zur Sache gehen: Mit zwei Länderspielen gegen Polen startet der DHB-Jugend ins neue Jahr. Dafür hat Michael Schweikardt 16 Spieler nominiert.]]></description>
+            <link>https://www.handball-world.news/artikel/fuenf-debuetanten-u-17-startet-mit-laenderspiel-doppelpack-ins-neue-jahr-1284034</link>
+            <guid isPermaLink="false">1284034</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 15:33:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Handball-Bücher: Über 1.000 Seiten Trainer-Wissen]]></title>
+            <description><![CDATA[Trainingsapps und Videoclips auf Instagram zum Trotz: Es gibt zahlreiche Bücher für Trainer und Trainerinnen im Handball, um sich in den Traineralltag einzulesen. Eine Sammlung.]]></description>
+            <link>https://www.handball-world.news/artikel/handball-buecher-ueber-1000-seiten-trainer-wissen-1279379</link>
+            <guid isPermaLink="false">1279379</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 15:06:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Die Bundesliga-Transfers für den Sommer 2027 im Überblick]]></title>
+            <description><![CDATA[Bundesliga-Transfers 2027 - Aktuelle Wechsel-Übersicht der Handball-Teams für den Sommer 2027 - Hier weiter lesen]]></description>
+            <link>https://www.handball-world.news/artikel/die-bundesliga-transfers-fuer-den-sommer-2027-im-ueberblick-1243791</link>
+            <guid isPermaLink="false">1243791</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 14:41:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Pro7-Gesicht bei der Handball-WM: So kam Andrea Kaiser zur Moderation]]></title>
+            <description><![CDATA[Eigentlich wollte sie Rockstar werden, denn ihre erste große Liebe galt der Musik. Doch letztlich führte der Weg von Andrea Kaiser als Moderatorin auf die Bühne. Bei der Heim-WM 2027 ist sie das Gesicht der Handballübertragungen auf Pro7.]]></description>
+            <link>https://www.handball-world.news/artikel/pro7-gesicht-bei-der-handball-wm-so-kam-andrea-kaiser-zur-moderation-1284066</link>
+            <guid isPermaLink="false">1284066</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 16:25:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Das ist Deutschlands 20er-Kader für die Heim-WM]]></title>
+            <description><![CDATA[20 deutsche Handballer dürfen auf die Teilnahme an der Heim-WM im Januar hoffen. Am Sonntag, 3. Januar, kommt das WM-Team von Bundestrainer Alfred Gislason in München zusammen, vor den Portugal-Tests (8./10.01.27) sollen noch mindestens zwei weitere Spieler gestrichen werden.]]></description>
+            <link>https://www.handball-world.news/slideshow/das-ist-deutschlands-20er-kader-fuer-die-heim-wm-1282075</link>
+            <guid isPermaLink="false">1282075</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 14:03:42 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ex-Kieler verlängert in Skopje]]></title>
+            <description><![CDATA[Ein halbes Jahr lang half Mohab Abelhak beim THW Kiel aus. Nun hat der 23-Jährige seinen Vertrag bei Vardar Skopje verlängert.]]></description>
+            <link>https://www.handball-world.news/artikel/ex-kieler-verlaengert-in-skopje-1284069</link>
+            <guid isPermaLink="false">1284069</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 13:51:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Nach WM-Aus von Häseler: Steinert rückt nach]]></title>
+            <description><![CDATA[Bittere Nachricht an Heiligabend: Die deutsche Handball-Nationalmannschaft muss bei der Heim-WM auf Mathis Häseler verzichten. Bundestrainer Alfred Gislason reagierte noch vor Weihnachten und nominierte den erfahrenen Christoph Steinert vom HC Erlangen nach.]]></description>
+            <link>https://www.handball-world.news/artikel/nach-wm-aus-von-haeseler-steinert-rueckt-nach-1284083</link>
+            <guid isPermaLink="false">1284083</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 16:37:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Quintett über 100: Die Top-Torschützen der 2. HBL]]></title>
+            <description><![CDATA[17 Spieltage wurden bislang in der 2. Handball-Bundesliga 2026/27 absolviert. Wer sind die Top-Torschützen der Liga?]]></description>
+            <link>https://www.handball-world.news/artikel/quintett-ueber-100-die-top-torschuetzen-der-2-hbl-1248648</link>
+            <guid isPermaLink="false">1248648</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 13:24:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[WM-Gold und EM-Silber: Das unglaubliche Jahr von Farrelle Njinkeu]]></title>
+            <description><![CDATA[Ein turbulentes Jahr liegt hinter Farrelle Njinkeu. Die 19-Jährige erlebte seit ihrem Wechsel zur HSG Blomberg-Lippe im Sommer 2025 einen rasanten Aufstieg und konnte 2026 die Früchte davon ernten.]]></description>
+            <link>https://www.handball-world.news/artikel/wm-gold-und-em-silber-das-unglaubliche-jahr-von-farrelle-njinkeu-1284031</link>
+            <guid isPermaLink="false">1284031</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 13:00:06 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Zwei Fragezeichen: Der Kader des VfL Gummersbach 2027/28]]></title>
             <description><![CDATA[Wie sieht der Kader des VfL Gummersbach für die Handball-Saison 2026/27 aus?]]></description>
@@ -31,7 +111,7 @@
             <link>https://www.handball-world.news/artikel/verletzung-im-topspiel-gummersbach-bestaetigt-wm-aus-fuer-haeseler-1284073</link>
             <guid isPermaLink="false">1284073</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 12:10:57 GMT</pubDate>
+            <pubDate>Thu, 24 Dec 2026 14:47:49 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Nach der Auslosung: Das wäre Deutschlands Weg ins WM-Finale]]></title>
@@ -63,7 +143,7 @@
             <link>https://www.handball-world.news/artikel/u-21-heuberger-nominiert-18-spieler-fuer-vier-nationen-turnier-1284041</link>
             <guid isPermaLink="false">1284041</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 10:11:02 GMT</pubDate>
+            <pubDate>Thu, 24 Dec 2026 13:15:53 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Zweitliga-Topteam Nürtingen mit drei Verlängerungen]]></title>
@@ -120,14 +200,6 @@
             <guid isPermaLink="false">1284010</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 08:03:50 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Handball-Bücher: Über 1.000 Seiten Trainer-Wissen]]></title>
-            <description><![CDATA[Trainingsapps und Videoclips auf Instagram zum Trotz: Es gibt zahlreiche Bücher für Trainer und Trainerinnen im Handball, um sich in den Traineralltag einzulesen. Eine Sammlung.]]></description>
-            <link>https://www.handball-world.news/artikel/handball-buecher-ueber-1000-seiten-trainer-wissen-1279379</link>
-            <guid isPermaLink="false">1279379</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 10:32:34 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Deutschland und Frankreich: Zwei Wege an die Weltspitze]]></title>
@@ -650,14 +722,6 @@
             <pubDate>Tue, 22 Dec 2026 11:52:03 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Trio über 100: Die Top-Torschützen der 2. HBL]]></title>
-            <description><![CDATA[16 Spieltage wurden bislang in der 2. Handball-Bundesliga 2026/27 absolviert. Wer sind die Top-Torschützen der Liga?]]></description>
-            <link>https://www.handball-world.news/artikel/trio-ueber-100-die-top-torschuetzen-der-2-hbl-1248648</link>
-            <guid isPermaLink="false">1248648</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 11:27:07 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Kretzschmar im großen WM-Interview: "Wir brauchen einen echten Drecksack"]]></title>
             <description><![CDATA[Sein Wort hat Gewicht, schon als Spieler war er eine Legende: Stefan Kretzschmar (53) blickt aufs deutsche Team, auf die WM, auf Niederlagen und seine Geschichte.]]></description>
             <link>https://www.handball-world.news/artikel/kretzschmar-im-grossen-wm-interview-wir-brauchen-einen-echten-drecksack-1281755</link>
@@ -704,14 +768,6 @@
             <guid isPermaLink="false">1268506</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 09:38:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Die Bundesliga-Transfers für den Sommer 2027 im Überblick]]></title>
-            <description><![CDATA[Bundesliga-Transfers 2027 - Aktuelle Wechsel-Übersicht der Handball-Teams für den Sommer 2027 - Hier weiter lesen]]></description>
-            <link>https://www.handball-world.news/artikel/die-bundesliga-transfers-fuer-den-sommer-2027-im-ueberblick-1243791</link>
-            <guid isPermaLink="false">1243791</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 09:12:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[SCM-Star ganz vorne: Die besten Vorlagengeber der Bundesliga]]></title>
@@ -1152,62 +1208,6 @@
             <guid isPermaLink="false">1282926</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 20:05:56 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Erstmal tut's weh": EM-Märchen der DHB-Frauen endet mit Lehrstunde]]></title>
-            <description><![CDATA[Tränen statt Titel: Die DHB-Frauen scheitern krachend an der letzten Hürde zum ersten EM-Titel und müssen sich nach einer schwachen ersten Halbzeit mit Silber begnügen.]]></description>
-            <link>https://www.handball-world.news/artikel/erstmal-tut-s-weh-em-maerchen-der-dhb-frauen-endet-mit-lehrstunde-1282990</link>
-            <guid isPermaLink="false">1282990</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 21:15:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vogel, Döll und Grijseels klettern: Die Top-Torschützinnen der DHB-Frauen]]></title>
-            <description><![CDATA[Mit großem Abstand führt Grit Jurack das Tableau der Top30-Toschützinnen für Handball-Nationalmannschaften von Deutschland an. ]]></description>
-            <link>https://www.handball-world.news/artikel/vogel-doell-und-grijseels-klettern-die-top-torschuetzinnen-der-dhb-frauen-985289</link>
-            <guid isPermaLink="false">985289</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 20:38:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Aellen im Dutzend: Eisenach holt Big Points in Lemgo]]></title>
-            <description><![CDATA[Jubel beim ThSV Eisenach: Vier Tage vor Heiligabend machten sich die Wartburgstädter mit dem Auswärtssieg in Lemgo ein unerwartetes Weihnachtsgeschenk.]]></description>
-            <link>https://www.handball-world.news/spiel/lemgo-gegen-eisenach-2026-handball-bundesliga-5213896/bericht</link>
-            <guid isPermaLink="false">1282986</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 20:00:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Frühes Simic-Rot: Wetzlar gewinnt Kellerduell gegen BHC]]></title>
-            <description><![CDATA[Die HSG Wetzlar hat das Kellerduell in der Handball-Bundesliga für sich entschieden. In einer intensiven Partie kompensierten die Mittelhessen auch die frühe Rote Karte gegen Josip Simic im ersten Durchgang, setzten sich am Ende mit 32:30 (17:16) durch.]]></description>
-            <link>https://www.handball-world.news/spiel/wetzlar-gegen-bergischer-hc-2026-handball-bundesliga-5213898/bericht</link>
-            <guid isPermaLink="false">1282939</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 19:17:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Die Player of the Match der Frauen-EM]]></title>
-            <description><![CDATA[Bei der Frauen-EM 2026 kürt die Europäische Handballföderation (EHF) nach jedem Spiel jeweils eine Spielerin als "Player of the Match". Die bisherigen Auszeichnungen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/die-player-of-the-match-der-frauen-em-1277586</link>
-            <guid isPermaLink="false">1277586</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 18:40:25 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Frankreich nimmt DHB-Frauen den Traum vom historisch ersten EM-Gold]]></title>
-            <description><![CDATA[Wovor Bundestrainer Gaugisch gewarnt hatte, das zeigten die Französinnen beim 28:18 im Finale der EM 2026: Mit variablen Defensiv-Formationen, einer starken Laura Glauser und einem schnellen Umschaltspiel stellten sie den WM-Zweiten von 2025 vor große Probleme. Die DHB-Frauen stellen dennoch den großen Erfolg der EM-Silbermedaille von 1994 nach 32 Jahren ein.]]></description>
-            <link>https://www.handball-world.news/spiel/frankreich-gegen-deutschland-2026-handball-frauen-em-5278411/bericht</link>
-            <guid isPermaLink="false">1282930</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 22:41:35 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Frankreich zu stark: DHB-Frauen verpassen historischen ersten EM-Titel]]></title>
-            <description><![CDATA[Die deutschen Handball-Frauen haben ihren Siegeszug bei der Europameisterschaft im Finale von Kattowitz nicht krönen können. Frankreich durfte nach einem Start-Ziel-Triumph jubeln.]]></description>
-            <link>https://www.handball-world.newshttps://www.kicker.de/frankreich-gegen-deutschland-2026-handball-frauen-em-5278411/ticker</link>
-            <guid isPermaLink="false">1282900</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 18:36:50 GMT</pubDate>
         </item>
     </channel>
 </rss>
