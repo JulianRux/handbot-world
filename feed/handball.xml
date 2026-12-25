@@ -4,11 +4,67 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 19:15:41 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 10:48:56 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 19:15:41 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 10:48:56 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA["Manchmal ist es verrückt": Ebners Achterbahnfahrt]]></title>
+            <description><![CDATA[Zwischen Selbstzweifeln und großen Träumen liegen manchmal nur wenige Tage. Domenico Ebner spricht offen über schwierige Wochen, seinen persönlichen Saisonbestwert und die Vorfreude auf die Heim-WM.]]></description>
+            <link>https://www.handball-world.news/artikel/manchmal-ist-es-verrueckt-ebners-achterbahnfahrt-1284116</link>
+            <guid isPermaLink="false">1284116</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 10:18:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Doppelter Vertragscoup beim TV Großwallstadt]]></title>
+            <description><![CDATA[Der TV Großwallstadt setzt auf Kontinuität und bindet zwei wichtige Leistungsträger langfristig.]]></description>
+            <link>https://www.handball-world.news/artikel/doppelter-vertragscoup-beim-tv-grosswallstadt-1284112</link>
+            <guid isPermaLink="false">1284112</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 09:43:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Kaum angekommen, schon langfristig gebunden: Wetzlar setzt auf Kos]]></title>
+            <description><![CDATA[Die HSG Wetzlar hat eine wichtige Personalentscheidung getroffen und setzt dabei auf einen serbischen Nationalspieler. Damit bindet der Handball-Bundesligist einen neuen Leistungsträger langfristig an sich.]]></description>
+            <link>https://www.handball-world.news/artikel/kaum-angekommen-schon-langfristig-gebunden-wetzlar-setzt-auf-kos-1284110</link>
+            <guid isPermaLink="false">1284110</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 09:02:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trotz unbefristetem Vertrag: Dambach verlässt Gelnhausen]]></title>
+            <description><![CDATA[Der TV Gelnhausen und Jonas Dambach werden nach Ablauf der laufenden Saison getrennte Wege gehen. Der Rückraumspieler, der einen unbefristeten Vertrag besitzt, hat sich schweren Herzens dazu entschieden, seine Zeit beim Handball-Drittligisten zum Saisonende zu beenden.]]></description>
+            <link>https://www.handball-world.news/artikel/trotz-unbefristetem-vertrag-dambach-verlaesst-gelnhausen-1283928</link>
+            <guid isPermaLink="false">1283928</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:29:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bundesliga: Diese Verträge laufen im Sommer 2027 aus]]></title>
+            <description><![CDATA[Hendrik Pekeler, Fabian Wiede oder Silvio Heinevetter: Bei einigen prominenten Namen der Handball-Bundesliga ist (zumindest offiziell) noch nicht klar, wie es nach der laufenden Saison für sie weitergeht. Welche Verträge im Sommer 2027 auslaufen. Die Übersicht:]]></description>
+            <link>https://www.handball-world.news/artikel/bundesliga-diese-vertraege-laufen-im-sommer-2027-aus-1252684</link>
+            <guid isPermaLink="false">1252684</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:00:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Jansen will mit Hamburg "das Feld von hinten aufrollen"]]></title>
+            <description><![CDATA[Mit einem Remis gegen Hannover konnte der HC Hamburg vor der WM-Pause die Abstiegszone der Handball-Bundesliga verlassen, Trainer Torsten Jansen hofft für die Rückserie auf Besserung und will "das Feld von hinten aufrollen".]]></description>
+            <link>https://www.handball-world.news/artikel/jansen-will-mit-hamburg-das-feld-von-hinten-aufrollen-1284090</link>
+            <guid isPermaLink="false">1284090</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 06:53:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Das war der März: Mit DHB-Spielen und Bundesliga-Krachern]]></title>
+            <description><![CDATA[Der März hatte im Handball einiges zu bieten und war geprägt von spannenden Begegnungen, wichtigen Entscheidungen und interessanten Personalentwicklungen. Neben packenden Spielen auf nationaler und internationaler Ebene sorgten auch Vertragsverlängerungen und Neuzugänge für Schlagzeilen. Zudem standen wichtige Qualifikationsspiele und der Abschluss der CL-Gruppenphase im Mittelpunkt.]]></description>
+            <link>https://www.handball-world.news/slideshow/das-war-der-maerz-mit-dhb-spielen-und-bundesliga-krachern-1284057</link>
+            <guid isPermaLink="false">1284057</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 05:00:04 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Tannenbaum statt Trainingsplatz? Weihnachten bei den Sportstars]]></title>
             <description><![CDATA[Für viele deutsche Sportstars fällt die ersehnte Weihnachtspause kurz aus. Alexander Zverev reist gar an Heiligabend zum nächsten Turnier.]]></description>
@@ -127,7 +183,7 @@
             <link>https://www.handball-world.news/slideshow/einmal-die-note-1-einmal-die-5-die-winter-zeugnisse-der-hbl-klubs-1283646</link>
             <guid isPermaLink="false">1283646</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 11:14:46 GMT</pubDate>
+            <pubDate>Fri, 25 Dec 2026 08:57:10 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Teils schwere Knieverletzungen: Großwallstadt gibt Verletzungsupdate]]></title>
@@ -376,14 +432,6 @@
             <guid isPermaLink="false">1283836</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 13:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bundesliga: Diese Verträge laufen im Sommer 2027 aus]]></title>
-            <description><![CDATA[Hendrik Pekeler, Fabian Wiede oder Silvio Heinevetter: Bei einigen prominenten Namen der Handball-Bundesliga ist (zumindest offiziell) noch nicht klar, wie es nach der laufenden Saison für sie weitergeht. Welche Verträge im Sommer 2027 auslaufen. Die Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/bundesliga-diese-vertraege-laufen-im-sommer-2027-aus-1252684</link>
-            <guid isPermaLink="false">1252684</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 12:10:42 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Blomberg bindet Torhüterin Lepschi]]></title>
@@ -1160,54 +1208,6 @@
             <guid isPermaLink="false">1277584</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Sun, 20 Dec 2026 20:48:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tore, Würfe, Einsatzzeit: Die EM-Zahlen der DHB-Frauen]]></title>
-            <description><![CDATA[Nach den starken Leistungen in den Gruppenphasen hatte Deutschland auch das Halbfinale der Handball-EM 2026 souverän gemeistert und mit dem achten Sieg in Serie das Finale erreicht. Dort aber war Frankreich zu stark. Wie hat Bundestrainer Markus Gaugisch bislang die Einsatzzeiten verteilt, wer waren die Leistungsträgerinnen und wer kam nur dosiert zum Zuge?]]></description>
-            <link>https://www.handball-world.news/slideshow/tore-wuerfe-einsatzzeit-die-em-zahlen-der-dhb-frauen-1277599</link>
-            <guid isPermaLink="false">1277599</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 20:24:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Wiegert happy, Kristjansson: "So ist es halt in der Bundesliga"]]></title>
-            <description><![CDATA[Der SC Magdeburg musste in Hannover lange zittern, am Ende aber verbuchte der Spitzenreiter der Handball-Bundesliga zwei weitere Punkte. Bennet Wiegert zeigte sich happy, Gisli Kristjansson führte die kleinen Details an.]]></description>
-            <link>https://www.handball-world.news/artikel/wiegert-happy-kristjansson-so-ist-es-halt-in-der-bundesliga-1283004</link>
-            <guid isPermaLink="false">1283004</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 19:27:34 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Norwegens Protest nach Bronze-Drama: Ungarns Trainer spricht von Schwäche]]></title>
-            <description><![CDATA[Das dramatische Bronze-Duell zwischen Norwegen und Ungarn bei der Frauen-EM sorgt auch nach dem Schlusspfiff für Zündstoff. Während Norwegen mit einem offiziellen Protest gegen die Schiedsrichterentscheidungen vorgeht, findet Ungarns Nationaltrainer deutliche Worte für das Vorgehen.]]></description>
-            <link>https://www.handball-world.news/artikel/norwegens-protest-nach-bronze-drama-ungarns-trainer-spricht-von-schwaeche-1283011</link>
-            <guid isPermaLink="false">1283011</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 20:27:18 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Sogar Fair Play entscheidet: Die Abschlussplatzierungen der EM]]></title>
-            <description><![CDATA[Am heutigen Samstag (19. Dezember) ruht der Ball, bevor es mit den Halbfinals morgen in die heiße Phase des Turniers gab. Eine kuriose Situation gab es bei den Plätzen 22 bis 24, denn sogar das Fair-Play-Ranking entschied am Ende. Ein Blick auf die Abschlussplatzierungen der Handball-EM 2026:]]></description>
-            <link>https://www.handball-world.news/artikel/sogar-fair-play-entscheidet-die-abschlussplatzierungen-der-em-1279810</link>
-            <guid isPermaLink="false">1279810</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 20:10:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[HBL kompakt: Eisenach überrascht, Big Points für Wetzlar]]></title>
-            <description><![CDATA[Die Favoriten haben sich oftmals durchgesetzt, auch wenn der SC Magdeburg und der VfL Gummersbach viel Mühe hatten. Eisenach schaffte die Überraschung in Lemgo, Wetzlar holte Big Points im Tabellenkeller. Die Spiele, Ergebnisse und Torschützen in der Übersicht:]]></description>
-            <link>https://www.handball-world.news/artikel/hbl-kompakt-eisenach-ueberrascht-big-points-fuer-wetzlar-1282704</link>
-            <guid isPermaLink="false">1282704</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 22:30:02 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Schwächster Auftritt zum falschen Zeitpunkt: Deutschland gegen Frankreich in der Einzelkritik]]></title>
-            <description><![CDATA[Markus Gaugisch ist mit 17 Spielerinnen zur EM-Vorrunde nach Bratislava gereist. Zur Hauptrunde stieß noch Nicole Roth zum DHB-Team. Vor jedem Spieltag muss der Bundestrainer daher zwei Spielerinnen streichen.]]></description>
-            <link>https://www.handball-world.news/slideshow/schwaechster-auftritt-zum-falschen-zeitpunkt-deutschland-gegen-frankreich-in-der-einzelkritik-1282926</link>
-            <guid isPermaLink="false">1282926</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 20:05:56 GMT</pubDate>
         </item>
     </channel>
 </rss>
