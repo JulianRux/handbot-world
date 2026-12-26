@@ -4,11 +4,19 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 19:24:50 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 22:53:18 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 19:24:50 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 22:53:18 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Schweiz: Kadetten und Stäfa im Pokal-Finale]]></title>
+            <description><![CDATA[Beim Final4 des Handball-Pokals in der Schweiz sind die Kadetten Schaffhausen im ersten Halbfinale ihrer Favoritenrolle gerecht geworden, im zweiten sicherte sich Stäfa mit einem 38:35 gegen Amicitia Zürich die erste Endspielteilnahme ihrer Vereinsgeschichte.]]></description>
+            <link>https://www.handball-world.news/artikel/schweiz-kadetten-und-staefa-im-pokal-finale-1284284</link>
+            <guid isPermaLink="false">1284284</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 20:38:12 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Vor WM-Debüt mit 19 Jahren: Wer ist Marcos Fis?]]></title>
             <description><![CDATA[Ein bekannter Nachname, außergewöhnliches Talent und eine Karriere, die gerade erst richtig Fahrt aufnimmt: Marcos Fis gehört zu den spannendsten jungen Gesichtern im spanischen Handball. Mit gerade einmal 19 Jahren steht der Rückraumspieler vor seiner ersten Weltmeisterschaft im Männerbereich.]]></description>
@@ -67,11 +75,11 @@
         </item>
         <item>
             <title><![CDATA[Heiner Brand zum Ehrenbürger von Gummersbach ernannt]]></title>
-            <description><![CDATA[Im Sommer gab es die Abstimmungen, im Rahmen eines Festaktes wurde nun kurz vor Weihnachten die offizielle Ehrung vorgenommen: Handball-Legende Heiner Brand ist nun Ehrenbürger seiner Heimatstadt Gummersbach.]]></description>
+            <description><![CDATA[Im Sommer gab es die Abstimmungen, im Rahmen eines Festaktes wurde kurz vor Weihnachten die offizielle Ehrung vorgenommen: Handball-Legende Heiner Brand ist nun Ehrenbürger seiner Heimatstadt Gummersbach.]]></description>
             <link>https://www.handball-world.news/artikel/heiner-brand-zum-ehrenbuerger-von-gummersbach-ernannt-1284230</link>
             <guid isPermaLink="false">1284230</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sat, 26 Dec 2026 13:55:20 GMT</pubDate>
+            <pubDate>Sat, 26 Dec 2026 21:33:11 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Diese Stars wurden (noch) nie Weltmeister]]></title>
@@ -1200,14 +1208,6 @@
             <guid isPermaLink="false">1255559</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 08:41:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Übersicht: Alle Handball-Medaillen von Deutschland]]></title>
-            <description><![CDATA[Eine Übersicht über die Edelmetall-Sammlung der Nationalmannschaften aus Deutschland im Handball - in der Halle, im Sand und auf dem Feld stehen für Männer, Frauen und Nachwuchs insgesamt 46 Titel und noch viele weiteren Medaillen auf der Habenseite. Zum Jahresabschluss folgte am gestrigen Sonntagabend erneut Edelmetall.]]></description>
-            <link>https://www.handball-world.news/artikel/uebersicht-alle-handball-medaillen-von-deutschland-992928</link>
-            <guid isPermaLink="false">992928</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 13:03:48 GMT</pubDate>
         </item>
     </channel>
 </rss>
