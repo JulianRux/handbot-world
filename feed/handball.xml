@@ -4,11 +4,43 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 02:05:36 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 08:31:04 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 02:05:36 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 08:31:04 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Zweikampf: Nantes wird Herbstmeister in Frankreich]]></title>
+            <description><![CDATA[Wie die deutsche Handball-Bundesliga ist auch die LNH in Frankreich in der WM-Pause, vor Weihnachten sicherte sich HBC Nantes die Herbstmeisterschaft. Es scheint auf einen Zweikampf mit Serienmeister Paris Saint-Germain hinauszulaufen.]]></description>
+            <link>https://www.handball-world.news/spiel/nantes-gegen-limoges-2026-lnh-division-5240281/bericht</link>
+            <guid isPermaLink="false">1284153</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 08:03:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Doppelte Verlängerung bis 2029 bei TV Emsdetten]]></title>
+            <description><![CDATA[Handball-Zweitligist TV Emsdetten hat die Verträge mit den beiden Rückraumspielern Bjarne Budelmann und Jaris Tobeler vorzeitig bis 2029 verlängert.]]></description>
+            <link>https://www.handball-world.news/artikel/doppelte-verlaengerung-bis-2029-bei-tv-emsdetten-1284158</link>
+            <guid isPermaLink="false">1284158</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 07:26:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ademar Leon: Trainer an Weihnachten freigestellt]]></title>
+            <description><![CDATA[Im spanischen Handball gab es an Weihnachten eine Trainerentlassung: Am Heiligabend bestätigte Ademar Leon die Freistellung von Luis Puertas.]]></description>
+            <link>https://www.handball-world.news/artikel/ademar-leon-trainer-an-weihnachten-freigestellt-1284146</link>
+            <guid isPermaLink="false">1284146</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 06:39:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Das war der April: Mit Pokal-Final 4 und CL-Playoffs]]></title>
+            <description><![CDATA[Der April stand insbesondere im Zeichen des DHB-Pokals. Beim Lidl Final4 kämpften vier Mannschaften um den begehrten Titel und sorgten für ein spannendes Handballwochenende mit packenden Duellen und großen Emotionen. Doch auch abseits des Pokalgeschehens gab es einige interessante Entwicklungen, wichtige Entscheidungen in der Champions League sowie Neuigkeiten rund um die Nationalmannschaften und den Transfermarkt.]]></description>
+            <link>https://www.handball-world.news/slideshow/das-war-der-april-mit-pokal-final-4-und-cl-playoffs-1284156</link>
+            <guid isPermaLink="false">1284156</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 05:00:06 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Sportler des Jahres 2026: Handballer auf Platz 3]]></title>
             <description><![CDATA[Zverev galt bei der Wahl zum Sportler des Jahres ohnehin als großer Favorit. Bei den Frauen ging es deutlich knapper zu. In der Kategorie der Mannschaft des Jahres endet die Dominanz der Basketballer, die Handball-Männer landen auf dem dritten Platz während die deutschen Handballerinnen ihre EM zu spät hatten.]]></description>
@@ -1176,38 +1208,6 @@
             <guid isPermaLink="false">1283114</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Mon, 21 Dec 2026 09:02:54 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Lichtlein zurück: Comeback und klare Worte nach dem Löwen-Duell]]></title>
-            <description><![CDATA[Die Füchse Berlin haben sich am Samstag bei den Rhein-Neckar Löwen mit 32:42 durchgesetzt. Neben dem deutlichen Erfolg stand vor allem das Comeback von Nils Lichtlein im Mittelpunkt.]]></description>
-            <link>https://www.handball-world.news/artikel/lichtlein-zurueck-comeback-und-klare-worte-nach-dem-loewen-duell-1283108</link>
-            <guid isPermaLink="false">1283108</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 09:02:12 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Geiles Spiel gemacht": Heymann zwiegespalten]]></title>
-            <description><![CDATA[Nach zuletzt schwierigen Wochen agierte die TSV Hannover-Burgdorf heute in ausverkaufter ZAG Arena auf Augenhöhe mit Spitzenreiter SC Magdeburg, musste sich am Ende aber dem Meister knapp geschlagen geben. Sebastian Heymann zeigte sich hinsichtlich seiner Gefühlslage zwiegespalten.]]></description>
-            <link>https://www.handball-world.news/artikel/geiles-spiel-gemacht-heymann-zwiegespalten-1283025</link>
-            <guid isPermaLink="false">1283025</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 19:26:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Juri Knorr: Buch erklärt Deutschlands Spielmacher]]></title>
-            <description><![CDATA[Im kommenden Jahr steht für Deutschland eine Weltmeisterschaft im eigenen Land auf dem Programm. Die Fäden im deutschen Angriffsspiel zieht seit einigen Jahren vor allem Juri Knorr. Autor Frank Heike hat nun eine Biographie über den deutschen Handballstar veröffentlicht, die über eine reine Erzählung des Lebens eines Nationalspielers hinausgeht.]]></description>
-            <link>https://www.handball-world.news/artikel/juri-knorr-buch-erklaert-deutschlands-spielmacher-1264089</link>
-            <guid isPermaLink="false">1264089</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 11:14:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ASICS NETBURNER BALLISTIC FF 4 im Handball-Test: Schnell und trotzdem hochstabil]]></title>
-            <description><![CDATA[Ideal für schnelle Bewegungen, gleichzeitig mit hoher Stabilität: Der ASICS NETBURNER BALLISTIC FF 4 kombiniert zwei Eigenschaften, die das Handballspiel eines modernen Rückraumspielers ausmachen. Durch eine Sohle, die drei Technologien vereint, ist der Schuh äußerst gut für die dynamischsten Spieler auf der Platte geeignet.]]></description>
-            <link>https://www.handball-world.news/artikel/asics-netburner-ballistic-ff-4-im-handball-test-schnell-und-trotzdem-hochstabil-1273207</link>
-            <guid isPermaLink="false">1273207</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 08:38:31 GMT</pubDate>
         </item>
     </channel>
 </rss>
