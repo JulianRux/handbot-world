@@ -4,11 +4,19 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 19:58:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 23:34:33 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 19:58:07 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 23:34:33 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Verbleib in Kiel oder Wechsel? Was macht Pekeler?]]></title>
+            <description><![CDATA[Während Harald Reinkind seinen Vertrag verlängerte und Domagoj Duvnjak sein Karriereende für den Sommer erklärte, ist die Zukunft von Hendrik Pekeler eine der noch offenen Fragen beim THW Kiel. Der Kreisläufer zeigt sich ungeduldig.]]></description>
+            <link>https://www.handball-world.news/artikel/verbleib-in-kiel-oder-wechsel-was-macht-pekeler-1284421</link>
+            <guid isPermaLink="false">1284421</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 20:07:49 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Kretzschmar über Handball-Trikots: "Sieht furchtbar aus"]]></title>
             <description><![CDATA[Stefan Kretzschmar stört die Werbeflut auf den Handball-Trikots, er erneuert seine Kritik aus dem Vorjahr. Auch Bennet Wiegert äußert sich zum Thema.]]></description>
@@ -1200,14 +1208,6 @@
             <guid isPermaLink="false">1283547</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 11:52:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kretzschmar im großen WM-Interview: "Wir brauchen einen echten Drecksack"]]></title>
-            <description><![CDATA[Sein Wort hat Gewicht, schon als Spieler war er eine Legende: Stefan Kretzschmar (53) blickt aufs deutsche Team, auf die WM, auf Niederlagen und seine Geschichte.]]></description>
-            <link>https://www.handball-world.news/artikel/kretzschmar-im-grossen-wm-interview-wir-brauchen-einen-echten-drecksack-1281755</link>
-            <guid isPermaLink="false">1281755</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 12:42:53 GMT</pubDate>
         </item>
     </channel>
 </rss>
