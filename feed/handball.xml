@@ -4,11 +4,27 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 02:00:43 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 08:28:06 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 02:00:43 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 08:28:06 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Nord Harrislee mit neuem Coach ins neue Jahr]]></title>
+            <description><![CDATA[Ohne Punkte liegt die TSV Nord Harrislee derzeit am Ende der Tabelle der 3. Liga Nord der Frauen. Mit dem neuen Trainer Jan-Niklas Richter und einer Nachverpflichtung soll nun die Trendwende eingeleitet werden.]]></description>
+            <link>https://www.handball-world.news/artikel/nord-harrislee-mit-neuem-coach-ins-neue-jahr-1284175</link>
+            <guid isPermaLink="false">1284175</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 06:43:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Das war der Mai: Titel für Melsungen und Debakel für HÖJ]]></title>
+            <description><![CDATA[Im Mai wurden Titel und Aufsteiger gefeiert sowie wichtige Entscheidungen für die Zukunft getroffen. Der SC Magdeburg krönte sich zum Deutschen Meister, Melsungen holte den Europapokal und auch in der Champions League gab es spannende Entwicklungen. Auch die Nationalmannschaft stand im Fokus.]]></description>
+            <link>https://www.handball-world.news/slideshow/das-war-der-mai-titel-fuer-melsungen-und-debakel-fuer-hoej-1280678</link>
+            <guid isPermaLink="false">1280678</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 05:00:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Schweiz: Kadetten und Stäfa im Pokal-Finale]]></title>
             <description><![CDATA[Beim Final4 des Handball-Pokals in der Schweiz sind die Kadetten Schaffhausen im ersten Halbfinale ihrer Favoritenrolle gerecht geworden, im zweiten sicherte sich Stäfa mit einem 38:35 gegen Amicitia Zürich die erste Endspielteilnahme ihrer Vereinsgeschichte.]]></description>
@@ -1192,22 +1208,6 @@
             <guid isPermaLink="false">1176109</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Mon, 21 Dec 2026 13:41:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kretzschmar-Ansage für WM: "Werde keine Rücksicht nehmen"]]></title>
-            <description><![CDATA[Stefan Kretzschmar ist im Handball ein gefragter Experte. Bei seinen Analysen während der Heim-WM will der Ex-Nationalspieler aber keinen Schmusekurs fahren.]]></description>
-            <link>https://www.handball-world.news/artikel/kretzschmar-ansage-fuer-wm-werde-keine-ruecksicht-nehmen-1283207</link>
-            <guid isPermaLink="false">1283207</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 12:49:51 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[handball-world.news jetzt noch näher dran: Die neue App ist da]]></title>
-            <description><![CDATA[Alle News, Ergebnisse und Entwicklungen im Handball direkt auf dein Smartphone - mit der neuen handball-world.news-App.]]></description>
-            <link>https://www.handball-world.news/artikel/handball-worldnews-jetzt-noch-naeher-dran-die-neue-app-ist-da-1255559</link>
-            <guid isPermaLink="false">1255559</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 08:41:03 GMT</pubDate>
         </item>
     </channel>
 </rss>
