@@ -4,26 +4,58 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 15:34:06 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 19:58:07 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 15:34:06 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 19:58:07 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Kretzschmar über Handball-Trikots: "Sieht furchtbar aus"]]></title>
+            <description><![CDATA[Stefan Kretzschmar stört die Werbeflut auf den Handball-Trikots, er erneuert seine Kritik aus dem Vorjahr. Auch Bennet Wiegert äußert sich zum Thema.]]></description>
+            <link>https://www.handball-world.news/artikel/kretzschmar-ueber-handball-trikots-sieht-furchtbar-aus-1284404</link>
+            <guid isPermaLink="false">1284404</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:56:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Transferticker: Verlängerungen und Neuverpflichtungen über Weihnachten]]></title>
+            <description><![CDATA[Was passiert gerade auf dem Handball-Transfermarkt? Im Transferticker von handball-world gibt es - in Kooperation mit Picard - die neuesten Entwicklungen.]]></description>
+            <link>https://www.handball-world.news/liveticker/handball-transfers-1034721</link>
+            <guid isPermaLink="false">1034721</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 16:47:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ronald Rauhe: Was ihn als Staatsminister am meisten überrascht hat]]></title>
+            <description><![CDATA[Die Olympia-Bewerbung ist das große Zukunftsprojekt für Sport-Staatsminister Ronald Rauhe. Im Interview spricht er mit Christian Hollmann von der dpa unter anderem darüber, welche Chancen er für München sieht - und warum er im Bundestag einen Schock erlebt hat.]]></description>
+            <link>https://www.handball-world.news/artikel/ronald-rauhe-was-ihn-als-staatsminister-am-meisten-ueberrascht-hat-1284383</link>
+            <guid isPermaLink="false">1284383</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 16:28:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Brand-Warnung: Mir wird zu viel von Dänemark gesprochen]]></title>
+            <description><![CDATA[Heiner Brand hat zwei WM-Titel gewonnen - als Spieler 1978 und als Trainer bei Heim-Turnier 2007. Was der 74-Jährige den deutschen Handballern für die Heim-WM rät.]]></description>
+            <link>https://www.handball-world.news/artikel/brand-warnung-mir-wird-zu-viel-von-daenemark-gesprochen-1284378</link>
+            <guid isPermaLink="false">1284378</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 15:52:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Weihnachtsjubel in Metzingen: Oldenburg geht leer aus]]></title>
+            <description><![CDATA[Die TuS Metzingen hat das Weihnachtsspiel gegen den VfL Oldenburg gewonnen und damit zwei wichtige Punkte eingefahren. Am 10. Spieltag der Frauen-Handball-Bundesliga setzte sich der Tabellensechste in der Paul-Horn-Arena mit 33:31 gegen den Tabellenvierten durch.]]></description>
+            <link>https://www.handball-world.news/spiel/metzingen-gegen-oldenburg-2026-handball-frauen-bundesliga-5244036/bericht</link>
+            <guid isPermaLink="false">1284372</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 18:18:34 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Rangnick spricht von 25.000 Zuschauern beim Handball in Wien]]></title>
             <description><![CDATA[In die Diskussion um den Bau einer Mehrzweckarena in Wien ist laut Österreichs Fußball-Teamchef Ralf Rangnick Bewegung gekommen, er sieht zudem eine Option für Handball-Spiele vor 25.000 Zuschauern.]]></description>
             <link>https://www.handball-world.news/artikel/rangnick-spricht-von-25-000-zuschauern-beim-handball-in-wien-1284373</link>
             <guid isPermaLink="false">1284373</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 15:08:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[TUSSIES sorgen für Weihnachtsjubel: Oldenburg geht leer aus]]></title>
-            <description><![CDATA[Die TuS Metzingen hat das Weihnachtsspiel gegen den VfL Oldenburg gewonnen und damit zwei wichtige Punkte eingefahren. Am 10. Spieltag der Frauen-Handball-Bundesliga setzte sich der Tabellensechste in der Paul-Horn-Arena mit 33:31 gegen den Tabellenvierten durch.]]></description>
-            <link>https://www.handball-world.news/spiel/metzingen-gegen-oldenburg-2026-handball-frauen-bundesliga-5244036/bericht</link>
-            <guid isPermaLink="false">1284372</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 15:07:50 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 15:45:51 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Alonso für Algerien: Mit deutscher Bundesliga-Erfahrung zur WM]]></title>
@@ -67,11 +99,11 @@
         </item>
         <item>
             <title><![CDATA[TV Gelnhausen setzt langfristig auf Eigengewächs Till Schneider]]></title>
-            <description><![CDATA[Der TV Gelnhausen hat ein weiteres vielversprechendes Nachwuchstalent langfristig an sich gebunden. Kreisläufer Till Schneider, 17 Jahre alt und aus dem eigenen Nachwuchs des Vereins, hat am zweiten Weihnachtsfeiertag einen Vertrag über viereinhalb Jahre bis zum Sommer 2031 in der 3. Bundesliga unterschrieben.]]></description>
+            <description><![CDATA[Der TV Gelnhausen hat ein weiteres vielversprechendes Nachwuchstalent langfristig an sich gebunden. Kreisläufer Till Schneider, 17 Jahre alt und aus dem eigenen Nachwuchs des Vereins, hat am zweiten Weihnachtsfeiertag einen Vertrag über viereinhalb Jahre bis zum Sommer 2031 unterschrieben.]]></description>
             <link>https://www.handball-world.news/artikel/tv-gelnhausen-setzt-langfristig-auf-eigengewaechs-till-schneider-1284351</link>
             <guid isPermaLink="false">1284351</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 12:18:01 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 15:50:46 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Meenzer Dynamites halten komplettes Torhüterinnen-Trio]]></title>
@@ -523,11 +555,11 @@
         </item>
         <item>
             <title><![CDATA[Ex-Kieler verlängert in Skopje]]></title>
-            <description><![CDATA[Ein halbes Jahr lang half Mohab Abelhak beim THW Kiel aus. Nun hat der 23-Jährige seinen Vertrag bei Vardar Skopje verlängert.]]></description>
+            <description><![CDATA[Ein halbes Jahr lang half Mohab Abdelhak beim THW Kiel aus. Nun hat der 23-Jährige seinen Vertrag bei Vardar Skopje verlängert.]]></description>
             <link>https://www.handball-world.news/artikel/ex-kieler-verlaengert-in-skopje-1284069</link>
             <guid isPermaLink="false">1284069</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 13:51:02 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 16:43:22 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Nach WM-Aus von Häseler: Steinert rückt nach]]></title>
@@ -986,14 +1018,6 @@
             <pubDate>Wed, 23 Dec 2026 08:46:56 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Transferticker: Doppelpack in Kiel, HBF-Verlängerungen]]></title>
-            <description><![CDATA[Was passiert gerade auf dem Handball-Transfermarkt? Im Transferticker von handball-world gibt es - in Kooperation mit Picard - die neuesten Entwicklungen.]]></description>
-            <link>https://www.handball-world.news/liveticker/handball-transfers-1034721</link>
-            <guid isPermaLink="false">1034721</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 16:12:12 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Das war der Januar: Handball-EM und Transferkracher]]></title>
             <description><![CDATA[Der Januar 2026 stand ganz im Zeichen der Handball-Europameisterschaft in Dänemark, Schweden und Norwegen. Überraschungssiege, torreiche Partien und spannende Entscheidungen prägten das Turnier. Doch auch abseits des Spielfelds sorgte ein spektakulärer Transferknaller für Aufsehen. Wir blicken auf die größten Ereignisse des Handball-Januars zurück.]]></description>
             <link>https://www.handball-world.news/slideshow/das-war-der-januar-handball-em-und-transferkracher-1283650</link>
@@ -1184,30 +1208,6 @@
             <guid isPermaLink="false">1281755</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 12:42:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Zweimal Silber als Antrieb: DHB-Frauen wollen mehr bewegen]]></title>
-            <description><![CDATA[Zweimal Silber in zwei Jahren: Die DHB-Frauen wollen mehr. Ihr Erfolg soll auch dem deutschen Frauenhandball insgesamt einen Schub geben - auf der Platte und vor allem außerhalb des Spielfelds.]]></description>
-            <link>https://www.handball-world.news/artikel/zweimal-silber-als-antrieb-dhb-frauen-wollen-mehr-bewegen-1283250</link>
-            <guid isPermaLink="false">1283250</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 11:00:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[HBL-Rekordtorschützen: Schiller bald bester Deutscher?]]></title>
-            <description><![CDATA["Der Hans, der Hans, der Hans - der kann's": Dieser Schlachtruf der Füchse-Fans bei Toren des Dänen war zum letzten Mal 2024 in der Handball-Bundesliga zu hören. Lindberg verabschiedete sich mit 500 Bundesligapartien aus der stärksten Liga der Welt - und mit der Rekordmarke von 3.115 Toren. Ein Wert für die Ewigkeit?]]></description>
-            <link>https://www.handball-world.news/artikel/hbl-rekordtorschuetzen-schiller-bald-bester-deutscher-986241</link>
-            <guid isPermaLink="false">986241</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 15:40:38 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Nicht nur Golla: Nächster Leistungsträger fällt bei Melsungen aus]]></title>
-            <description><![CDATA[Die personelle Situation der MT Melsungen spitzt sich vor dem letzten Bundesliga-Spiel des Jahres zu: Gegen die Rhein-Neckar Löwen müssen die Nordhessen auf ein Quintett verzichten. Neben Johannes Golla und den Linkshändern fällt auch noch Reynir Thor Stefansson aus.]]></description>
-            <link>https://www.handball-world.news/artikel/nicht-nur-golla-naechster-leistungstraeger-faellt-bei-melsungen-aus-1283563</link>
-            <guid isPermaLink="false">1283563</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 10:39:38 GMT</pubDate>
         </item>
     </channel>
 </rss>
