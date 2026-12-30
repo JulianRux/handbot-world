@@ -4,11 +4,19 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 00:35:25 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 07:03:28 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 00:35:25 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 07:03:28 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Das war der August: Mega-Transfer der Costa-Brüder, SCM gewinnt Supercup]]></title>
+            <description><![CDATA[Der SC Magdeburg sicherte sich im August den Supercup gegen die Füchse Berlin, während ein Mega-Transfer der Costa-Brüder nach Flensburg bekannt wurde. Der HSV Hamburg tritt künftig unter neuem Namen und mit neuem Logo auf, zahlreiche Teams präsentierten ihre neuen Trikots und auch der Nachwuchs durfte jubeln. Die deutsche U18 krönte sich zum Europameister.]]></description>
+            <link>https://www.handball-world.news/slideshow/das-war-der-august-mega-transfer-der-costa-brueder-scm-gewinnt-supercup-1282500</link>
+            <guid isPermaLink="false">1282500</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 05:00:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Melsungens Protest gegen Pokal-Aus abgewiesen]]></title>
             <description><![CDATA[Die MT Melsungen wollte nach dem knappen Aus im Viertelfinale des Handball-Pokals gegen Kiel eine Neuansetzung erreichen - scheitert aber auf dem Rechtsweg. Das Bundessportgericht des DHB nahm zwar einen Fehler bei der Zeitnahme an, doch es gibt einen Knackpunkt.]]></description>
@@ -1200,14 +1208,6 @@
             <guid isPermaLink="false">1283948</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 19:33:11 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Prokop-Rückkehr nach Leipzig: Das sagt Kretzschmar]]></title>
-            <description><![CDATA[Christian Prokop wird im Sommer zum SC DHfK Leipzig zurückkehren und dann die Nachfolge von Frank Carstens antreten, der womöglich trotz eines möglichen Aufstiegs in die 1. Handball-Bundesliga gehen muss. Was Stefan Kretzschmar zum Transfer seines Ex-Klubs sagt:]]></description>
-            <link>https://www.handball-world.news/artikel/prokop-rueckkehr-nach-leipzig-das-sagt-kretzschmar-1283916</link>
-            <guid isPermaLink="false">1283916</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 17:57:23 GMT</pubDate>
         </item>
     </channel>
 </rss>
