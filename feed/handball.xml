@@ -4,11 +4,51 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 01:41:25 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 08:35:59 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 01:41:25 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 08:35:59 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[Das bleibt in Erinnerung: Harzblut Handball-Momente des Jahres]]></title>
+            <description><![CDATA[Von großen Titeln bis hin zu überraschenden Außenseiterleistungen hatte das Handballjahr 2026 einiges zu bieten. Im Harzblut-Podcast haben Florian Schmidt-Sommerfeld, Stefan Kretzschmar und Pascal Hens auf die vergangenen Monate zurückgeblickt und ihre persönlichen Handball-Momente des Jahres benannt.]]></description>
+            <link>https://www.handball-world.news/artikel/das-bleibt-in-erinnerung-harzblut-handball-momente-des-jahres-1285147</link>
+            <guid isPermaLink="false">1285147</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 07:45:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Zoltan Szilagyi: Neuer Trainer für DHB-Spielerin Vogel]]></title>
+            <description><![CDATA[Der ungarische Spitzenklub Ferencvarosi TC hat einen Nachfolger gefunden. Zoltan Szilagyi wird ab Sommer 2027 die Traineraufgabe übernehmen. Damit steht auch die deutsche Nationalspielerin Emily Vogel künftig unter der Leitung des 54-Jährigen.]]></description>
+            <link>https://www.handball-world.news/artikel/zoltan-szilagyi-neuer-trainer-fuer-dhb-spielerin-vogel-1285140</link>
+            <guid isPermaLink="false">1285140</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 06:58:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Zum Jahreswechsel: So ist der Stand bei Handball360]]></title>
+            <description><![CDATA[Eines der großen Handball-Themen im Jahr 2026 war die bundesweite Einführung der neuen Verbands-Software Handball360. Am Ende startete im Sommer nur die Hälfte der Landesverbände, der DHB berichtet dennoch von Fortschritten.]]></description>
+            <link>https://www.handball-world.news/artikel/zum-jahreswechsel-so-ist-der-stand-bei-handball360-1284176</link>
+            <guid isPermaLink="false">1284176</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 06:29:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gala, Sorgenkinder und Leistungstief: Die Nationalspieler im Formcheck]]></title>
+            <description><![CDATA[Es sind noch rund zwei Wochen bis zum Start der Heim-WM. Wer hat zuletzt überzeugt, wer blieb hinter den Erwartungen zurück? Die deutschen Handball-Nationalspieler im Formcheck:]]></description>
+            <link>https://www.handball-world.news/artikel/gala-sorgenkinder-und-leistungstief-die-nationalspieler-im-formcheck-1279455</link>
+            <guid isPermaLink="false">1279455</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 08:16:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Das war der September: PSG holt Knorr und neuer Modus in der Königsklasse]]></title>
+            <description><![CDATA[Die Champions League ist erstmals mit einem neuen Modus gestartet, mit der MT Melsungen war dabei auch ein deutscher Debütant vertreten. Darüber hinaus feierten zwei weitere deutsche Mannschaften ihre Premiere auf internationaler Bühne, die DHB-Frauen starteten mit zwei Länderspielen gegen Spanien in die neue Saison und der Transfer von Juri Knorr zu Paris Saint-Germain sorgte für Schlagzeilen.]]></description>
+            <link>https://www.handball-world.news/slideshow/das-war-der-september-psg-holt-knorr-und-neuer-modus-in-der-koenigsklasse-1283908</link>
+            <guid isPermaLink="false">1283908</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 05:00:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[HBF2: Erste Niederlage für Füchse, erster Sieg für Todesfelde]]></title>
             <description><![CDATA[In der 2. Handball Bundesliga Frauen ist Spitzenreiter Nürtingen weiter ungeschlagen, Verfolger Füchse Berlin musste im Verfolgerduell beim HC Rödertal hingegen eine Niederlage hinnehmen. Neuer Zweiter ist Mainz 05. Todesfelde feierte unterdessen den ersten Sieg.]]></description>
@@ -1168,46 +1208,6 @@
             <guid isPermaLink="false">1282075</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 14:03:42 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ex-Kieler verlängert in Skopje]]></title>
-            <description><![CDATA[Ein halbes Jahr lang half Mohab Abdelhak beim THW Kiel aus. Nun hat der 23-Jährige seinen Vertrag bei Vardar Skopje verlängert.]]></description>
-            <link>https://www.handball-world.news/artikel/ex-kieler-verlaengert-in-skopje-1284069</link>
-            <guid isPermaLink="false">1284069</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 16:43:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Nach WM-Aus von Häseler: Steinert rückt nach]]></title>
-            <description><![CDATA[Bittere Nachricht an Heiligabend: Die deutsche Handball-Nationalmannschaft muss bei der Heim-WM auf Mathis Häseler verzichten. Bundestrainer Alfred Gislason reagierte noch vor Weihnachten und nominierte den erfahrenen Christoph Steinert vom HC Erlangen nach.]]></description>
-            <link>https://www.handball-world.news/artikel/nach-wm-aus-von-haeseler-steinert-rueckt-nach-1284083</link>
-            <guid isPermaLink="false">1284083</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 16:37:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Quintett über 100: Die Top-Torschützen der 2. HBL]]></title>
-            <description><![CDATA[17 Spieltage wurden bislang in der 2. Handball-Bundesliga 2026/27 absolviert. Wer sind die Top-Torschützen der Liga?]]></description>
-            <link>https://www.handball-world.news/artikel/quintett-ueber-100-die-top-torschuetzen-der-2-hbl-1248648</link>
-            <guid isPermaLink="false">1248648</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Tue, 29 Dec 2026 20:44:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[WM-Gold und EM-Silber: Das unglaubliche Jahr von Farrelle Njinkeu]]></title>
-            <description><![CDATA[Ein turbulentes Jahr liegt hinter Farrelle Njinkeu. Die 19-Jährige erlebte seit ihrem Wechsel zur HSG Blomberg-Lippe im Sommer 2025 einen rasanten Aufstieg und konnte 2026 die Früchte davon ernten.]]></description>
-            <link>https://www.handball-world.news/artikel/wm-gold-und-em-silber-das-unglaubliche-jahr-von-farrelle-njinkeu-1284031</link>
-            <guid isPermaLink="false">1284031</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 13:00:06 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Zwei Fragezeichen: Der Kader des VfL Gummersbach 2027/28]]></title>
-            <description><![CDATA[Wie sieht der Kader des VfL Gummersbach für die Handball-Saison 2026/27 aus?]]></description>
-            <link>https://www.handball-world.news/artikel/zwei-fragezeichen-der-kader-des-vfl-gummersbach-2027-28-1284049</link>
-            <guid isPermaLink="false">1284049</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 12:41:04 GMT</pubDate>
         </item>
     </channel>
 </rss>
