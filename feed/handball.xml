@@ -4,11 +4,27 @@
         <description><![CDATA[Handball World ist das Portal für die Welt des Handballs &#10061; Topaktuelle News - Livescores - Tabellen - Statistiken &#10061; Immer top informiert]]></description>
         <link>https://www.handball-world.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 21:07:54 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 01:41:25 GMT</lastBuildDate>
         <atom:link href="https://www.handball-world.news/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 21:07:54 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 01:41:25 GMT</pubDate>
         <copyright><![CDATA[2026 handball-world]]></copyright>
         <language><![CDATA[de]]></language>
+        <item>
+            <title><![CDATA[HBF2: Erste Niederlage für Füchse, erster Sieg für Todesfelde]]></title>
+            <description><![CDATA[In der 2. Handball Bundesliga Frauen ist Spitzenreiter Nürtingen weiter ungeschlagen, Verfolger Füchse Berlin musste im Verfolgerduell beim HC Rödertal hingegen eine Niederlage hinnehmen. Neuer Zweiter ist Mainz 05. Todesfelde feierte unterdessen den ersten Sieg.]]></description>
+            <link>https://www.handball-world.news/artikel/hbf2-erste-niederlage-fuer-fuechse-erster-sieg-fuer-todesfelde-1285114</link>
+            <guid isPermaLink="false">1285114</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 21:54:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[HBF kompakt: Thüringer HC und Blomberg weiter ungeschlagen]]></title>
+            <description><![CDATA[Mit dem Spiel zwischen Metzingen und Oldenburg startete die Handball Bundesliga Frauen am Sonntag nach der EM-Pause, am heutigen Mittwoch folgten fünf weitere Partien - vor teils beeindruckenden Zuschauerzahlen: Spitzenreiter Thüringer HC und Meister Blomberg blieben dabei ungeschlagen.]]></description>
+            <link>https://www.handball-world.news/artikel/hbf-kompakt-thueringer-hc-und-blomberg-weiter-ungeschlagen-1285102</link>
+            <guid isPermaLink="false">1285102</guid>
+            <dc:creator><![CDATA[handball-world]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 21:59:38 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Weshalb Handballer besonders viel Babyöl benutzen]]></title>
             <description><![CDATA[Babyöl ist vom Amateurbereich bis zu den Profis fast in jeder Handball-Tasche zu finden. Was ist der Grund dafür?]]></description>
@@ -1192,22 +1208,6 @@
             <guid isPermaLink="false">1284049</guid>
             <dc:creator><![CDATA[handball-world]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 12:41:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Althaus tischt auf: Von Jägerschnitzel bis Schopska Salat]]></title>
-            <description><![CDATA[Weihnachten wird für gewöhnlich aufgetischt. Wenn sich jemand damit auskennt - dann Anja Althaus. Die internationale Karriere der dreifachen Champions League-Siegerin führte sie auch auf eine spannende kulinarische Rundreise.]]></description>
-            <link>https://www.handball-world.news/artikel/althaus-tischt-auf-von-jaegerschnitzel-bis-schopska-salat-1284060</link>
-            <guid isPermaLink="false">1284060</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 12:13:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Verletzung im Topspiel: Gummersbach bestätigt WM-Aus für Häseler]]></title>
-            <description><![CDATA[Ist das bitter: Im letzten Bundesligaspiel des Jahres verletzte sich Mathis Häseler am Fuß. Für den 24-jährigen Rechtsaußen bedeutet dies das WM-Aus. Der VfL Gummersbach gibt zudem ein Update zu den weiteren Verletzten.]]></description>
-            <link>https://www.handball-world.news/artikel/verletzung-im-topspiel-gummersbach-bestaetigt-wm-aus-fuer-haeseler-1284073</link>
-            <guid isPermaLink="false">1284073</guid>
-            <dc:creator><![CDATA[handball-world]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 14:47:49 GMT</pubDate>
         </item>
     </channel>
 </rss>
